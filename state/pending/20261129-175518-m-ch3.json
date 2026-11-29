@@ -1,0 +1,66 @@
+{
+  "id": "20261129-175518-m-ch3",
+  "created": "2026-11-29T17:55:18.319446+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-11-29T14:00:00+00:00",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/home/article/468/0001284028",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-175518-m-ch3/01.jpg",
+    "docs/posts/20261129-175518-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"인생 후반전의 시작\"... 박재현, 베트남 카페 근황\n\n배우 박재현이 베트남 현지에서 카페 사업을 하고 있는 근황을 알렸습니다.\n\n지난 27일 커피 브랜드 사업가 A씨가 박재현이 베트남에서 카페 사업 중인 모습이 담긴 영상을 공개했습니다. 영상에서 박재현은 50살에 베트남에서 신입이 됐다고 말했으며, 언어 장벽 때문에 현지 직원들과 이름을 주고받는 것조차 쉽지 않다고 털어놨습니다.\n\n그럼에도 한국 손님들이 웃으며 감사하다고 말해 하루 종일 힘이 난다고 전했습니다. 또 50살은 끝이 아니라 인생 후반전의 시작이라며 팬들에게 용기만 있다면 무엇을 하고 싶은지 물었습니다.\n\n박재현은 MBC ‘신비한TV 서프라이즈’에서 오랜 기간 재연 배우로 활약하며 얼굴을 알린 바 있습니다. 이번 소식에 누리꾼들은 \"응원합니다\", \"도전하는 모습 멋지네요\" 등의 반응을 보였습니다.\n\n사진 출처: A씨 SNS\n\n#박재현 #ParkJaehyun #신비한TV서프라이즈 #서프라이즈 #베트남 #카페 #근황 #배우 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박재현, '새로운 출발'",
+    "headline_bottom": "베트남서 카페 사업",
+    "subline": "‘서프라이즈’ 재연 배우의 베트남 근황",
+    "card_summary": [
+      "배우 박재현이 베트남에서 카페 사업 중인 근황을 알렸다.",
+      "지난 27일 커피 브랜드 사업가 A씨가 관련 영상을 공개했다.",
+      "박재현은 베트남 생활의 어려움과 심경을 전했다."
+    ],
+    "title": "\"인생 후반전의 시작\"... 박재현, 베트남 카페 근황",
+    "body": "배우 박재현이 베트남 현지에서 카페 사업을 하고 있는 근황을 알렸습니다.\n\n지난 27일 커피 브랜드 사업가 A씨가 박재현이 베트남에서 카페 사업 중인 모습이 담긴 영상을 공개했습니다. 영상에서 박재현은 50살에 베트남에서 신입이 됐다고 말했으며, 언어 장벽 때문에 현지 직원들과 이름을 주고받는 것조차 쉽지 않다고 털어놨습니다.\n\n그럼에도 한국 손님들이 웃으며 감사하다고 말해 하루 종일 힘이 난다고 전했습니다. 또 50살은 끝이 아니라 인생 후반전의 시작이라며 팬들에게 용기만 있다면 무엇을 하고 싶은지 물었습니다.\n\n박재현은 MBC ‘신비한TV 서프라이즈’에서 오랜 기간 재연 배우로 활약하며 얼굴을 알린 바 있습니다. 이번 소식에 누리꾼들은 \"응원합니다\", \"도전하는 모습 멋지네요\" 등의 반응을 보였습니다.",
+    "hashtags": [
+      "#박재현",
+      "#ParkJaehyun",
+      "#신비한TV서프라이즈",
+      "#서프라이즈",
+      "#베트남",
+      "#카페",
+      "#근황",
+      "#배우",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "박재현",
+      "Park Jae-hyun"
+    ],
+    "person": "박재현",
+    "scene_queries": [
+      "Vietnam cafe street Ho Chi Minh",
+      "Vietnamese coffee shop interior"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/468/0001284028",
+    "source_title": "‘서프라이즈’ 재연 배우 박재현, 깜짝 근황…베트남서 ‘새로운 출발’",
+    "issue_no": 286
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-175518-m-ch3/_src.jpg",
+    "credit": "A씨 SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/468/0001284028",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
