@@ -1,0 +1,68 @@
+{
+  "id": "20261129-180800-m-ch1",
+  "created": "2026-11-29T18:08:00.322549+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-11-29T11:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/50BPW5IO",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-180800-m-ch1/01.jpg",
+    "docs/posts/20261129-180800-m-ch1/02.jpg"
+  ],
+  "caption": "📌 베이비몬스터, 美 '2027 코첼라' 출연 확정\n\n베이비몬스터의 무대 영상은 11월 28일 열린 '2026 MAMA AWARDS'에서 시상식 전체 무대 중 조회수 1위를 기록했습니다.\n\n'2024 SBS 가요대전', '2025 SBS 가요대전', 그리고 올해 '2026 SBS 가요대전 Summer'에서도 전체 무대 조회수 1위에 올랐습니다. 올해 '춤 (CHOOM)', 'SUGAR HONEY ICE TEA', 'I LIKE IT', 'MOON', 'DESERVE'로 활동했으며, 음악방송 무대에서도 최고 조회수를 기록했습니다.\n\n무대 영상의 폭발적인 조회수에는 뛰어난 가창력과 라이브 실력이 주효했습니다.\n\n베이비몬스터는 12월 2일 일본 후지TV 'FNS 가요제'와 12월 25일 '2026 SBS 가요대전'에 출연합니다. 내년 4월에는 K팝 5세대 그룹 최초로 미국 '2027 코첼라 밸리 뮤직 앤드 아츠 페스티벌'에 나섭니다.\n\n사진 출처: MBC연예. All rights reserved.\n\n#베이비몬스터 #BABYMONSTER #2026MAMA #SBS가요대전 #FNS가요제 #코첼라 #Coachella #2027Coachella #K팝 #음악방송",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "베이비몬스터, '코첼라'",
+    "headline_bottom": "美 코첼라 출연 확정",
+    "subline": "2026 MAMA 무대 조회수 전체 1위",
+    "card_summary": [
+      "베이비몬스터, '2026 MAMA' 무대 조회수 전체 1위",
+      "SBS 가요대전 무대도 3차례 조회수 1위를 기록했다",
+      "12월 2일 日 FNS 가요제, 25일 SBS 가요대전 출연",
+      "내년 4월 K팝 5세대 최초로 2027 코첼라 무대에 선다"
+    ],
+    "title": "베이비몬스터, 美 '2027 코첼라' 출연 확정",
+    "body": "베이비몬스터의 무대 영상은 11월 28일 열린 '2026 MAMA AWARDS'에서 시상식 전체 무대 중 조회수 1위를 기록했습니다.\n\n'2024 SBS 가요대전', '2025 SBS 가요대전', 그리고 올해 '2026 SBS 가요대전 Summer'에서도 전체 무대 조회수 1위에 올랐습니다. 올해 '춤 (CHOOM)', 'SUGAR HONEY ICE TEA', 'I LIKE IT', 'MOON', 'DESERVE'로 활동했으며, 음악방송 무대에서도 최고 조회수를 기록했습니다.\n\n무대 영상의 폭발적인 조회수에는 뛰어난 가창력과 라이브 실력이 주효했습니다.\n\n베이비몬스터는 12월 2일 일본 후지TV 'FNS 가요제'와 12월 25일 '2026 SBS 가요대전'에 출연합니다. 내년 4월에는 K팝 5세대 그룹 최초로 미국 '2027 코첼라 밸리 뮤직 앤드 아츠 페스티벌'에 나섭니다.",
+    "hashtags": [
+      "#베이비몬스터",
+      "#BABYMONSTER",
+      "#2026MAMA",
+      "#SBS가요대전",
+      "#FNS가요제",
+      "#코첼라",
+      "#Coachella",
+      "#2027Coachella",
+      "#K팝",
+      "#음악방송"
+    ],
+    "photo_queries": [
+      "베이비몬스터",
+      "BABYMONSTER"
+    ],
+    "person": "베이비몬스터",
+    "scene_queries": [
+      "Coachella festival stage",
+      "concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/408/0000329460",
+    "source_title": "베이비몬스터, 美 '2027 코첼라' 출연 확정",
+    "issue_no": 292
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-180800-m-ch1/_src.jpg",
+    "credit": "MBC연예. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/408/0000329460",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch1",
+  "channel_handle": "ibduck_music"
+}
