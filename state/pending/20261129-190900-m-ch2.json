@@ -1,0 +1,70 @@
+{
+  "id": "20261129-190900-m-ch2",
+  "created": "2026-11-29T19:09:00.477561+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/IFEyeMaM",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-190900-m-ch2/01.jpg",
+    "docs/posts/20261129-190900-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"조카 너무 예뻐, 콩깍지 아냐\"... 카리나 이모 됐다\n\n에스파 카리나가 이모가 된 소식을 전했습니다. 28일 마리끌레르 코리아 공식 유튜브 채널에 공개된 인터뷰 영상에서 밝혔습니다.\n\n팬들이 보낸 질문 중 최근 이모가 된다는 축하 메시지를 읽던 카리나는 손뼉을 치며 \"이모가 됐습니다\"라고 답했습니다. 조카가 정말 예쁘다며, 콩깍지가 아니라 실제로 예쁘게 생겼다고 말했습니다.\n\n주변 사람들에게 조카 사진을 보여주면 많이 예쁜 아기라고 말씀하신다고 전했습니다. 사진으로만 보다가 참지 못하고 본가를 찾아갔다며, 아이가 작고 따뜻하며 아주 순하다고 덧붙였습니다.\n\n사진 출처: 유튜브 '마리끌레르 코리아' 영상 갈무리\n\n#카리나 #Karina #에스파 #aespa #마리끌레르코리아 #MarieClaireKorea #이모 #조카 #연예뉴스 #K팝",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "카리나, '이모 됐다'",
+    "headline_bottom": "인터뷰 영상서 공개",
+    "subline": "유튜브 인터뷰에서 이모 소식 전해",
+    "card_summary": [
+      "카리나가 이모가 됐다는 소식을 전했다.",
+      "28일 마리끌레르 코리아 유튜브 인터뷰 영상에서 밝혔다.",
+      "카리나는 조카가 정말 예쁘다고 말했다.",
+      "사진으로만 보다가 직접 본가를 찾았다고 전했다."
+    ],
+    "title": "\"조카 너무 예뻐, 콩깍지 아냐\"... 카리나 이모 됐다",
+    "body": "에스파 카리나가 이모가 된 소식을 전했습니다. 28일 마리끌레르 코리아 공식 유튜브 채널에 공개된 인터뷰 영상에서 밝혔습니다.\n\n팬들이 보낸 질문 중 최근 이모가 된다는 축하 메시지를 읽던 카리나는 손뼉을 치며 \"이모가 됐습니다\"라고 답했습니다. 조카가 정말 예쁘다며, 콩깍지가 아니라 실제로 예쁘게 생겼다고 말했습니다.\n\n주변 사람들에게 조카 사진을 보여주면 많이 예쁜 아기라고 말씀하신다고 전했습니다. 사진으로만 보다가 참지 못하고 본가를 찾아갔다며, 아이가 작고 따뜻하며 아주 순하다고 덧붙였습니다.",
+    "hashtags": [
+      "#카리나",
+      "#Karina",
+      "#에스파",
+      "#aespa",
+      "#마리끌레르코리아",
+      "#MarieClaireKorea",
+      "#이모",
+      "#조카",
+      "#연예뉴스",
+      "#K팝"
+    ],
+    "photo_queries": [
+      "카리나",
+      "Karina",
+      "에스파",
+      "aespa"
+    ],
+    "person": "카리나",
+    "scene_queries": [
+      "Seoul city street",
+      "interview studio camera lights"
+    ],
+    "fact_checked": true,
+    "press": "뉴스1",
+    "url": "https://m.entertain.naver.com/now/article/421/0009316424",
+    "source_title": "에스파 카리나, 이모 됐다…\"조카 너무 예뻐, 콩깍지 아냐\"",
+    "issue_no": 293
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-190900-m-ch2/_src.jpg",
+    "credit": "유튜브 '마리끌레르 코리아' 영상 갈무리",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/421/0009316424",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
