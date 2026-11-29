@@ -1,8 +1,8 @@
 {
   "id": "20261129-180434-m-ch1",
   "created": "2026-11-29T18:04:34.097793+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "published",
+  "attempts": 1,
   "manual": true,
   "publish_at": "2026-11-29T11:00:00+00:00",
   "poll": null,
@@ -67,5 +67,7 @@
   },
   "channel": "ch1",
   "channel_handle": "ibduck_music",
-  "claimed": "2026-11-29T11:02:00.163477+00:00"
+  "claimed": "2026-11-29T11:02:00.163477+00:00",
+  "permalink": "https://www.instagram.com/p/DgUrRy1GlON/",
+  "done": "2026-11-29T11:02:29.414202+00:00"
 }
