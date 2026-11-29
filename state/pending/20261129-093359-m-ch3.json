@@ -1,0 +1,71 @@
+{
+  "id": "20261129-093359-m-ch3",
+  "created": "2026-11-29T09:33:59.972880+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GUTIxQNf",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-093359-m-ch3/01.jpg",
+    "docs/posts/20261129-093359-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"산타걸 변신\"... 카리나, 팬미팅서 크리스마스 무대\n\n에스파 카리나가 크리스마스를 앞두고 산타걸로 변신했습니다. 멤버들은 산타 의상을 입고 등장해 '징글벨' 등 크리스마스 캐럴에 맞춰 퍼포먼스를 선보였습니다.\n\n에스파는 데뷔 6주년을 맞아 고려대학교 서울캠퍼스 화정체육관에서 '2026 aespa FAN MEETING \"MY 보고 싶다 ae가\"'를 열고 팬들과 시간을 보냈습니다. 이날 무대에서 카리나는 평소 무대와는 다른 사랑스러운 매력으로 시선을 사로잡았습니다.\n\n산타 변신 무대에는 팬들의 뜨거운 호응이 이어졌습니다.\n\n팬미팅은 오는 29일까지 같은 장소에서 진행됩니다. 에스파는 2020년 데뷔 후 '넥스트 레벨', '위플래쉬', '슈퍼노바', '레모네이드' 등의 곡으로 사랑받은 4세대 대표 걸그룹입니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#카리나 #Karina #에스파 #aespa #산타걸 #크리스마스 #팬미팅 #MY보고싶다ae가 #고려대화정체육관 #넥스트레벨 #4세대걸그룹",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "카리나, '산타걸' 변신",
+    "headline_bottom": "팬미팅서 산타 변신",
+    "subline": "에스파 데뷔 6주년 팬미팅 무대",
+    "card_summary": [
+      "에스파 카리나가 산타 의상으로 변신했다.",
+      "에스파는 6주년 팬미팅을 고려대 화정체육관에서 열었다.",
+      "멤버들은 징글벨 등 캐럴에 맞춰 퍼포먼스를 선보였다.",
+      "팬미팅은 29일까지 고려대 화정체육관에서 이어진다."
+    ],
+    "title": "\"산타걸 변신\"... 카리나, 팬미팅서 크리스마스 무대",
+    "body": "에스파 카리나가 크리스마스를 앞두고 산타걸로 변신했습니다. 멤버들은 산타 의상을 입고 등장해 '징글벨' 등 크리스마스 캐럴에 맞춰 퍼포먼스를 선보였습니다.\n\n에스파는 데뷔 6주년을 맞아 고려대학교 서울캠퍼스 화정체육관에서 '2026 aespa FAN MEETING \"MY 보고 싶다 ae가\"'를 열고 팬들과 시간을 보냈습니다. 이날 무대에서 카리나는 평소 무대와는 다른 사랑스러운 매력으로 시선을 사로잡았습니다.\n\n산타 변신 무대에는 팬들의 뜨거운 호응이 이어졌습니다.\n\n팬미팅은 오는 29일까지 같은 장소에서 진행됩니다. 에스파는 2020년 데뷔 후 '넥스트 레벨', '위플래쉬', '슈퍼노바', '레모네이드' 등의 곡으로 사랑받은 4세대 대표 걸그룹입니다.",
+    "hashtags": [
+      "#카리나",
+      "#Karina",
+      "#에스파",
+      "#aespa",
+      "#산타걸",
+      "#크리스마스",
+      "#팬미팅",
+      "#MY보고싶다ae가",
+      "#고려대화정체육관",
+      "#넥스트레벨",
+      "#4세대걸그룹"
+    ],
+    "photo_queries": [
+      "카리나",
+      "Karina",
+      "에스파",
+      "aespa"
+    ],
+    "person": "카리나",
+    "scene_queries": [
+      "Christmas concert stage lights",
+      "Korean university gymnasium fan meeting"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/076/0004470527",
+    "source_title": "'산타걸 변신' 카리나, 뼈말라 시대 역행..볼륨감 넘치는 건강美에 반응 폭발",
+    "issue_no": 281
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-093359-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/076/0004470527",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
