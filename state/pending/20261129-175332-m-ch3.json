@@ -1,0 +1,67 @@
+{
+  "id": "20261129-175332-m-ch3",
+  "created": "2026-11-29T17:53:32.807029+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/home/article/468/0001284122",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-175332-m-ch3/01.jpg",
+    "docs/posts/20261129-175332-m-ch3/02.jpg"
+  ],
+  "caption": "📌 AOA 출신 지민, 하루 만에 달라진 근황\n\n그룹 AOA 출신 지민이 28일 밤 자신의 SNS에 여러 장의 사진을 올렸습니다. 게시물에는 중국 베이징이라는 위치 정보도 함께 붙었습니다.\n\n사진 속 지민은 긴 금발 헤어에 검은색 카디건과 프릴 스커트를 매치했습니다. 또렷한 이목구비와 화려한 액세서리, 정교한 메이크업이 어우러진 인형 같은 분위기였습니다.\n\n지민은 앞서 흰색 란제리 차림으로 침대 위에 엎드리거나 몸을 거꾸로 늘어뜨리는 포즈를 선보였고, 당시 콘셉트와 노출 수위를 두고 누리꾼 반응이 엇갈리기도 했습니다.\n\n해외 팬들은 \"너무 귀엽다\", \"예쁘다\", \"사랑해 지민\" 등의 반응을 남겼고, 일부 팬은 AOA의 컴백을 요청했습니다.\n\n지민은 2012년 AOA 멤버로 데뷔했으며, 2020년 전 멤버 권민아와의 괴롭힘 논란 이후 팀을 탈퇴하고 활동을 중단했습니다. 2022년 JTBC '두 번째 세계'를 통해 방송에 복귀했고, 현재 솔로 가수로 활동을 이어가고 있습니다.\n\n사진 출처: 지민 SNS\n\n#지민 #Jimin #AOA #에이오에이 #두번째세계 #JTBC #솔로가수 #베이징 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "지민, 달라진 근황",
+    "headline_bottom": "하루 만에 달라진 모습",
+    "subline": "란제리 사진 다음 날 공개된 근황",
+    "card_summary": [
+      "AOA 출신 지민이 28일 밤 SNS에 사진을 올렸다.",
+      "게시물에는 중국 베이징 위치 정보가 함께 붙었다.",
+      "금발과 프릴 스커트 차림으로 인형 같은 분위기를 보여줬다.",
+      "전날 공개한 란제리 사진과는 확연히 다른 이미지다."
+    ],
+    "title": "AOA 출신 지민, 하루 만에 달라진 근황",
+    "body": "그룹 AOA 출신 지민이 28일 밤 자신의 SNS에 여러 장의 사진을 올렸습니다. 게시물에는 중국 베이징이라는 위치 정보도 함께 붙었습니다.\n\n사진 속 지민은 긴 금발 헤어에 검은색 카디건과 프릴 스커트를 매치했습니다. 또렷한 이목구비와 화려한 액세서리, 정교한 메이크업이 어우러진 인형 같은 분위기였습니다.\n\n지민은 앞서 흰색 란제리 차림으로 침대 위에 엎드리거나 몸을 거꾸로 늘어뜨리는 포즈를 선보였고, 당시 콘셉트와 노출 수위를 두고 누리꾼 반응이 엇갈리기도 했습니다.\n\n해외 팬들은 \"너무 귀엽다\", \"예쁘다\", \"사랑해 지민\" 등의 반응을 남겼고, 일부 팬은 AOA의 컴백을 요청했습니다.\n\n지민은 2012년 AOA 멤버로 데뷔했으며, 2020년 전 멤버 권민아와의 괴롭힘 논란 이후 팀을 탈퇴하고 활동을 중단했습니다. 2022년 JTBC '두 번째 세계'를 통해 방송에 복귀했고, 현재 솔로 가수로 활동을 이어가고 있습니다.",
+    "hashtags": [
+      "#지민",
+      "#Jimin",
+      "#AOA",
+      "#에이오에이",
+      "#두번째세계",
+      "#JTBC",
+      "#솔로가수",
+      "#베이징",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "지민",
+      "Jimin"
+    ],
+    "person": "지민",
+    "scene_queries": [
+      "Beijing city street night",
+      "blonde fashion portrait studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/468/0001284122",
+    "source_title": "“AOA 지민이라고?” 속옷 노출 하루 만에 딴 사람 됐다…무슨 일이?",
+    "issue_no": 285
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-175332-m-ch3/_src.jpg",
+    "credit": "지민 SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/468/0001284122",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
