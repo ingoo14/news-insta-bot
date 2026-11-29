@@ -1,0 +1,70 @@
+{
+  "id": "20261129-175442-m-ch3",
+  "created": "2026-11-29T17:54:42.757404+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-11-29T12:00:00+00:00",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/home/article/241/0003544073",
+  "force": false,
+  "images": [
+    "docs/posts/20261129-175442-m-ch3/01.jpg",
+    "docs/posts/20261129-175442-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"예뻐 죽겠어\"... 카리나, 친언니 출산으로 이모 됐다\n\n에스파 카리나가 5세 연상 친언니의 출산으로 이모가 된 근황을 전했습니다.\n\n카리나는 지난 28일 유튜브 채널 ‘마리끌레르 코리아’에 공개된 질의응답 영상에서 팬들의 축하 인사에 이모가 됐다며 기쁨을 드러냈습니다.\n\n간호사로 근무 중인 친언니가 지난해 결혼한 뒤 최근 출산해, 카리나가 첫 조카를 품에 안게 됐다고 전했습니다.\n\n카리나는 조카가 실제로도 정말 예쁘게 생겼다며 주변에 아기 사진을 많이 보여줬다고 말했습니다. 태명 ‘쑥쑥이’와의 첫 만남에 대해서는 사진으로만 보다가 참지 못하고 본가에 찾아갔다고 덧붙였습니다.\n\n사진 출처: 일간스포츠. All rights reserved.\n\n#카리나 #Karina #에스파 #aespa #이모 #조카 #마리끌레르코리아 #연예뉴스 #KPOP #케이팝",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "카리나, '이모 됐다'",
+    "headline_bottom": "친언니 출산, 첫 조카",
+    "subline": "친언니 출산으로 이모가 된 근황",
+    "card_summary": [
+      "에스파 카리나가 5세 연상 친언니의 출산으로 이모가 됐다.",
+      "카리나는 지난 28일 유튜브 Q&A 영상에서 기쁨을 전했다.",
+      "친언니는 간호사로 근무 중이며 지난해 결혼했다.",
+      "조카가 예쁘다며 주변에 아기 사진을 보여줬다고 했다."
+    ],
+    "title": "\"예뻐 죽겠어\"... 카리나, 친언니 출산으로 이모 됐다",
+    "body": "에스파 카리나가 5세 연상 친언니의 출산으로 이모가 된 근황을 전했습니다.\n\n카리나는 지난 28일 유튜브 채널 ‘마리끌레르 코리아’에 공개된 질의응답 영상에서 팬들의 축하 인사에 이모가 됐다며 기쁨을 드러냈습니다.\n\n간호사로 근무 중인 친언니가 지난해 결혼한 뒤 최근 출산해, 카리나가 첫 조카를 품에 안게 됐다고 전했습니다.\n\n카리나는 조카가 실제로도 정말 예쁘게 생겼다며 주변에 아기 사진을 많이 보여줬다고 말했습니다. 태명 ‘쑥쑥이’와의 첫 만남에 대해서는 사진으로만 보다가 참지 못하고 본가에 찾아갔다고 덧붙였습니다.",
+    "hashtags": [
+      "#카리나",
+      "#Karina",
+      "#에스파",
+      "#aespa",
+      "#이모",
+      "#조카",
+      "#마리끌레르코리아",
+      "#연예뉴스",
+      "#KPOP",
+      "#케이팝"
+    ],
+    "photo_queries": [
+      "카리나",
+      "Karina",
+      "에스파",
+      "aespa"
+    ],
+    "person": "카리나",
+    "scene_queries": [
+      "newborn baby hands close up",
+      "celebrity Q&A video interview studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/241/0003544073",
+    "source_title": "카리나, 친언니 출산으로 이모 됐다…“조카 너무 예뻐 죽겠어” 애정 폭발",
+    "issue_no": 286
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261129-175442-m-ch3/_src.jpg",
+    "credit": "일간스포츠. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/241/0003544073",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
