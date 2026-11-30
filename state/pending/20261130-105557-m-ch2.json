@@ -1,0 +1,70 @@
+{
+  "id": "20261130-105557-m-ch2",
+  "created": "2026-11-30T10:55:57.128527+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GsBYTTcK",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-105557-m-ch2/01.jpg",
+    "docs/posts/20261130-105557-m-ch2/02.jpg"
+  ],
+  "caption": "📌 지효, 동생 하음과 화보 공개…1인 기획사 '이밋하우스' 설립 후 근황\n\n트와이스 지효가 최근 자신의 SNS에 화보 사진 여러 장을 올렸습니다. 친동생인 배우 하음도 함께했습니다.\n\n사진 속 지효는 강렬한 레드 컬러 배경 앞에서 올리브 그린 느낌의 가죽 민소매 원피스에 화이트 핸드백을 매치했습니다. 한층 날렵해진 얼굴선과 가녀린 팔다리가 눈에 띕니다.\n\n지효는 2015년 트와이스로 데뷔해 '치어업', 'TT' 등 많은 히트곡에서 메인보컬로 활약했습니다.\n\n지효는 지난달 21일 JYP엔터테인먼트와의 전속계약을 마무리하고, 1인 기획사 '이밋하우스'를 설립해 홀로서기에 나섰습니다.\n\n사진 출처: 지효 SNS\n\n#지효 #JIHYO #트와이스 #TWICE #하음 #JYP엔터테인먼트 #이밋하우스 #화보 #연예뉴스 #케이팝",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "트와이스 지효, 자매 화보",
+    "headline_bottom": "동생 하음과 공개",
+    "subline": "JYP 전속계약 종료 후 근황",
+    "card_summary": [
+      "트와이스 지효가 SNS에 화보 사진을 올렸다.",
+      "동생인 배우 하음도 함께했다.",
+      "지효는 지난달 21일 JYP엔터테인먼트와 전속계약을 마쳤다.",
+      "이후 1인 기획사 '이밋하우스'를 설립했다."
+    ],
+    "title": "지효, 동생 하음과 화보 공개…1인 기획사 '이밋하우스' 설립 후 근황",
+    "body": "트와이스 지효가 최근 자신의 SNS에 화보 사진 여러 장을 올렸습니다. 친동생인 배우 하음도 함께했습니다.\n\n사진 속 지효는 강렬한 레드 컬러 배경 앞에서 올리브 그린 느낌의 가죽 민소매 원피스에 화이트 핸드백을 매치했습니다. 한층 날렵해진 얼굴선과 가녀린 팔다리가 눈에 띕니다.\n\n지효는 2015년 트와이스로 데뷔해 '치어업', 'TT' 등 많은 히트곡에서 메인보컬로 활약했습니다.\n\n지효는 지난달 21일 JYP엔터테인먼트와의 전속계약을 마무리하고, 1인 기획사 '이밋하우스'를 설립해 홀로서기에 나섰습니다.",
+    "hashtags": [
+      "#지효",
+      "#JIHYO",
+      "#트와이스",
+      "#TWICE",
+      "#하음",
+      "#JYP엔터테인먼트",
+      "#이밋하우스",
+      "#화보",
+      "#연예뉴스",
+      "#케이팝"
+    ],
+    "photo_queries": [
+      "지효",
+      "Jihyo",
+      "트와이스",
+      "TWICE"
+    ],
+    "person": "지효",
+    "scene_queries": [
+      "photo studio red backdrop",
+      "fashion portrait studio lighting"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/076/0004470852",
+    "source_title": "트와이스 지효, 살이 '쏙' 빠졌네…JYP 떠난지 한달만에 '뼈말라' 변신",
+    "issue_no": 295
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-105557-m-ch2/_src.jpg",
+    "credit": "지효 SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/076/0004470852",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
