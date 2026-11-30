@@ -1,0 +1,67 @@
+{
+  "id": "20261130-105633-m-ch2",
+  "created": "2026-11-30T10:56:33.823879+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/Gi0h99M6",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-105633-m-ch2/01.jpg",
+    "docs/posts/20261130-105633-m-ch2/02.jpg"
+  ],
+  "caption": "📌 츄, 직접 만든 크리스마스 캐럴 싱글 발매\n\n츄가 12월 8일 새 디지털 싱글 ‘Christmas Tree(크리스마스 트리)’를 발매합니다. 지난 1월 정규앨범 이후 약 11개월 만에 선보이는 솔로 신곡입니다.\n\n크리스마스를 맞아 팬들에게 전하는 선물 같은 곡으로, 팬들을 향한 애정이 담겼습니다.\n\n츄는 작사와 작곡은 물론 뮤직비디오 등 앨범 전반에 직접 참여했습니다.\n\n음원은 12월 8일 오후 6시 각종 온라인 음원사이트를 통해 공개됩니다.\n\n사진 출처: 씨에이치유\n\n#츄 #Chuu #ChristmasTree #크리스마스트리 #디지털싱글 #신곡 #크리스마스캐럴 #컴백 #연말 #음악뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "츄, '크리스마스 트리'",
+    "headline_bottom": "12월 8일 싱글 발매",
+    "subline": "직접 쓴 크리스마스 캐럴 공개",
+    "card_summary": [
+      "츄가 새 싱글 ‘Christmas Tree’를 발매한다.",
+      "지난 1월 정규앨범 이후 약 11개월 만의 솔로 신곡이다.",
+      "12월 8일 오후 6시 온라인 음원사이트에 공개된다."
+    ],
+    "title": "츄, 직접 만든 크리스마스 캐럴 싱글 발매",
+    "body": "츄가 12월 8일 새 디지털 싱글 ‘Christmas Tree(크리스마스 트리)’를 발매합니다. 지난 1월 정규앨범 이후 약 11개월 만에 선보이는 솔로 신곡입니다.\n\n크리스마스를 맞아 팬들에게 전하는 선물 같은 곡으로, 팬들을 향한 애정이 담겼습니다.\n\n츄는 작사와 작곡은 물론 뮤직비디오 등 앨범 전반에 직접 참여했습니다.\n\n음원은 12월 8일 오후 6시 각종 온라인 음원사이트를 통해 공개됩니다.",
+    "hashtags": [
+      "#츄",
+      "#Chuu",
+      "#ChristmasTree",
+      "#크리스마스트리",
+      "#디지털싱글",
+      "#신곡",
+      "#크리스마스캐럴",
+      "#컴백",
+      "#연말",
+      "#음악뉴스"
+    ],
+    "photo_queries": [
+      "츄",
+      "Chuu"
+    ],
+    "person": "츄",
+    "scene_queries": [
+      "Christmas tree lights night",
+      "winter music listening earphones"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/009/0005770764",
+    "source_title": "츄, 11개월 만 컴백…12월 8일 새 싱글 발매 “작사·작곡 참여”",
+    "issue_no": 296
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-105633-m-ch2/_src.jpg",
+    "credit": "씨에이치유",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/009/0005770764",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
