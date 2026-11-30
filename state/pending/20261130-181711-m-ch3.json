@@ -1,0 +1,65 @@
+{
+  "id": "20261130-181711-m-ch3",
+  "created": "2026-11-30T18:17:11.085965+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/5Ne4APAi",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-181711-m-ch3/01.jpg",
+    "docs/posts/20261130-181711-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"사실무근\"... 양홍원 측, 약물 의혹에 입장 밝혀\n\n래퍼 양홍원 측 법률대리인이 최근 제기된 약물 의혹은 사실무근이라고 밝혔습니다. 대응할 가치가 없어 대응하지 않았다고 설명했습니다.\n\n측은 의혹을 제기한 A씨를 공갈·스토킹처벌법 위반과 허위 사실 적시에 의한 명예훼손 혐의로 고소했다고 전했습니다. A씨가 거짓 폭로를 빌미로 금전을 요구하고 처벌불원 합의를 요구하고 있다고 주장했습니다.\n\n양홍원은 엠넷 힙합 서바이벌 '고등래퍼' 시즌 1 우승자로 이름을 알렸습니다.\n\n사진 출처: 양홍원 공식 사회관계망서비스(SNS) 계정\n\n#양홍원 #Yang Hongwon #고등래퍼 #래퍼 #엠넷 #Mnet #힙합 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "양홍원, '사실무근' 입장",
+    "headline_bottom": "폭로자 고소 진행",
+    "subline": "법률대리인 측 입장 전해",
+    "card_summary": [
+      "래퍼 양홍원 측이 약물 의혹은 사실무근이라고 밝혔다.",
+      "측은 의혹을 제기한 A씨를 고소한 상태라고 전했다.",
+      "양홍원은 엠넷 '고등래퍼' 시즌 1 우승자로 알려졌다."
+    ],
+    "title": "\"사실무근\"... 양홍원 측, 약물 의혹에 입장 밝혀",
+    "body": "래퍼 양홍원 측 법률대리인이 최근 제기된 약물 의혹은 사실무근이라고 밝혔습니다. 대응할 가치가 없어 대응하지 않았다고 설명했습니다.\n\n측은 의혹을 제기한 A씨를 공갈·스토킹처벌법 위반과 허위 사실 적시에 의한 명예훼손 혐의로 고소했다고 전했습니다. A씨가 거짓 폭로를 빌미로 금전을 요구하고 처벌불원 합의를 요구하고 있다고 주장했습니다.\n\n양홍원은 엠넷 힙합 서바이벌 '고등래퍼' 시즌 1 우승자로 이름을 알렸습니다.",
+    "hashtags": [
+      "#양홍원",
+      "#Yang Hongwon",
+      "#고등래퍼",
+      "#래퍼",
+      "#엠넷",
+      "#Mnet",
+      "#힙합",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "양홍원",
+      "Yang Hongwon"
+    ],
+    "person": "양홍원",
+    "scene_queries": [
+      "recording studio microphone",
+      "hip hop stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/108/0003491110",
+    "source_title": "[단독]'원현주 이혼' 양홍원, 약물 의혹 입 열었다..\"사실무근, 폭로자 금전 요구\"",
+    "issue_no": 315
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-181711-m-ch3/_src.jpg",
+    "credit": "양홍원 공식 사회관계망서비스(SNS) 계정",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/108/0003491110",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
