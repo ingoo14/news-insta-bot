@@ -1,0 +1,70 @@
+{
+  "id": "20261130-172200-m-ch3",
+  "created": "2026-11-30T17:22:00.158264+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xF4wolPV",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-172200-m-ch3/01.jpg",
+    "docs/posts/20261130-172200-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"생각을 덜어내고 만든 곡들\"... 로꼬, 새 EP 발매\n\n래퍼 로꼬가 12월 8일 오후 6시 새 EP '쉬운생각'을 발매합니다.\n이번 앨범은 2020년 'SOME TIME'(썸 타임) 이후 선보이는 다섯 번째 EP입니다. 앨범 제목처럼 생각을 덜어내고 작업한 곡들을 담았습니다.\n소속사 두오버엔터테인먼트는 30일 공식 SNS에 곡별 콘셉트를 담은 트랙리스트 이미지를 공개했습니다. 더블 타이틀곡 '제발 가자'와 소속사 래퍼 권오선이 피처링한 '시속-10 (Feat. OSUN)'을 포함해 총 8곡이 실립니다.\n앞서 공개된 '타타 (Feat. 미나미 of RESCENE)'와 '축축 (demo)'을 비롯해 '양탄자 (Feat. EK)', '산펠레그리노', '초기화', '네이버'도 수록됩니다.\n로꼬는 지난 9월 두오버엔터테인먼트와 전속계약을 맺었습니다.\n\n사진 출처: YTN. All rights reserved.\n\n#로꼬 #Loco #쉬운생각 #제발가자 #시속10 #OSUN #권오선 #두오버엔터테인먼트 #신보 #EP #힙합 #컴백",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "로꼬, '쉬운생각'",
+    "headline_bottom": "12월 8일 EP 발매",
+    "subline": "다섯 번째 EP, 더블 타이틀 '제발 가자'",
+    "card_summary": [
+      "로꼬가 12월 8일 오후 6시 새 EP '쉬운생각'을 발매한다.",
+      "2020년 'SOME TIME' 이후 선보이는 다섯 번째 EP다.",
+      "더블 타이틀곡 '제발 가자'를 포함해 총 8곡이 실린다.",
+      "소속사 두오버엔터테인먼트는 30일 트랙리스트 이미지를 공개했다."
+    ],
+    "title": "\"생각을 덜어내고 만든 곡들\"... 로꼬, 새 EP 발매",
+    "body": "래퍼 로꼬가 12월 8일 오후 6시 새 EP '쉬운생각'을 발매합니다.\n이번 앨범은 2020년 'SOME TIME'(썸 타임) 이후 선보이는 다섯 번째 EP입니다. 앨범 제목처럼 생각을 덜어내고 작업한 곡들을 담았습니다.\n소속사 두오버엔터테인먼트는 30일 공식 SNS에 곡별 콘셉트를 담은 트랙리스트 이미지를 공개했습니다. 더블 타이틀곡 '제발 가자'와 소속사 래퍼 권오선이 피처링한 '시속-10 (Feat. OSUN)'을 포함해 총 8곡이 실립니다.\n앞서 공개된 '타타 (Feat. 미나미 of RESCENE)'와 '축축 (demo)'을 비롯해 '양탄자 (Feat. EK)', '산펠레그리노', '초기화', '네이버'도 수록됩니다.\n로꼬는 지난 9월 두오버엔터테인먼트와 전속계약을 맺었습니다.",
+    "hashtags": [
+      "#로꼬",
+      "#Loco",
+      "#쉬운생각",
+      "#제발가자",
+      "#시속10",
+      "#OSUN",
+      "#권오선",
+      "#두오버엔터테인먼트",
+      "#신보",
+      "#EP",
+      "#힙합",
+      "#컴백"
+    ],
+    "photo_queries": [
+      "로꼬",
+      "Loco"
+    ],
+    "person": "로꼬",
+    "scene_queries": [
+      "recording studio microphone night",
+      "hip hop music studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/052/0002440170",
+    "source_title": "로꼬, 12월 8일 새 EP '쉬운생각' 발매…더블 타이틀로 다채로운 매력 예고",
+    "issue_no": 311
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-172200-m-ch3/_src.jpg",
+    "credit": "YTN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/052/0002440170",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
