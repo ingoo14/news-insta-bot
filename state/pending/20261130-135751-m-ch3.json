@@ -1,0 +1,69 @@
+{
+  "id": "20261130-135751-m-ch3",
+  "created": "2026-11-30T13:57:51.172763+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "http://www.starnewsk.com/news/articleView.html?idxno=61532",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-135751-m-ch3/01.jpg",
+    "docs/posts/20261130-135751-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"소중한 사람과 인생 함께하기로\"... 마크, 결혼 소식 전해\n\n갓세븐 마크가 결혼 소식을 직접 발표했습니다.\n\n마크는 11월 30일 개인 SNS에 장문의 자필 편지를 게재했습니다. 편지에서 그는 삶에 소중한 사람이 있고, 그 사람과 앞으로의 인생을 함께하기로 결심했다고 밝혔습니다.\n\n그는 갑작스러운 소식에 놀라실 수 있다는 점을 언급하며, 팬들에게 누구보다 먼저 직접 알리는 것이 맞다고 생각했다고 전했습니다.\n\n또 기쁠 때나 어려울 때나 곁을 지켜준 팬들에게 감사하는 마음도 전했습니다. 마크는 인생의 새로운 시작을 앞두고도 팬들을 향한 애정과 감사는 변함없을 것이라고 다짐했습니다.\n\n끝으로 마크로서, 갓세븐 멤버로서 하는 모든 일에 최선을 다하겠다고 약속했습니다.\n\n사진 출처: 마크 SNS\n\n#마크 #Mark #갓세븐 #GOT7 #JYP엔터테인먼트 #결혼발표 #자필편지 #케이스타뉴스 #K팝 #보이그룹",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "마크, '결혼 발표'",
+    "headline_bottom": "자필 편지로 전해",
+    "subline": "소중한 사람과 인생을 함께하기로",
+    "card_summary": [
+      "갓세븐 마크가 결혼 소식을 직접 발표했다.",
+      "마크가 개인 SNS에 장문의 자필 편지를 올렸다.",
+      "팬들에 감사를 전하며 최선을 다하겠다고 밝혔다."
+    ],
+    "title": "\"소중한 사람과 인생 함께하기로\"... 마크, 결혼 소식 전해",
+    "body": "갓세븐 마크가 결혼 소식을 직접 발표했습니다.\n\n마크는 11월 30일 개인 SNS에 장문의 자필 편지를 게재했습니다. 편지에서 그는 삶에 소중한 사람이 있고, 그 사람과 앞으로의 인생을 함께하기로 결심했다고 밝혔습니다.\n\n그는 갑작스러운 소식에 놀라실 수 있다는 점을 언급하며, 팬들에게 누구보다 먼저 직접 알리는 것이 맞다고 생각했다고 전했습니다.\n\n또 기쁠 때나 어려울 때나 곁을 지켜준 팬들에게 감사하는 마음도 전했습니다. 마크는 인생의 새로운 시작을 앞두고도 팬들을 향한 애정과 감사는 변함없을 것이라고 다짐했습니다.\n\n끝으로 마크로서, 갓세븐 멤버로서 하는 모든 일에 최선을 다하겠다고 약속했습니다.",
+    "hashtags": [
+      "#마크",
+      "#Mark",
+      "#갓세븐",
+      "#GOT7",
+      "#JYP엔터테인먼트",
+      "#결혼발표",
+      "#자필편지",
+      "#케이스타뉴스",
+      "#K팝",
+      "#보이그룹"
+    ],
+    "photo_queries": [
+      "마크",
+      "Mark",
+      "갓세븐",
+      "GOT7"
+    ],
+    "person": "마크",
+    "scene_queries": [
+      "handwritten letter on desk",
+      "wedding ring close up"
+    ],
+    "fact_checked": true,
+    "press": "박세현 기자",
+    "url": "http://www.starnewsk.com/news/articleView.html?idxno=61532",
+    "source_title": "갓세븐 마크, 깜짝 결혼 발표 \"소중한 사람과 인생 함께하기로\"",
+    "issue_no": 300
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-135751-m-ch3/_src.jpg",
+    "credit": "마크 SNS",
+    "license": "",
+    "page": "http://www.starnewsk.com/news/articleView.html?idxno=61532",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
