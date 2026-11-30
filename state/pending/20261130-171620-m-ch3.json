@@ -1,0 +1,69 @@
+{
+  "id": "20261130-171620-m-ch3",
+  "created": "2026-11-30T17:16:20.918743+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xwoA9POm",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-171620-m-ch3/01.jpg",
+    "docs/posts/20261130-171620-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"팬들과의 약속\"... TXT, 첫 캐럴 'Sweet Dreams' 공개\n\n투모로우바이투게더(TXT)가 디지털 싱글 ‘Sweet Dreams’를 30일 정오 각종 음원 사이트를 통해 공개했습니다.\n\n이 곡은 2021년 겨울 다섯 멤버가 전 세계 모아(MOA)를 위해 위버스, 팀 유튜브 채널, 사운드클라우드에 선보였던 첫 캐럴입니다.\n\n올 초 미니 8집 프로모션의 일환으로 팬들의 사연을 받아 그 부탁을 대신 전해주는 이벤트가 진행됐습니다. 이때 ‘Sweet Dreams’의 정식 음원 발매 요청이 쇄도하자, 멤버들은 11월 중 공개를 예고했습니다.\n\n‘Sweet Dreams’는 빈티지한 피아노 연주가 돋보이는 어반 R&B 장르 곡입니다. 코로나19 팬데믹으로 모두가 힘든 시기를 보내던 당시, 성탄절만큼은 포근한 꿈을 꾸고 좋은 일만 가득하기를 바라는 마음을 담았습니다.\n\n한편 투모로우바이투게더는 오늘(30일) 롯데월드 어드벤처에서 팬 1000명과 함께하는 ‘TOMORROW X TOGETHER in MAGIC LAND’를 개최합니다.\n\n사진 출처: 빅히트 뮤직\n\n#투모로우바이투게더 #TXT #TOMORROW_X_TOGETHER #SweetDreams #수빈 #연준 #범규 #태현 #휴닝카이 #캐럴 #롯데월드어드벤처",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "TXT, '팬과의 약속'",
+    "headline_bottom": "디지털 싱글 공개",
+    "subline": "2021년 첫 캐럴, 정식 음원으로 공개",
+    "card_summary": [
+      "TXT가 캐럴 ‘Sweet Dreams’를 공개했다.",
+      "2021년 겨울 팬 모아를 위해 처음 선보인 곡이다.",
+      "팬 요청이 쇄도하자 11월 중 공개를 예고했었다.",
+      "30일 정오 각종 음원 사이트에서 공개됐다."
+    ],
+    "title": "\"팬들과의 약속\"... TXT, 첫 캐럴 'Sweet Dreams' 공개",
+    "body": "투모로우바이투게더(TXT)가 디지털 싱글 ‘Sweet Dreams’를 30일 정오 각종 음원 사이트를 통해 공개했습니다.\n\n이 곡은 2021년 겨울 다섯 멤버가 전 세계 모아(MOA)를 위해 위버스, 팀 유튜브 채널, 사운드클라우드에 선보였던 첫 캐럴입니다.\n\n올 초 미니 8집 프로모션의 일환으로 팬들의 사연을 받아 그 부탁을 대신 전해주는 이벤트가 진행됐습니다. 이때 ‘Sweet Dreams’의 정식 음원 발매 요청이 쇄도하자, 멤버들은 11월 중 공개를 예고했습니다.\n\n‘Sweet Dreams’는 빈티지한 피아노 연주가 돋보이는 어반 R&B 장르 곡입니다. 코로나19 팬데믹으로 모두가 힘든 시기를 보내던 당시, 성탄절만큼은 포근한 꿈을 꾸고 좋은 일만 가득하기를 바라는 마음을 담았습니다.\n\n한편 투모로우바이투게더는 오늘(30일) 롯데월드 어드벤처에서 팬 1000명과 함께하는 ‘TOMORROW X TOGETHER in MAGIC LAND’를 개최합니다.",
+    "hashtags": [
+      "#투모로우바이투게더",
+      "#TXT",
+      "#TOMORROW_X_TOGETHER",
+      "#SweetDreams",
+      "#수빈",
+      "#연준",
+      "#범규",
+      "#태현",
+      "#휴닝카이",
+      "#캐럴",
+      "#롯데월드어드벤처"
+    ],
+    "photo_queries": [
+      "투모로우바이투게더",
+      "TOMORROW X TOGETHER"
+    ],
+    "person": "투모로우바이투게더",
+    "scene_queries": [
+      "Christmas lights night city",
+      "vintage piano close up"
+    ],
+    "fact_checked": true,
+    "press": "헤럴드뮤즈",
+    "url": "https://m.entertain.naver.com/now/article/112/0003814860",
+    "source_title": "TXT, 팬들과 5년 만에 약속 지켰다..첫 캐럴 ‘Sweet Dreams’ 발표",
+    "issue_no": 308
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-171620-m-ch3/_src.jpg",
+    "credit": "빅히트 뮤직",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/112/0003814860",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
