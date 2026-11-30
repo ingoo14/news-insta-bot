@@ -1,0 +1,70 @@
+{
+  "id": "20261130-105623-m-ch2",
+  "created": "2026-11-30T10:56:23.394936+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/FIc7gJMp",
+  "force": false,
+  "images": [
+    "docs/posts/20261130-105623-m-ch2/01.jpg",
+    "docs/posts/20261130-105623-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"한솥밥\"... 고아라, 피치컴퍼니와 전속계약\n\n배우 고아라가 연예기획사 피치컴퍼니와 전속계약을 체결했습니다. 30일 전해진 소식입니다.\n\n고아라는 지난 1월 킹콩 by 스타쉽과 전속계약을 종료한 뒤 새로운 행선지를 물색해 왔습니다. 그가 선택한 곳은 전지현이 설립한 피치컴퍼니입니다.\n\n피치컴퍼니는 전지현이 오랜 시간 함께 일해 온 매니저와 지난해 7월 설립한 신생 연예기획사입니다. 전지현을 필두로 김소현, 차유빈, 그룹 더보이즈 멤버 큐 등이 소속돼 있습니다.\n\n고아라는 2003년 KBS2 성장드라마 '반올림'으로 데뷔했습니다. 2013년 tvN '응답하라 1994'에서 성나정 역을 맡아 폭발적인 사랑을 받았습니다. 이후 '너희들은 포위됐다', '프로듀사', '화랑', '춘화연애담'과 영화 '조선마술사', '귀공자' 등에 출연했습니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#고아라 #GoAra #전지현 #JeonJiHyun #피치컴퍼니 #김소현 #KimSoHyun #차유빈 #더보이즈 #응답하라1994 #전속계약 #배우",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "고아라, '새 둥지'",
+    "headline_bottom": "전지현 소속사 합류",
+    "subline": "김소현과 한솥밥, 약 10개월 만의 새 둥지",
+    "card_summary": [
+      "배우 고아라가 피치컴퍼니와 전속계약을 체결했다.",
+      "1월 킹콩 by 스타쉽과 전속계약 종료 후 새 행선지를 물색했다.",
+      "피치컴퍼니는 전지현이 매니저와 지난해 7월 설립했다.",
+      "김소현, 차유빈, 더보이즈 큐 등이 소속돼 있다."
+    ],
+    "title": "\"한솥밥\"... 고아라, 피치컴퍼니와 전속계약",
+    "body": "배우 고아라가 연예기획사 피치컴퍼니와 전속계약을 체결했습니다. 30일 전해진 소식입니다.\n\n고아라는 지난 1월 킹콩 by 스타쉽과 전속계약을 종료한 뒤 새로운 행선지를 물색해 왔습니다. 그가 선택한 곳은 전지현이 설립한 피치컴퍼니입니다.\n\n피치컴퍼니는 전지현이 오랜 시간 함께 일해 온 매니저와 지난해 7월 설립한 신생 연예기획사입니다. 전지현을 필두로 김소현, 차유빈, 그룹 더보이즈 멤버 큐 등이 소속돼 있습니다.\n\n고아라는 2003년 KBS2 성장드라마 '반올림'으로 데뷔했습니다. 2013년 tvN '응답하라 1994'에서 성나정 역을 맡아 폭발적인 사랑을 받았습니다. 이후 '너희들은 포위됐다', '프로듀사', '화랑', '춘화연애담'과 영화 '조선마술사', '귀공자' 등에 출연했습니다.",
+    "hashtags": [
+      "#고아라",
+      "#GoAra",
+      "#전지현",
+      "#JeonJiHyun",
+      "#피치컴퍼니",
+      "#김소현",
+      "#KimSoHyun",
+      "#차유빈",
+      "#더보이즈",
+      "#응답하라1994",
+      "#전속계약",
+      "#배우"
+    ],
+    "photo_queries": [
+      "고아라",
+      "Go Ara"
+    ],
+    "person": "고아라",
+    "scene_queries": [
+      "Seoul entertainment office building",
+      "Korean actress portrait studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/076/0004470851",
+    "source_title": "[공식] 고아라, 10개월 만에 전지현 품으로…김소현과 한솥밥 먹는다",
+    "issue_no": 296
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261130-105623-m-ch2/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/076/0004470851",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
