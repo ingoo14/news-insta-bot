@@ -1,0 +1,69 @@
+{
+  "id": "20261201-173809-m-ch3",
+  "created": "2026-12-01T17:38:09.818477+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-01T12:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xrzpqZMn",
+  "force": false,
+  "images": [
+    "docs/posts/20261201-173809-m-ch3/01.jpg",
+    "docs/posts/20261201-173809-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"Calling back\"... 드래곤포니 단독 콘서트 개최\n\n밴드 드래곤포니가 약 7개월 만에 단독 콘서트로 팬들을 만납니다.\n\n드래곤포니는 오는 5~6일 양일간 서울 용산구 블루스퀘어 우리WON뱅킹홀에서 단독 콘서트를 엽니다. 최근 발매한 싱글 'Calling back'과 동명의 타이틀로 진행됩니다.\n\n이번 공연에서는 대표곡을 비롯해 일본 발매곡, 미공개곡을 아우르는 다채로운 세트리스트를 선보입니다. 싱글 수록곡 'Back when we were young' 무대도 최초 공개할 예정입니다.\n\n드래곤포니는 2024년 데뷔 당시 '안테나 신인 밴드'로 주목받았습니다. 펜타포트 록 페스티벌, 부산국제록페스티벌, 그랜드 민트 페스티벌 등 굵직한 페스티벌 무대에 올랐고, 도쿄·오사카·타이베이에서 단독공연을 열었습니다.\n\n사진 출처: l안테나\n\n#드래곤포니 #DragonPony #CallingBack #단독콘서트 #블루스퀘어 #안테나 #펜타포트 #부산국제록페스티벌 #그랜드민트페스티벌 #밴드 #콘서트",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "드래곤포니 약 7개월 만에",
+    "headline_bottom": "5~6일 단독 콘서트",
+    "subline": "드래곤포니, 블루스퀘어서 단독 공연",
+    "card_summary": [
+      "드래곤포니가 약 7개월 만에 단독 콘서트를 개최한다.",
+      "5~6일 서울 블루스퀘어 우리WON뱅킹홀에서 양일간 열린다.",
+      "대표곡·일본 발매곡·미공개곡 세트리스트를 선보인다.",
+      "‘Back when we were young’ 최초 공개"
+    ],
+    "title": "\"Calling back\"... 드래곤포니 단독 콘서트 개최",
+    "body": "밴드 드래곤포니가 약 7개월 만에 단독 콘서트로 팬들을 만납니다.\n\n드래곤포니는 오는 5~6일 양일간 서울 용산구 블루스퀘어 우리WON뱅킹홀에서 단독 콘서트를 엽니다. 최근 발매한 싱글 'Calling back'과 동명의 타이틀로 진행됩니다.\n\n이번 공연에서는 대표곡을 비롯해 일본 발매곡, 미공개곡을 아우르는 다채로운 세트리스트를 선보입니다. 싱글 수록곡 'Back when we were young' 무대도 최초 공개할 예정입니다.\n\n드래곤포니는 2024년 데뷔 당시 '안테나 신인 밴드'로 주목받았습니다. 펜타포트 록 페스티벌, 부산국제록페스티벌, 그랜드 민트 페스티벌 등 굵직한 페스티벌 무대에 올랐고, 도쿄·오사카·타이베이에서 단독공연을 열었습니다.",
+    "hashtags": [
+      "#드래곤포니",
+      "#DragonPony",
+      "#CallingBack",
+      "#단독콘서트",
+      "#블루스퀘어",
+      "#안테나",
+      "#펜타포트",
+      "#부산국제록페스티벌",
+      "#그랜드민트페스티벌",
+      "#밴드",
+      "#콘서트"
+    ],
+    "photo_queries": [
+      "드래곤포니",
+      "Dragon Pony"
+    ],
+    "person": "드래곤포니",
+    "scene_queries": [
+      "concert stage lights band",
+      "Blue Square concert hall Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/009/0005771751",
+    "source_title": "‘단독 콘서트 D-4’ 드래곤포니, 미공개곡→일본 발매곡 무대 예고",
+    "issue_no": 335
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261201-173809-m-ch3/_src.jpg",
+    "credit": "l안테나",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/009/0005771751",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
