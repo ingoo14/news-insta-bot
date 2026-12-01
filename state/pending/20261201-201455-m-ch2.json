@@ -1,0 +1,66 @@
+{
+  "id": "20261201-201455-m-ch2",
+  "created": "2026-12-01T20:14:55.008601+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xaTjvj44",
+  "force": false,
+  "images": [
+    "docs/posts/20261201-201455-m-ch2/01.jpg",
+    "docs/posts/20261201-201455-m-ch2/02.jpg"
+  ],
+  "caption": "📌 “데뷔 33년 만의 첫 악역”... 장근석 출연 검토\n\n배우 장근석 측이 1일 스타뉴스에 SBS 새 금토드라마 '화폐개혁' 출연을 긍정적으로 검토 중이라고 밝혔습니다.\n\n'화폐개혁'은 내년 방영 예정이며, 밑바닥 인생을 살아가던 유일한에게 생면부지 아버지의 부고와 함께 1조 원의 상속 기회가 찾아오면서 벌어지는 이야기를 그립니다. 동명의 카카오웹툰이 원작입니다.\n\n장근석은 유일한과 대립하는 재벌 2세 역을 제안받은 것으로 알려졌습니다. 유일한 역은 배우 허남준이 제안을 받고 검토 중입니다.\n\n장근석이 출연을 확정하면 데뷔 33년 만의 첫 악역 연기가 됩니다.\n\n\n#장근석 #JangGeunSuk #화폐개혁 #SBS #금토드라마 #허남준 #카카오웹툰 #드라마 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "장근석, '화폐개혁' 검토",
+    "headline_bottom": "출연 긍정 검토",
+    "subline": "데뷔 33년 만의 첫 악역 도전",
+    "card_summary": [
+      "장근석 측이 '화폐개혁' 출연을 긍정 검토 중이라고 밝혔다.",
+      "SBS 새 금토드라마로 내년 방영 예정이다.",
+      "장근석은 재벌 2세 역을 제안받은 것으로 알려졌다."
+    ],
+    "title": "“데뷔 33년 만의 첫 악역”... 장근석 출연 검토",
+    "body": "배우 장근석 측이 1일 스타뉴스에 SBS 새 금토드라마 '화폐개혁' 출연을 긍정적으로 검토 중이라고 밝혔습니다.\n\n'화폐개혁'은 내년 방영 예정이며, 밑바닥 인생을 살아가던 유일한에게 생면부지 아버지의 부고와 함께 1조 원의 상속 기회가 찾아오면서 벌어지는 이야기를 그립니다. 동명의 카카오웹툰이 원작입니다.\n\n장근석은 유일한과 대립하는 재벌 2세 역을 제안받은 것으로 알려졌습니다. 유일한 역은 배우 허남준이 제안을 받고 검토 중입니다.\n\n장근석이 출연을 확정하면 데뷔 33년 만의 첫 악역 연기가 됩니다.",
+    "hashtags": [
+      "#장근석",
+      "#JangGeunSuk",
+      "#화폐개혁",
+      "#SBS",
+      "#금토드라마",
+      "#허남준",
+      "#카카오웹툰",
+      "#드라마",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "장근석",
+      "Jang Geun-suk"
+    ],
+    "person": "장근석",
+    "scene_queries": [
+      "Seoul television studio",
+      "drama set lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003491379",
+    "source_title": "장근석, 데뷔 33년 만 악역 맡나 \"'화폐개혁' 출연 긍정 검토\"[공식]",
+    "issue_no": 339
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261201-201455-m-ch2/_src.jpg",
+    "credit": "",
+    "license": "",
+    "page": "",
+    "source": "",
+    "kind": "직접 전송"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
