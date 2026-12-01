@@ -1,0 +1,69 @@
+{
+  "id": "20261201-155912-m-ch2",
+  "created": "2026-12-01T15:59:12.002773+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-01T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GSQ0RuUw",
+  "force": false,
+  "images": [
+    "docs/posts/20261201-155912-m-ch2/01.jpg",
+    "docs/posts/20261201-155912-m-ch2/02.jpg"
+  ],
+  "caption": "📌 에스파, 美 디즈니 연말 특집서 '산타 베이비' 첫 무대\n\n에스파가 미국 디즈니의 연말 특집 프로그램 '더 원더풀 월드 오브 디즈니: 홀리데이 스펙태큘러'에 출연했습니다. 이 방송은 지난 11월 30일(현지시간) 미국 ABC에서 전파를 탔습니다.\n\n에스파는 플로리다주 올랜도의 월트 디즈니 월드 매직 킹덤 파크를 배경으로 무대를 꾸몄습니다. 최근 발매한 '산타 베이비'와 영어 버전 '키스 앤 텔'을 선보였고, '산타 베이비' 무대는 이번에 처음 공개됐습니다.\n\n방송은 데릭 허프가 진행을, 퀸타 브런슨이 내레이션을 맡았습니다. 켈리 클락슨, 매디슨 비어, 앨라니스 모리셋, 앤서니 라모스 등도 함께 출연했습니다.\n\n에스파는 12월 25일 TV아사히 계열 채널에서 생방송되는 '뮤직 스테이션 슈퍼 라이브 2026'에도 출연할 예정입니다.\n\n사진 출처: 티브이데일리. All rights reserved.\n\n#에스파 #aespa #디즈니 #WonderfulWorldofDisney #산타베이비 #SantaBaby #KISSNTELL #MagicKingdom #디즈니홀리데이 #MUSICSTATIONSUPERLIVE2026 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "에스파, 디즈니 특집 출격",
+    "headline_bottom": "산타 베이비 첫 무대",
+    "subline": "美 디즈니 홀리데이 스펙태큘러 출연",
+    "card_summary": [
+      "에스파가 미국 디즈니 연말 특집에 출연했다.",
+      "지난 11월 30일(현지시간) 미국 ABC에서 방송됐다.",
+      "매직 킹덤 파크에서 '산타 베이비' 첫 무대를 펼쳤다.",
+      "'키스 앤 텔' 영어 버전도 함께 선보였다."
+    ],
+    "title": "에스파, 美 디즈니 연말 특집서 '산타 베이비' 첫 무대",
+    "body": "에스파가 미국 디즈니의 연말 특집 프로그램 '더 원더풀 월드 오브 디즈니: 홀리데이 스펙태큘러'에 출연했습니다. 이 방송은 지난 11월 30일(현지시간) 미국 ABC에서 전파를 탔습니다.\n\n에스파는 플로리다주 올랜도의 월트 디즈니 월드 매직 킹덤 파크를 배경으로 무대를 꾸몄습니다. 최근 발매한 '산타 베이비'와 영어 버전 '키스 앤 텔'을 선보였고, '산타 베이비' 무대는 이번에 처음 공개됐습니다.\n\n방송은 데릭 허프가 진행을, 퀸타 브런슨이 내레이션을 맡았습니다. 켈리 클락슨, 매디슨 비어, 앨라니스 모리셋, 앤서니 라모스 등도 함께 출연했습니다.\n\n에스파는 12월 25일 TV아사히 계열 채널에서 생방송되는 '뮤직 스테이션 슈퍼 라이브 2026'에도 출연할 예정입니다.",
+    "hashtags": [
+      "#에스파",
+      "#aespa",
+      "#디즈니",
+      "#WonderfulWorldofDisney",
+      "#산타베이비",
+      "#SantaBaby",
+      "#KISSNTELL",
+      "#MagicKingdom",
+      "#디즈니홀리데이",
+      "#MUSICSTATIONSUPERLIVE2026",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "에스파",
+      "aespa"
+    ],
+    "person": "에스파",
+    "scene_queries": [
+      "Magic Kingdom Park Orlando",
+      "Christmas stage lights concert"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/440/0000054685",
+    "source_title": "에스파, 美 디즈니 연말 특집 출격…'산타 베이비' 무대 최초 공개",
+    "issue_no": 331
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261201-155912-m-ch2/_src.jpg",
+    "credit": "티브이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/440/0000054685",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
