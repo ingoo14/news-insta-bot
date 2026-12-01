@@ -1,0 +1,66 @@
+{
+  "id": "20261201-173603-m-ch3",
+  "created": "2026-12-01T17:36:03.948938+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-01T11:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/IIDkw2Vi",
+  "force": false,
+  "images": [
+    "docs/posts/20261201-173603-m-ch3/01.jpg",
+    "docs/posts/20261201-173603-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"팬 결혼식에 깜짝 축가\"... 던, 영상 화제\n\n가수 던(본명 김효종)이 팬의 결혼식에 깜짝 등장해 화제가 되고 있습니다.\n한 네티즌이 29일 자신의 소셜 계정에 던의 축가 현장 영상을 공개했습니다. 영상 속 던은 작은 꽃을 든 채 마이크를 잡고 결혼식장 출입구에 쪼그려 앉아, 하객들을 향해 조용히 해달라는 제스처를 취했습니다.\n신랑이 1절을 마치자 던이 2절을 이어 부르며 결혼식장 안으로 들어섰습니다. 노래를 마친 던은 팬과 포옹을 나누며 결혼을 축하했습니다.\n해당 영상은 30일 오후 5시 기준 조회수 98만 회를 넘겼습니다. 던은 2016년 그룹 펜타곤으로 데뷔했으며, 2018년 팀을 떠났습니다. 현재 MBC 예능 '나 혼자 산다'에 비고정으로 출연 중입니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#던 #김효종 #펜타곤 #PENTAGON #나혼자산다 #MBC #축가 #팬결혼식 #연예뉴스 #연예",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "던, 팬 결혼식 깜짝 축가",
+    "headline_bottom": "조회수 98만 돌파",
+    "subline": "팬 결혼식 찾아가 축가 선물",
+    "card_summary": [
+      "가수 던이 팬의 결혼식에 깜짝 등장했다.",
+      "신랑의 1절에 이어 2절을 부르며 결혼식장에 들어섰다.",
+      "관련 영상은 30일 오후 5시 기준 조회수 98만 회를 넘었다."
+    ],
+    "title": "\"팬 결혼식에 깜짝 축가\"... 던, 영상 화제",
+    "body": "가수 던(본명 김효종)이 팬의 결혼식에 깜짝 등장해 화제가 되고 있습니다.\n한 네티즌이 29일 자신의 소셜 계정에 던의 축가 현장 영상을 공개했습니다. 영상 속 던은 작은 꽃을 든 채 마이크를 잡고 결혼식장 출입구에 쪼그려 앉아, 하객들을 향해 조용히 해달라는 제스처를 취했습니다.\n신랑이 1절을 마치자 던이 2절을 이어 부르며 결혼식장 안으로 들어섰습니다. 노래를 마친 던은 팬과 포옹을 나누며 결혼을 축하했습니다.\n해당 영상은 30일 오후 5시 기준 조회수 98만 회를 넘겼습니다. 던은 2016년 그룹 펜타곤으로 데뷔했으며, 2018년 팀을 떠났습니다. 현재 MBC 예능 '나 혼자 산다'에 비고정으로 출연 중입니다.",
+    "hashtags": [
+      "#던",
+      "#김효종",
+      "#펜타곤",
+      "#PENTAGON",
+      "#나혼자산다",
+      "#MBC",
+      "#축가",
+      "#팬결혼식",
+      "#연예뉴스",
+      "#연예"
+    ],
+    "photo_queries": [
+      "던"
+    ],
+    "person": "던",
+    "scene_queries": [
+      "wedding ceremony hall flowers",
+      "singer microphone stage lights"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/ranking/article/117/0004129267",
+    "source_title": "\"그동안 몰라봐서 미안\"...던, 연예계 대표 '집돌이'인데 팬 결혼식 깜짝 축가 미담",
+    "issue_no": 334
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261201-173603-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/117/0004129267",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
