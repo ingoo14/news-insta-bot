@@ -1,0 +1,70 @@
+{
+  "id": "20261201-115541-m-ch2",
+  "created": "2026-12-01T11:55:41.260304+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-01T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5jXlbAlh",
+  "force": false,
+  "images": [
+    "docs/posts/20261201-115541-m-ch2/01.jpg",
+    "docs/posts/20261201-115541-m-ch2/02.jpg"
+  ],
+  "caption": "📌 호시, 십자인대 부상으로 의병 전역\n\n세븐틴 호시가 11월 30일 의병 전역했습니다. 소속사 플레디스 엔터테인먼트는 1일 팬 소통 플랫폼 위버스를 통해 이같이 전했습니다.\n\n호시는 지난 9월 지상군 공연팀 연습 중 우측 전방십자인대가 완전히 파열되는 부상을 입고 수술을 받았으며, 이후 치료와 재활을 이어왔습니다.\n\n소속사는 정상적인 군 복무가 어렵다고 판단돼 군 당국의 심의를 거쳐 의병 전역하게 됐다고 설명했습니다.\n\n호시는 당분간 수술 부위 회복에 전념할 계획입니다. 경과를 살핀 뒤 의료진과 충분히 논의해 공식 활동 복귀 시점을 정할 예정입니다.\n\n사진 출처: 플레디스 엔터테인먼트 제공\n\n#세븐틴 #SEVENTEEN #호시 #HOSHI #플레디스엔터테인먼트 #PLEDIS #의병전역 #위버스 #K팝 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "호시, '의병 전역'",
+    "headline_bottom": "11월 30일 전역",
+    "subline": "십자인대 부상 후 재활에 전념",
+    "card_summary": [
+      "세븐틴 호시가 11월 30일 의병 전역했다.",
+      "9월 연습 중 우측 전방십자인대 완전 파열로 수술",
+      "정상 군 복무가 어려워 군 당국 심의를 거쳐 결정됐다.",
+      "소속사는 회복 경과를 본 뒤 복귀 시점을 정하겠다고 했다."
+    ],
+    "title": "호시, 십자인대 부상으로 의병 전역",
+    "body": "세븐틴 호시가 11월 30일 의병 전역했습니다. 소속사 플레디스 엔터테인먼트는 1일 팬 소통 플랫폼 위버스를 통해 이같이 전했습니다.\n\n호시는 지난 9월 지상군 공연팀 연습 중 우측 전방십자인대가 완전히 파열되는 부상을 입고 수술을 받았으며, 이후 치료와 재활을 이어왔습니다.\n\n소속사는 정상적인 군 복무가 어렵다고 판단돼 군 당국의 심의를 거쳐 의병 전역하게 됐다고 설명했습니다.\n\n호시는 당분간 수술 부위 회복에 전념할 계획입니다. 경과를 살핀 뒤 의료진과 충분히 논의해 공식 활동 복귀 시점을 정할 예정입니다.",
+    "hashtags": [
+      "#세븐틴",
+      "#SEVENTEEN",
+      "#호시",
+      "#HOSHI",
+      "#플레디스엔터테인먼트",
+      "#PLEDIS",
+      "#의병전역",
+      "#위버스",
+      "#K팝",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "호시",
+      "Hoshi",
+      "세븐틴",
+      "SEVENTEEN"
+    ],
+    "person": "호시",
+    "scene_queries": [
+      "Korean taekwondo dojo",
+      "physical therapy rehabilitation gym"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/079/0004215648",
+    "source_title": "세븐틴 호시, 십자인대 완전 파열→의병 전역",
+    "issue_no": 325
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261201-115541-m-ch2/_src.jpg",
+    "credit": "플레디스 엔터테인먼트 제공",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/079/0004215648",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
