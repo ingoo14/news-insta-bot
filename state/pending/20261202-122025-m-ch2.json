@@ -1,0 +1,68 @@
+{
+  "id": "20261202-122025-m-ch2",
+  "created": "2026-12-02T12:20:25.670417+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/54KTUp5B",
+  "force": false,
+  "images": [
+    "docs/posts/20261202-122025-m-ch2/01.jpg",
+    "docs/posts/20261202-122025-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"작은 것들의 언어\"... 다니엘, 12월 호주서 프로젝트\n\n뉴진스 출신 다니엘이 12월 6~7일 호주 멜버른에서 컴패션(Compassion)과 함께하는 '작은 것들의 언어(Language of Little Things)' 프로젝트를 선보입니다.\n\n다니엘은 지난 1일 자신의 SNS에 프로젝트 이름과 일정을 올리고, 현지에서 팬들과 만나고 싶다는 뜻을 전했습니다. 행사 장소는 추후 공지할 예정입니다.\n\n이날 게시물에는 세부 프로그램 설명 없이, 하늘색 카디건을 입고 잔디밭에 누운 다니엘의 사진이 담겼습니다.\n\n컴패션은 빈곤 아동을 지원하는 기독교계 국제어린이양육기구로 추정됩니다.\n\n사진 출처: 다니엘 인스타그램 계정\n\n#다니엘 #Daniel #뉴진스 #NewJeans #작은것들의언어 #LanguageOfLittleThings #컴패션 #Compassion #멜버른 #Melbourne #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "다니엘, 호주서 프로젝트",
+    "headline_bottom": "12월 6~7일 멜버른",
+    "subline": "'작은 것들의 언어' 프로젝트 진행",
+    "card_summary": [
+      "다니엘이 12월 6~7일 호주에서 프로젝트를 선보인다.",
+      "컴패션과 함께하는 '작은 것들의 언어' 프로젝트다.",
+      "현지 팬들과 만나고 싶다는 뜻, 장소는 추후 공지."
+    ],
+    "title": "\"작은 것들의 언어\"... 다니엘, 12월 호주서 프로젝트",
+    "body": "뉴진스 출신 다니엘이 12월 6~7일 호주 멜버른에서 컴패션(Compassion)과 함께하는 '작은 것들의 언어(Language of Little Things)' 프로젝트를 선보입니다.\n\n다니엘은 지난 1일 자신의 SNS에 프로젝트 이름과 일정을 올리고, 현지에서 팬들과 만나고 싶다는 뜻을 전했습니다. 행사 장소는 추후 공지할 예정입니다.\n\n이날 게시물에는 세부 프로그램 설명 없이, 하늘색 카디건을 입고 잔디밭에 누운 다니엘의 사진이 담겼습니다.\n\n컴패션은 빈곤 아동을 지원하는 기독교계 국제어린이양육기구로 추정됩니다.",
+    "hashtags": [
+      "#다니엘",
+      "#Daniel",
+      "#뉴진스",
+      "#NewJeans",
+      "#작은것들의언어",
+      "#LanguageOfLittleThings",
+      "#컴패션",
+      "#Compassion",
+      "#멜버른",
+      "#Melbourne",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "다니엘",
+      "Daniel"
+    ],
+    "person": "다니엘",
+    "scene_queries": [
+      "Melbourne city street",
+      "lawn picnic sunny day"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/now/article/312/0000787173",
+    "source_title": "'뉴진스 출신' 다니엘, 330억 소송 진행 중 팬과 만나나…호주서 행사 연다",
+    "issue_no": 343
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261202-122025-m-ch2/_src.jpg",
+    "credit": "다니엘 인스타그램 계정",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/312/0000787173",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
