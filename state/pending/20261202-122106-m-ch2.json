@@ -1,0 +1,70 @@
+{
+  "id": "20261202-122106-m-ch2",
+  "created": "2026-12-02T12:21:06.453021+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xTy059Bi",
+  "force": false,
+  "images": [
+    "docs/posts/20261202-122106-m-ch2/01.jpg",
+    "docs/posts/20261202-122106-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"도쿄 돔 입성\"... 엔하이픈, 일본 차트 2위 잇따라\n\n그룹 엔하이픈이 지난달 27일 스핀오프 싱글 'THE SIN : PARALLEL WORLD'를 선보였습니다. 이 음반은 일본 주요 음악 차트에서 잇따라 좋은 성적을 거뒀습니다.\n\n오리콘 최신 차트(12월 7일 자)에서 주간 싱글 랭킹 2위에 올랐습니다. 발매 당일 데일리 싱글 랭킹에서는 10만 5522장을 판매하며 1위를 기록했고, 빌보드 재팬 톱 싱글 세일즈 차트에서도 2위에 이름을 올렸습니다.\n\n국내에서는 한터차트 집계 기준 발매 첫 주인 11월 23~29일 총 81만 4209장이 판매돼 주간 음반 차트 1위를 차지했습니다.\n\n빌보드 '2026 연간 차트'에서는 3개 부문 톱10에 이름을 올렸습니다. 월드 앨범 차트에서는 미니 7집 'THE SIN : VANISH'가 5위, 미니 8집 'THE SIN : BLISS'가 11위에 올랐고, 월드 앨범 아티스트 부문에서는 2위를 기록했습니다.\n\n엔하이픈은 지난 1일 도쿄 돔에서 'ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN'의 막을 올렸으며, 2일에는 같은 장소에서 두 번째 공연을 진행하며 일본 팬들과 만납니다.\n\n사진 출처: 티브이데일리. All rights reserved.\n\n#엔하이픈 #ENHYPEN #THESIN #PARALLELWORLD #오리콘 #빌보드재팬 #빌보드 #한터차트 #도쿄돔 #BLOODSAGA #일본투어 #케이팝",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "엔하이픈, 오리콘 2위",
+    "headline_bottom": "도쿄 돔 입성",
+    "subline": "스핀오프 싱글 일본 차트 성적과 도쿄 돔 공연",
+    "card_summary": [
+      "11월 27일 스핀오프 싱글이 발매됐다.",
+      "오리콘 주간 싱글 2위, 빌보드 재팬 2위에 올랐다.",
+      "한터차트 첫 주 81만 4209장으로 주간 음반 1위다.",
+      "1일 도쿄 돔에서 일본 4대 돔 투어가 시작됐다."
+    ],
+    "title": "\"도쿄 돔 입성\"... 엔하이픈, 일본 차트 2위 잇따라",
+    "body": "그룹 엔하이픈이 지난달 27일 스핀오프 싱글 'THE SIN : PARALLEL WORLD'를 선보였습니다. 이 음반은 일본 주요 음악 차트에서 잇따라 좋은 성적을 거뒀습니다.\n\n오리콘 최신 차트(12월 7일 자)에서 주간 싱글 랭킹 2위에 올랐습니다. 발매 당일 데일리 싱글 랭킹에서는 10만 5522장을 판매하며 1위를 기록했고, 빌보드 재팬 톱 싱글 세일즈 차트에서도 2위에 이름을 올렸습니다.\n\n국내에서는 한터차트 집계 기준 발매 첫 주인 11월 23~29일 총 81만 4209장이 판매돼 주간 음반 차트 1위를 차지했습니다.\n\n빌보드 '2026 연간 차트'에서는 3개 부문 톱10에 이름을 올렸습니다. 월드 앨범 차트에서는 미니 7집 'THE SIN : VANISH'가 5위, 미니 8집 'THE SIN : BLISS'가 11위에 올랐고, 월드 앨범 아티스트 부문에서는 2위를 기록했습니다.\n\n엔하이픈은 지난 1일 도쿄 돔에서 'ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN'의 막을 올렸으며, 2일에는 같은 장소에서 두 번째 공연을 진행하며 일본 팬들과 만납니다.",
+    "hashtags": [
+      "#엔하이픈",
+      "#ENHYPEN",
+      "#THESIN",
+      "#PARALLELWORLD",
+      "#오리콘",
+      "#빌보드재팬",
+      "#빌보드",
+      "#한터차트",
+      "#도쿄돔",
+      "#BLOODSAGA",
+      "#일본투어",
+      "#케이팝"
+    ],
+    "photo_queries": [
+      "엔하이픈",
+      "ENHYPEN"
+    ],
+    "person": "엔하이픈",
+    "scene_queries": [
+      "Tokyo Dome concert stage",
+      "K-pop group concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/440/0000054757",
+    "source_title": "엔하이픈, 일본 열도 달궜다…오리콘 2위 찍고 도쿄 돔 입성",
+    "issue_no": 343
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261202-122106-m-ch2/_src.jpg",
+    "credit": "티브이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/440/0000054757",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
