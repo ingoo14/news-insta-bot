@@ -1,0 +1,67 @@
+{
+  "id": "20261202-143606-m-ch3",
+  "created": "2026-12-02T14:36:06.605754+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-02T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GrgKblBp",
+  "force": false,
+  "images": [
+    "docs/posts/20261202-143606-m-ch3/01.jpg",
+    "docs/posts/20261202-143606-m-ch3/02.jpg"
+  ],
+  "caption": "📌 '여전히 싱그러운' 김태리, 브랜드 촬영 비하인드 공개\n\n배우 김태리가 프리미엄 패션 및 라이프스타일 브랜드와 진행한 촬영의 비하인드 사진을 소속사 매니지먼트mmm이 3일 공개했습니다.\n\n공개된 사진 속 김태리는 따사로운 햇살과 싱그러운 나뭇잎 등 청량한 풍경을 배경으로 편안한 분위기 속에서 자유로운 일상을 만끽하고 있습니다.\n\n담백하면서도 감각적인 캐주얼룩으로 건강미를 드러냈습니다. 스포티한 스타일이 어우러져 특유의 세련된 매력을 돋보이게 했습니다.\n\n한편 김태리는 차기작 '언니 이번 생엔 내가 왕비야' 준비에 한창입니다. 인기 웹소설 원작을 드라마로 재해석한 작품으로, 극 중 아리 역을 연기합니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#김태리 #KimTaeri #매니지먼트mmm #언니이번생엔내가왕비야 #배우화보 #김태리화보 #연예뉴스 #드라마 #Kdrama",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "김태리, 캐주얼룩 화보",
+    "headline_bottom": "화보 비하인드 공개",
+    "subline": "프리미엄 브랜드 촬영 비하인드",
+    "card_summary": [
+      "김태리가 프리미엄 패션·라이프스타일 브랜드와 촬영했다.",
+      "소속사 매니지먼트mmm이 3일 비하인드 사진을 공개했다.",
+      "차기작 '언니 이번 생엔 내가 왕비야' 준비에 한창이다.",
+      "극 중 아리 역을 연기한다."
+    ],
+    "title": "'여전히 싱그러운' 김태리, 브랜드 촬영 비하인드 공개",
+    "body": "배우 김태리가 프리미엄 패션 및 라이프스타일 브랜드와 진행한 촬영의 비하인드 사진을 소속사 매니지먼트mmm이 3일 공개했습니다.\n\n공개된 사진 속 김태리는 따사로운 햇살과 싱그러운 나뭇잎 등 청량한 풍경을 배경으로 편안한 분위기 속에서 자유로운 일상을 만끽하고 있습니다.\n\n담백하면서도 감각적인 캐주얼룩으로 건강미를 드러냈습니다. 스포티한 스타일이 어우러져 특유의 세련된 매력을 돋보이게 했습니다.\n\n한편 김태리는 차기작 '언니 이번 생엔 내가 왕비야' 준비에 한창입니다. 인기 웹소설 원작을 드라마로 재해석한 작품으로, 극 중 아리 역을 연기합니다.",
+    "hashtags": [
+      "#김태리",
+      "#KimTaeri",
+      "#매니지먼트mmm",
+      "#언니이번생엔내가왕비야",
+      "#배우화보",
+      "#김태리화보",
+      "#연예뉴스",
+      "#드라마",
+      "#Kdrama"
+    ],
+    "photo_queries": [
+      "김태리",
+      "Kim Tae-ri"
+    ],
+    "person": "김태리",
+    "scene_queries": [
+      "sunny park Seoul casual fashion",
+      "fresh green leaves sunlight"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/076/0004471583",
+    "source_title": "김태리, 36세 맞아? '46kg 탄탄' 몸매에 청량미까지..건강미 폭발",
+    "issue_no": 351
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261202-143606-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/076/0004471583",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
