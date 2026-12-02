@@ -1,0 +1,70 @@
+{
+  "id": "20261202-143840-m-ch3",
+  "created": "2026-12-02T14:38:40.233399+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GgUCm6Y7",
+  "force": false,
+  "images": [
+    "docs/posts/20261202-143840-m-ch3/01.jpg",
+    "docs/posts/20261202-143840-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"행복해야 돼\"... 허가윤, 전지윤과 웨딩드레스 사진 공개\n\n그룹 포미닛 출신 허가윤이 최근 결혼한 전지윤과 함께 찍은 사진을 공개했습니다. 2일 허가윤은 자신의 계정에 친구 전지윤의 행복을 바란다는 글과 여러 장의 사진을 올렸습니다.\n\n사진 속 전지윤은 웨딩드레스를, 허가윤은 비슷한 디자인의 흰색 드레스를 입어 쌍둥이 같은 모습을 보였습니다. 두 사람은 서로 어깨를 기대고 과자를 나눠 먹거나, 머리를 맞대고 하트를 만드는 모습을 담았습니다.\n\n전지윤은 지난달 22일 서울 모처에서 비연예인 연인과 결혼식을 올렸습니다. 허가윤은 결혼식 다음 날인 23일에도 결혼식 현장과 자신이 축사하는 영상을 공유했습니다.\n\n전지윤은 해당 게시물 댓글에 이모티콘으로 답했습니다. 두 사람은 2009년 그룹 포미닛으로 함께 데뷔해 다수의 히트곡으로 사랑받았습니다.\n\n사진 출처: 엑스포츠뉴스. All rights reserved.\n\n#허가윤 #전지윤 #포미닛 #4Minute #전지윤결혼 #웨딩드레스 #우정 #연예뉴스 #HeoGaYoon #JeonJiYoon",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "허가윤, 전지윤과 '우정'",
+    "headline_bottom": "웨딩드레스 사진 공개",
+    "subline": "친구 전지윤의 결혼에 애틋한 마음 전해",
+    "card_summary": [
+      "포미닛 출신 허가윤이 전지윤과 찍은 사진을 공개했다.",
+      "허가윤은 친구 전지윤의 행복을 바란다는 글을 올렸다.",
+      "두 사람은 비슷한 흰색 드레스를 입고 다정한 모습을 보였다.",
+      "전지윤은 지난달 22일 비연예인 연인과 결혼식을 올렸다."
+    ],
+    "title": "\"행복해야 돼\"... 허가윤, 전지윤과 웨딩드레스 사진 공개",
+    "body": "그룹 포미닛 출신 허가윤이 최근 결혼한 전지윤과 함께 찍은 사진을 공개했습니다. 2일 허가윤은 자신의 계정에 친구 전지윤의 행복을 바란다는 글과 여러 장의 사진을 올렸습니다.\n\n사진 속 전지윤은 웨딩드레스를, 허가윤은 비슷한 디자인의 흰색 드레스를 입어 쌍둥이 같은 모습을 보였습니다. 두 사람은 서로 어깨를 기대고 과자를 나눠 먹거나, 머리를 맞대고 하트를 만드는 모습을 담았습니다.\n\n전지윤은 지난달 22일 서울 모처에서 비연예인 연인과 결혼식을 올렸습니다. 허가윤은 결혼식 다음 날인 23일에도 결혼식 현장과 자신이 축사하는 영상을 공유했습니다.\n\n전지윤은 해당 게시물 댓글에 이모티콘으로 답했습니다. 두 사람은 2009년 그룹 포미닛으로 함께 데뷔해 다수의 히트곡으로 사랑받았습니다.",
+    "hashtags": [
+      "#허가윤",
+      "#전지윤",
+      "#포미닛",
+      "#4Minute",
+      "#전지윤결혼",
+      "#웨딩드레스",
+      "#우정",
+      "#연예뉴스",
+      "#HeoGaYoon",
+      "#JeonJiYoon"
+    ],
+    "photo_queries": [
+      "허가윤",
+      "Heo Ga-yoon",
+      "전지윤",
+      "Jeon Ji-yoon"
+    ],
+    "person": "허가윤",
+    "scene_queries": [
+      "white wedding dress bride",
+      "two friends celebration smiling"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/311/0002086066",
+    "source_title": "허가윤, '새신부' 전지윤과 나란히 드레스 입었다…\"행복해야 돼\" 변함없는 우정 [★해시태그]",
+    "issue_no": 351
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261202-143840-m-ch3/_src.jpg",
+    "credit": "엑스포츠뉴스. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/311/0002086066",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
