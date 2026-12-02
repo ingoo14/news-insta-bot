@@ -1,0 +1,67 @@
+{
+  "id": "20261202-171808-m-ch3",
+  "created": "2026-12-02T17:18:08.239539+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/IDkjCu9m",
+  "force": false,
+  "images": [
+    "docs/posts/20261202-171808-m-ch3/01.jpg",
+    "docs/posts/20261202-171808-m-ch3/02.jpg"
+  ],
+  "caption": "📌 송지은, 44일 만에 유튜브 MC로 복귀\n\n그룹 시크릿 출신 송지은이 유튜브 채널 '새롭게하소서'의 MC로 44일 만에 모습을 드러냈습니다. 2일 공개된 영상에서 송지은은 밝은 얼굴로 시청자들 앞에 다시 섰습니다.\n\n송지은은 앞서 이 채널의 MC로 활약했으나, 지난 10월 19일 공개된 영상을 마지막으로 한동안 모습을 비추지 않았습니다. 이로 인해 하차설까지 불거졌습니다.\n\n이에 누리꾼들은 \"더 자주자주 나와 주세요\", \"기다렸어요\" 등의 반응을 보이며 송지은을 반겼습니다.\n\n사진 출처: 엑스포츠뉴스. All rights reserved.\n\n#송지은 #SongJieun #시크릿 #Secret #새롭게하소서 #유튜브 #MC복귀 #연예뉴스 #연예",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "송지은, 44일 만의 복귀",
+    "headline_bottom": "유튜브 MC 복귀",
+    "subline": "유튜브 '새롭게하소서'에서 다시 MC로 등장",
+    "card_summary": [
+      "송지은이 44일 만에 MC로 모습을 드러냈다.",
+      "지난 10월 19일 공개 영상 이후 한동안 모습을 비추지 않았다.",
+      "유튜브 채널 '새롭게하소서' 영상이 2일 공개됐다."
+    ],
+    "title": "송지은, 44일 만에 유튜브 MC로 복귀",
+    "body": "그룹 시크릿 출신 송지은이 유튜브 채널 '새롭게하소서'의 MC로 44일 만에 모습을 드러냈습니다. 2일 공개된 영상에서 송지은은 밝은 얼굴로 시청자들 앞에 다시 섰습니다.\n\n송지은은 앞서 이 채널의 MC로 활약했으나, 지난 10월 19일 공개된 영상을 마지막으로 한동안 모습을 비추지 않았습니다. 이로 인해 하차설까지 불거졌습니다.\n\n이에 누리꾼들은 \"더 자주자주 나와 주세요\", \"기다렸어요\" 등의 반응을 보이며 송지은을 반겼습니다.",
+    "hashtags": [
+      "#송지은",
+      "#SongJieun",
+      "#시크릿",
+      "#Secret",
+      "#새롭게하소서",
+      "#유튜브",
+      "#MC복귀",
+      "#연예뉴스",
+      "#엑스포츠뉴스",
+      "#연예"
+    ],
+    "photo_queries": [
+      "송지은",
+      "Song Ji-eun"
+    ],
+    "person": "송지은",
+    "scene_queries": [
+      "YouTube studio set",
+      "TV show host microphone"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/311/0002086024",
+    "source_title": "'박위♥' 송지은, 한동안 안 보이더니…44일만 밝은 얼굴로 MC 복귀",
+    "issue_no": 356
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261202-171808-m-ch3/_src.jpg",
+    "credit": "엑스포츠뉴스. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/311/0002086024",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
