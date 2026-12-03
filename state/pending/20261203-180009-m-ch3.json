@@ -1,0 +1,72 @@
+{
+  "id": "20261203-180009-m-ch3",
+  "created": "2026-12-03T18:00:09.528157+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-03T09:15:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xsZDLlLj",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-180009-m-ch3/01.jpg",
+    "docs/posts/20261203-180009-m-ch3/02.jpg"
+  ],
+  "caption": "📌 유튜버 “박위 측으로부터 저작권 신고 당했다” 주장\n\n유튜브 채널 ‘이슈라이크’는 지난 2일 박위 측으로부터 저작권 위반 신고를 당했다고 밝혔습니다.\n\n채널 측은 ‘박위 KTX 사건 원본 영상 총정리’ 영상이 지난 10월 29일 저작권 삭제 요청으로 내려갔으며, 삭제 요청자로 박위의 채널 ‘위라클 WERACLE’이 명시됐다고 설명했습니다. 이어 저작권 경고 1회도 받았다고 덧붙였습니다.\n\n다만 박위가 직접 신고했는지, 실제 저작권 침해가 있었는지 등 구체적인 경위는 확인되지 않았습니다.\n\n박위는 지난 8월 KTX 낙상 사고 CCTV 영상 공개로 논란이 불거진 후 영상을 삭제하고 사과했습니다. 이후 예정된 일정이 취소되고 서울시 홍보대사직에서도 자진 사임했습니다.\n\n한편 송지은은 지난 2일 CBS ‘새롭게하소서’ MC로 복귀하며 44일 만에 방송에 모습을 드러냈습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#박위 #Park Wi #위라클 #WERACLE #송지은 #새롭게하소서 #CBS #이슈라이크 #KTX #유튜버 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박위 저작권 신고",
+    "headline_bottom": "유튜버 측 주장",
+    "subline": "채널 측 주장, 경위는 확인 안 돼",
+    "card_summary": [
+      "유튜버가 박위 측에 저작권 신고를 당했다고 주장했다.",
+      "해당 영상이 삭제되고 저작권 경고도 받았다고 밝혔다.",
+      "구체적인 신고 경위 등은 아직 확인되지 않았다.",
+      "송지은은 CBS 방송을 통해 44일 만에 복귀했다."
+    ],
+    "title": "유튜버 “박위 측으로부터 저작권 신고 당했다” 주장",
+    "body": "유튜브 채널 ‘이슈라이크’는 지난 2일 박위 측으로부터 저작권 위반 신고를 당했다고 밝혔습니다.\n\n채널 측은 ‘박위 KTX 사건 원본 영상 총정리’ 영상이 지난 10월 29일 저작권 삭제 요청으로 내려갔으며, 삭제 요청자로 박위의 채널 ‘위라클 WERACLE’이 명시됐다고 설명했습니다. 이어 저작권 경고 1회도 받았다고 덧붙였습니다.\n\n다만 박위가 직접 신고했는지, 실제 저작권 침해가 있었는지 등 구체적인 경위는 확인되지 않았습니다.\n\n박위는 지난 8월 KTX 낙상 사고 CCTV 영상 공개로 논란이 불거진 후 영상을 삭제하고 사과했습니다. 이후 예정된 일정이 취소되고 서울시 홍보대사직에서도 자진 사임했습니다.\n\n한편 송지은은 지난 2일 CBS ‘새롭게하소서’ MC로 복귀하며 44일 만에 방송에 모습을 드러냈습니다.",
+    "hashtags": [
+      "#박위",
+      "#Park Wi",
+      "#위라클",
+      "#WERACLE",
+      "#송지은",
+      "#새롭게하소서",
+      "#CBS",
+      "#이슈라이크",
+      "#KTX",
+      "#유튜버",
+      "#연예뉴스",
+      "#마이데일리"
+    ],
+    "photo_queries": [
+      "박위",
+      "Park Wi",
+      "송지은",
+      "Song Ji-eun"
+    ],
+    "person": "박위",
+    "scene_queries": [
+      "YouTube creator filming video",
+      "KTX train platform Korea"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/now/article/117/0004130298",
+    "source_title": "'KTX 논란' 박위, 조용한 줄 알았는데…유튜버 \"저작권 신고당했다\" 폭로",
+    "issue_no": 379
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-180009-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/117/0004130298",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
