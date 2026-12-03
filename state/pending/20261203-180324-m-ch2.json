@@ -1,0 +1,71 @@
+{
+  "id": "20261203-180324-m-ch2",
+  "created": "2026-12-03T18:03:24.800919+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-03T10:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xsZDLlLj",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-180324-m-ch2/01.jpg",
+    "docs/posts/20261203-180324-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"44일 만의 복귀\"... 송지은, CBS MC로 모습 드러내\n\n송지은이 지난 2일 CBS ‘새롭게하소서’ MC로 방송에 모습을 드러냈습니다. 지난 10월 19일 공개된 방송 이후 44일 만의 복귀입니다.\n\n이날 송지은은 밝은 표정으로 MC석을 지켰습니다. 다만 그동안 자리를 비운 이유나 남편을 둘러싼 논란에 대해서는 별다른 언급을 하지 않았습니다.\n\n같은 날 유튜브 채널 ‘이슈라이크’는 쇼츠 영상을 통해 박위 측으로부터 저작권 위반 신고를 받았다고 밝혔습니다. 해당 영상은 지난 10월 29일 삭제 요청으로 내려갔으며, 신고자로는 박위가 운영하는 채널 ‘위라클 WERACLE’이 명시됐다고 전했습니다. 다만 신고 경위와 실제 저작권 침해 여부는 확인되지 않았습니다.\n\n박위는 지난 8월 KTX에서 하차하던 중 휠체어 바퀴가 걸려 넘어지는 사고를 당했습니다. 이후 공개한 CCTV 영상을 둘러싼 논란으로 강연과 토크콘서트가 잇따라 취소됐고, 서울시 홍보대사직에서도 자진 사임했습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#송지은 #박위 #새롭게하소서 #CBS #위라클 #이슈라이크 #KTX #유튜버 #방송복귀 #SongJieun #ParkWi",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "송지은, 44일 만에 복귀",
+    "headline_bottom": "‘새롭게하소서’ MC",
+    "subline": "지난 10월 19일 이후 44일 만의 방송",
+    "card_summary": [
+      "송지은이 지난 2일 CBS ‘새롭게하소서’ MC로 복귀했다.",
+      "지난 10월 19일 방송 이후 44일 만의 복귀다.",
+      "‘이슈라이크’는 박위 측으로부터 저작권 신고를 받았다고 주장했다.",
+      "신고 경위와 실제 침해 여부는 확인되지 않았다."
+    ],
+    "title": "\"44일 만의 복귀\"... 송지은, CBS MC로 모습 드러내",
+    "body": "송지은이 지난 2일 CBS ‘새롭게하소서’ MC로 방송에 모습을 드러냈습니다. 지난 10월 19일 공개된 방송 이후 44일 만의 복귀입니다.\n\n이날 송지은은 밝은 표정으로 MC석을 지켰습니다. 다만 그동안 자리를 비운 이유나 남편을 둘러싼 논란에 대해서는 별다른 언급을 하지 않았습니다.\n\n같은 날 유튜브 채널 ‘이슈라이크’는 쇼츠 영상을 통해 박위 측으로부터 저작권 위반 신고를 받았다고 밝혔습니다. 해당 영상은 지난 10월 29일 삭제 요청으로 내려갔으며, 신고자로는 박위가 운영하는 채널 ‘위라클 WERACLE’이 명시됐다고 전했습니다. 다만 신고 경위와 실제 저작권 침해 여부는 확인되지 않았습니다.\n\n박위는 지난 8월 KTX에서 하차하던 중 휠체어 바퀴가 걸려 넘어지는 사고를 당했습니다. 이후 공개한 CCTV 영상을 둘러싼 논란으로 강연과 토크콘서트가 잇따라 취소됐고, 서울시 홍보대사직에서도 자진 사임했습니다.",
+    "hashtags": [
+      "#송지은",
+      "#박위",
+      "#새롭게하소서",
+      "#CBS",
+      "#위라클",
+      "#이슈라이크",
+      "#KTX",
+      "#유튜버",
+      "#방송복귀",
+      "#SongJieun",
+      "#ParkWi"
+    ],
+    "photo_queries": [
+      "송지은",
+      "Song Ji-eun",
+      "박위",
+      "Park Wi"
+    ],
+    "person": "송지은",
+    "scene_queries": [
+      "Seoul radio studio microphone",
+      "CBS broadcasting studio Seoul"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/now/article/117/0004130298",
+    "source_title": "'KTX 논란' 박위, 조용한 줄 알았는데…유튜버 \"저작권 신고당했다\" 폭로",
+    "issue_no": 380
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-180324-m-ch2/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/117/0004130298",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
