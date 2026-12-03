@@ -1,0 +1,70 @@
+{
+  "id": "20261203-134215-m-ch2",
+  "created": "2026-12-03T13:42:15.859299+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-03T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GVV6LcJR",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-134215-m-ch2/01.jpg",
+    "docs/posts/20261203-134215-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"연말 선물\"... 진영, 첫 솔로 자작곡 '딥 화이트' 발매\n\n배우로 활동해 온 진영이 첫 솔로 자작곡 '딥 화이트(Deep White)'로 가수로 돌아옵니다.\n\n소속사 매니지먼트 런은 진영이 12월 7일 신곡을 깜짝 발매한다고 3일 밝혔습니다. 한 해를 마무리하며 팬들에게 전하는 연말 선물이라고 소속사는 설명했습니다.\n\n'딥 화이트'는 겨울 감성을 담은 캐럴 곡으로, 진영이 작사·작곡·편곡에 직접 참여했습니다. 진영의 매력적인 보컬과 아련한 감성의 멜로디가 어우러져 포근한 연말 분위기를 선사할 예정입니다.\n\n진영은 '프로듀스 101'의 '같은 곳에서', 아이오아이의 '벚꽃이 지면'과 '잠깐만', 10주년 기념 앨범 선공개 곡 '웃으며 안녕' 등 여러 곡을 작업해 왔습니다.\n\n\n#진영 #JINYOUNG #B1A4 #DeepWhite #딥화이트 #매니지먼트런 #신곡 #자작곡 #캐럴 #겨울노래 #프로듀스101 #아이오아이",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "진영, '딥 화이트'",
+    "headline_bottom": "12월 7일 공개",
+    "subline": "B1A4 진영, 첫 솔로 자작곡 발매",
+    "card_summary": [
+      "진영이 첫 솔로 자작곡 '딥 화이트'를 발매한다.",
+      "12월 7일 각종 온라인 음원 사이트에서 공개된다.",
+      "겨울 감성을 담은 캐럴 곡으로 직접 작사·작곡·편곡했다."
+    ],
+    "title": "\"연말 선물\"... 진영, 첫 솔로 자작곡 '딥 화이트' 발매",
+    "body": "배우로 활동해 온 진영이 첫 솔로 자작곡 '딥 화이트(Deep White)'로 가수로 돌아옵니다.\n\n소속사 매니지먼트 런은 진영이 12월 7일 신곡을 깜짝 발매한다고 3일 밝혔습니다. 한 해를 마무리하며 팬들에게 전하는 연말 선물이라고 소속사는 설명했습니다.\n\n'딥 화이트'는 겨울 감성을 담은 캐럴 곡으로, 진영이 작사·작곡·편곡에 직접 참여했습니다. 진영의 매력적인 보컬과 아련한 감성의 멜로디가 어우러져 포근한 연말 분위기를 선사할 예정입니다.\n\n진영은 '프로듀스 101'의 '같은 곳에서', 아이오아이의 '벚꽃이 지면'과 '잠깐만', 10주년 기념 앨범 선공개 곡 '웃으며 안녕' 등 여러 곡을 작업해 왔습니다.",
+    "hashtags": [
+      "#진영",
+      "#JINYOUNG",
+      "#B1A4",
+      "#DeepWhite",
+      "#딥화이트",
+      "#매니지먼트런",
+      "#신곡",
+      "#자작곡",
+      "#캐럴",
+      "#겨울노래",
+      "#프로듀스101",
+      "#아이오아이"
+    ],
+    "photo_queries": [
+      "진영",
+      "JINYOUNG",
+      "B1A4"
+    ],
+    "person": "진영",
+    "scene_queries": [
+      "winter night city lights Seoul",
+      "snowy street lights winter"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/410/0001149051",
+    "source_title": "‘히트곡 메이커’ 진영, 7일 첫 솔로 자작곡 ‘딥 화이트’ 발매…겨울 감성 저격",
+    "issue_no": 370
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-134215-m-ch2/_src.jpg",
+    "credit": "",
+    "license": "",
+    "page": "",
+    "source": "",
+    "kind": "직접 전송"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
