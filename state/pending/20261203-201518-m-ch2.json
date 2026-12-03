@@ -1,0 +1,69 @@
+{
+  "id": "20261203-201518-m-ch2",
+  "created": "2026-12-03T20:15:18.315814+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/FRom5UnQ",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-201518-m-ch2/01.jpg",
+    "docs/posts/20261203-201518-m-ch2/02.jpg"
+  ],
+  "caption": "📌 존박, 투컷과 대면해 디스곡 해명\n\n가수 존박이 투컷을 겨냥한 디스곡을 공개한 뒤 직접 해명에 나섰습니다. 3일 유튜브 채널 '에픽하이'에 '존박 VS 투팍' 영상이 게재됐습니다.\n\n영상에서 존박은 앞서 공개했던 디스곡에 대해 설명했습니다. 곡을 들은 뒤 투컷의 기분이 상했는지 물었습니다.\n\n존박은 디스를 주고받은 뒤 복싱으로 마무리하는 그림을 생각했었다고 말했습니다. 타블로는 디스를 컬래버레이션으로 생각한 발상이 새롭다는 반응을 보였습니다.\n\n투컷은 상대들이 리얼 힙합 바닥을 잘 몰라서 그런 것이라고 말했습니다. 타블로와 미쓰라가 투컷의 편을 들어주지 않자 투컷은 멤버들에게 서운함을 드러냈습니다.\n\n존박은 지난달 25일 자신의 유튜브 채널 '존이냐박이냐'에 투컷을 겨냥한 디스곡을 공개했습니다. 투컷은 지난달 30일 이 곡을 'To. 투컷(Tukutz)' 제목의 정식 음원으로 발매했습니다.\n\n사진 출처: 엑스포츠뉴스. All rights reserved.\n\n#존박 #JayPark #투컷 #Tukutz #에픽하이 #EpikHigh #타블로 #미쓰라 #디스곡 #존박VS투팍",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "존박, '투컷과 대면'",
+    "headline_bottom": "디스곡 해명 나서",
+    "subline": "디스곡 공개 뒤 직접 해명한 존박",
+    "card_summary": [
+      "존박이 투컷을 겨냥한 디스곡을 해명했다.",
+      "3일 '에픽하이' 유튜브에 '존박 VS 투팍' 영상이 올라왔다.",
+      "투컷은 지난달 30일 디스곡을 정식 음원으로 발매했다."
+    ],
+    "title": "존박, 투컷과 대면해 디스곡 해명",
+    "body": "가수 존박이 투컷을 겨냥한 디스곡을 공개한 뒤 직접 해명에 나섰습니다. 3일 유튜브 채널 '에픽하이'에 '존박 VS 투팍' 영상이 게재됐습니다.\n\n영상에서 존박은 앞서 공개했던 디스곡에 대해 설명했습니다. 곡을 들은 뒤 투컷의 기분이 상했는지 물었습니다.\n\n존박은 디스를 주고받은 뒤 복싱으로 마무리하는 그림을 생각했었다고 말했습니다. 타블로는 디스를 컬래버레이션으로 생각한 발상이 새롭다는 반응을 보였습니다.\n\n투컷은 상대들이 리얼 힙합 바닥을 잘 몰라서 그런 것이라고 말했습니다. 타블로와 미쓰라가 투컷의 편을 들어주지 않자 투컷은 멤버들에게 서운함을 드러냈습니다.\n\n존박은 지난달 25일 자신의 유튜브 채널 '존이냐박이냐'에 투컷을 겨냥한 디스곡을 공개했습니다. 투컷은 지난달 30일 이 곡을 'To. 투컷(Tukutz)' 제목의 정식 음원으로 발매했습니다.",
+    "hashtags": [
+      "#존박",
+      "#JayPark",
+      "#투컷",
+      "#Tukutz",
+      "#에픽하이",
+      "#EpikHigh",
+      "#타블로",
+      "#미쓰라",
+      "#디스곡",
+      "#존박VS투팍"
+    ],
+    "photo_queries": [
+      "존박",
+      "Jay Park",
+      "투컷",
+      "Tukutz"
+    ],
+    "person": "존박",
+    "scene_queries": [
+      "YouTube podcast recording studio",
+      "hip hop studio microphone"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/311/0002086642",
+    "source_title": "존박, 투컷과 드디어 대면…디스할 때 자신감은 어디로 (에픽하이)",
+    "issue_no": 384
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-201518-m-ch2/_src.jpg",
+    "credit": "엑스포츠뉴스. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/311/0002086642",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
