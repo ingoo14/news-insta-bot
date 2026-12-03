@@ -1,0 +1,71 @@
+{
+  "id": "20261203-201148-m-ch2",
+  "created": "2026-12-03T20:11:48.310780+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/x0O83ZI5",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-201148-m-ch2/01.jpg",
+    "docs/posts/20261203-201148-m-ch2/02.jpg"
+  ],
+  "caption": "📌 이정은·공효진·박소담 '경주기행', 넷플릭스 공개\n\n영화 '경주기행'이 오늘(3일) 넷플릭스에서 공개됐습니다. 극장 개봉에 이어 OTT로 관객과 만나는 작품입니다.\n\n박소담은 지난 2일 인스타그램 스토리에 넷플릭스 12월 신작 영화 공개 일정이 담긴 게시물을 올리며 작품 홍보에 나섰습니다. 'FAMILY' 문구가 새겨진 단체 티셔츠를 입은 네 모녀의 모습이 담겼습니다.\n\n영화는 막내딸을 살해한 범인의 출소 소식을 접한 네 모녀가 복수를 위해 경주로 떠나는 이야기를 그립니다. 감독은 김미조입니다.\n\n이정은, 공효진, 박소담, 이연, 변요한 등이 출연해 가족애와 복수라는 소재를 풀어냈습니다.\n\n사진 출처: 넷플릭스 인스타그램\n\n#경주기행 #넷플릭스 #Netflix #이정은 #공효진 #박소담 #이연 #변요한 #김미조 #영화 #넷플릭스신작",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "'경주기행' 이정은·공효진",
+    "headline_bottom": "3일 넷플릭스 공개",
+    "subline": "복수를 위해 떠난 네 모녀의 이야기",
+    "card_summary": [
+      "영화 '경주기행'이 3일 넷플릭스에 공개됐다.",
+      "막내딸 살해범 출소에 네 모녀가 복수 위해 경주로 떠난다.",
+      "이정은·공효진·박소담·이연·변요한이 출연했다.",
+      "극장 개봉에 이어 OTT로 관객과 만난다."
+    ],
+    "title": "이정은·공효진·박소담 '경주기행', 넷플릭스 공개",
+    "body": "영화 '경주기행'이 오늘(3일) 넷플릭스에서 공개됐습니다. 극장 개봉에 이어 OTT로 관객과 만나는 작품입니다.\n\n박소담은 지난 2일 인스타그램 스토리에 넷플릭스 12월 신작 영화 공개 일정이 담긴 게시물을 올리며 작품 홍보에 나섰습니다. 'FAMILY' 문구가 새겨진 단체 티셔츠를 입은 네 모녀의 모습이 담겼습니다.\n\n영화는 막내딸을 살해한 범인의 출소 소식을 접한 네 모녀가 복수를 위해 경주로 떠나는 이야기를 그립니다. 감독은 김미조입니다.\n\n이정은, 공효진, 박소담, 이연, 변요한 등이 출연해 가족애와 복수라는 소재를 풀어냈습니다.",
+    "hashtags": [
+      "#경주기행",
+      "#넷플릭스",
+      "#Netflix",
+      "#이정은",
+      "#공효진",
+      "#박소담",
+      "#이연",
+      "#변요한",
+      "#김미조",
+      "#영화",
+      "#넷플릭스신작"
+    ],
+    "photo_queries": [
+      "이정은",
+      "Lee Jung-eun",
+      "공효진",
+      "Gong Hyo-jin"
+    ],
+    "person": "이정은",
+    "scene_queries": [
+      "Gyeongju historic town Korea",
+      "Korean family road trip movie"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003491861",
+    "source_title": "이정은·공효진·박소담 뭉친 '경주기행', 오늘(3일) 넷플릭스 공개",
+    "issue_no": 382
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-201148-m-ch2/_src.jpg",
+    "credit": "넷플릭스 인스타그램",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/108/0003491861",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
