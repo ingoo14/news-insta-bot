@@ -1,0 +1,68 @@
+{
+  "id": "20261203-113746-m-ch2",
+  "created": "2026-12-03T11:37:46.093732+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xNpMXeAM",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-113746-m-ch2/01.jpg",
+    "docs/posts/20261203-113746-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"극장에서 다시 만난다\"... 나홍진 '호프' 재상영 확정\n\n나홍진 감독의 영화 '호프'가 특별 상영을 통해 다시 극장을 찾습니다. 4DX 특가 상영, IMAX 재상영, CGV 'ENCORE CINEMA' 기획전까지 다양한 방식으로 편성됐습니다.\n\n4DX 특가 상영은 12월 2일(수)부터 진행 중이며 관람 가격은 1만 3천원입니다. CGV 강변, 계양, 고덕강일을 비롯해 용산아이파크몰, 센텀시티, 제주 등 전국 CGV 4DX 상영관에서 볼 수 있습니다.\n\nIMAX 특별 상영은 12월 6일(일)부터 8일(화)까지 사흘간 CGV 용산아이파크몰에서 진행됩니다.\n\n'호프'는 CGV 기획전 '2026 올해의 영화 - PART 1. 한국영화'에서 관객 투표로 TOP3에 선정됐습니다. 이에 따라 12월 4일(금)부터 8일(화)까지 CGV 전국 40개 극장에서 특별 상영되며, 관람료는 1만원입니다. 플러스엠 엔터테인먼트 공식 SNS에서는 12월 4일(금)부터 재상영 관람 인증 이벤트도 진행됩니다.\n\n앞서 '호프'는 칸영화제 경쟁 부문에 공식 초청됐고, 제47회 청룡영화상에서 최우수작품상을 수상했습니다.\n\n\n#호프 #HOPE #나홍진 #NaHongjin #CGV #4DX #IMAX #청룡영화상 #칸영화제 #영화재상영",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "나홍진 '호프'",
+    "headline_bottom": "40개관 재상영 확정",
+    "subline": "4DX·IMAX·CGV 40개관 상영",
+    "card_summary": [
+      "영화 '호프'가 특별 상영으로 극장에서 다시 만난다.",
+      "12월 4일~8일 CGV 전국 40개 극장서 상영된다.",
+      "관객 투표 TOP3에 올라 재상영이 성사됐다.",
+      "4DX 특가와 IMAX 재상영도 이어진다."
+    ],
+    "title": "\"극장에서 다시 만난다\"... 나홍진 '호프' 재상영 확정",
+    "body": "나홍진 감독의 영화 '호프'가 특별 상영을 통해 다시 극장을 찾습니다. 4DX 특가 상영, IMAX 재상영, CGV 'ENCORE CINEMA' 기획전까지 다양한 방식으로 편성됐습니다.\n\n4DX 특가 상영은 12월 2일(수)부터 진행 중이며 관람 가격은 1만 3천원입니다. CGV 강변, 계양, 고덕강일을 비롯해 용산아이파크몰, 센텀시티, 제주 등 전국 CGV 4DX 상영관에서 볼 수 있습니다.\n\nIMAX 특별 상영은 12월 6일(일)부터 8일(화)까지 사흘간 CGV 용산아이파크몰에서 진행됩니다.\n\n'호프'는 CGV 기획전 '2026 올해의 영화 - PART 1. 한국영화'에서 관객 투표로 TOP3에 선정됐습니다. 이에 따라 12월 4일(금)부터 8일(화)까지 CGV 전국 40개 극장에서 특별 상영되며, 관람료는 1만원입니다. 플러스엠 엔터테인먼트 공식 SNS에서는 12월 4일(금)부터 재상영 관람 인증 이벤트도 진행됩니다.\n\n앞서 '호프'는 칸영화제 경쟁 부문에 공식 초청됐고, 제47회 청룡영화상에서 최우수작품상을 수상했습니다.",
+    "hashtags": [
+      "#호프",
+      "#HOPE",
+      "#나홍진",
+      "#NaHongjin",
+      "#CGV",
+      "#4DX",
+      "#IMAX",
+      "#청룡영화상",
+      "#칸영화제",
+      "#영화재상영"
+    ],
+    "photo_queries": [
+      "나홍진",
+      "Na Hong-jin"
+    ],
+    "person": "나홍진",
+    "scene_queries": [
+      "movie theater audience Seoul",
+      "IMAX cinema screen"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/408/0000329960",
+    "source_title": "나홍진 '호프' 극장서 다시 만난다…4DX·IMAX·CGV 40개관 재상영 확정",
+    "issue_no": 362
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-113746-m-ch2/_src.jpg",
+    "credit": "",
+    "license": "",
+    "page": "",
+    "source": "",
+    "kind": "직접 전송"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
