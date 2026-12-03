@@ -1,0 +1,70 @@
+{
+  "id": "20261203-204041-m-ch3",
+  "created": "2026-12-03T20:40:41.606157+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-03T14:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5ECX2Ddi",
+  "force": false,
+  "images": [
+    "docs/posts/20261203-204041-m-ch3/01.jpg",
+    "docs/posts/20261203-204041-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"압도적 화력\"... '어벤져스: 둠스데이' 예매 13만 돌파\n\n마블 영화 '어벤져스: 둠스데이'가 예매 오픈 3시간 만에 사전 예매량 13만 장을 넘어섰습니다. 3일 영화관입장권 통합전산망에 따르면, 오후 6시 57분 기준 예매 관객 수는 13만 64명이었습니다.\n\n올해 천만 관객을 돌파하며 외화 박스오피스 1위에 오른 '오디세이'보다 빠른 예매 속도입니다.\n\n마블의 상징적인 히어로들이 총출동하며, 로버트 다우니 주니어가 귀환합니다.\n\n오는 7일에는 크리스 에반스, 크리스 헴스워스, 마블 수장 케빈 파이기 등 영화의 주역들이 내한할 예정입니다.\n\n영화는 2026년 12월 16일 전 세계 최초로 극장에서 개봉할 예정입니다.\n\n사진 출처: '어벤져스: 둠스데이' 포스터\n\n#어벤져스둠스데이 #AvengersDoomsday #마블 #MarvelStudios #로버트다우니주니어 #RobertDowneyJr #크리스에반스 #ChrisEvans #크리스헴스워스 #케빈파이기",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "'어벤져스: 둠스데이'",
+    "headline_bottom": "예매 3시간만 13만장",
+    "subline": "예매 오픈 3시간 만에 13만 명 돌파",
+    "card_summary": [
+      "'어벤져스: 둠스데이'가 예매 3시간 만에 13만장을 넘겼다.",
+      "3일 오후 6시 57분 기준 예매 관객 수는 13만 64명이었다.",
+      "크리스 에반스, 크리스 헴스워스 등이 7일 내한 예정이다.",
+      "영화는 2026년 12월 16일 전 세계 최초로 개봉 예정이다."
+    ],
+    "title": "\"압도적 화력\"... '어벤져스: 둠스데이' 예매 13만 돌파",
+    "body": "마블 영화 '어벤져스: 둠스데이'가 예매 오픈 3시간 만에 사전 예매량 13만 장을 넘어섰습니다. 3일 영화관입장권 통합전산망에 따르면, 오후 6시 57분 기준 예매 관객 수는 13만 64명이었습니다.\n\n올해 천만 관객을 돌파하며 외화 박스오피스 1위에 오른 '오디세이'보다 빠른 예매 속도입니다.\n\n마블의 상징적인 히어로들이 총출동하며, 로버트 다우니 주니어가 귀환합니다.\n\n오는 7일에는 크리스 에반스, 크리스 헴스워스, 마블 수장 케빈 파이기 등 영화의 주역들이 내한할 예정입니다.\n\n영화는 2026년 12월 16일 전 세계 최초로 극장에서 개봉할 예정입니다.",
+    "hashtags": [
+      "#어벤져스둠스데이",
+      "#AvengersDoomsday",
+      "#마블",
+      "#MarvelStudios",
+      "#로버트다우니주니어",
+      "#RobertDowneyJr",
+      "#크리스에반스",
+      "#ChrisEvans",
+      "#크리스헴스워스",
+      "#케빈파이기"
+    ],
+    "photo_queries": [
+      "로버트 다우니 주니어",
+      "Robert Downey Jr.",
+      "크리스 에반스",
+      "Chris Evans"
+    ],
+    "person": "로버트 다우니 주니어",
+    "scene_queries": [
+      "movie theater lobby Seoul",
+      "superhero movie premiere stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003491865",
+    "source_title": "'어벤져스: 둠스데이', 예매 오픈 3시간만 13만장 돌파..압도적 화력",
+    "issue_no": 385
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261203-204041-m-ch3/_src.jpg",
+    "credit": "'어벤져스: 둠스데이' 포스터",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/108/0003491865",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
