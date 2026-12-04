@@ -1,0 +1,67 @@
+{
+  "id": "20261204-202957-m-ch3",
+  "created": "2026-12-04T20:29:57.435010+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GxrHnHUS",
+  "force": false,
+  "images": [
+    "docs/posts/20261204-202957-m-ch3/01.jpg",
+    "docs/posts/20261204-202957-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"언론 카르텔\"... A씨, 전현무 재저격\n\n방송인 박나래에게 불법 의료 행위를 한 것으로 알려진 이른바 '주사이모' A씨가 7개월 만에 다시 SNS로 전현무를 저격했습니다. 4일 A씨는 개인 SNS에 전현무가 올린 '2026 SBS 연예대상' MC 발탁 이미지를 캡처해 공개했습니다.\n\nA씨는 함께 호흡을 맞추는 차태현, 주우재의 얼굴은 가리고 전현무의 얼굴을 강조했습니다. 이어 MBC가 작년 논란에도 대상을 줬는데 SBS까지 그러느냐는 취지의 글과 함께 '언론 카르텔'이라고 덧붙였습니다.\n\nA씨는 앞서 여러 차례 전현무를 연상시키는 글과 이미지를 SNS에 올리며 저격을 이어왔습니다. 한동안 언급을 멈췄다가 7개월 만에 다시 저격 글을 올렸습니다. 박나래를 시작으로 샤이니 키, 유튜버 입짧은햇님 등이 A씨에게 불법 의료 시술을 받았다는 의혹에 연루돼 활동을 중단한 바 있습니다.\n\n이와 관련해 전현무 측은 병원에서 담당 의사의 진료와 처방에 따라 치료를 받았다는 입장을 밝혔습니다. 또한 의료인을 개인적으로 호출하거나 불법 시술을 받은 사실이 없다고 밝혔습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#전현무 #JunHyunmoo #A씨 #주사이모 #박나래 #차태현 #주우재 #SBS연예대상 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "A씨, 전현무 재저격",
+    "headline_bottom": "7개월 만에 SNS 글",
+    "subline": "전현무 측 \"의료진 처방에 따른 치료\" 입장",
+    "card_summary": [
+      "A씨, SNS에 전현무 SBS 연예대상 MC 발탁 이미지 공개",
+      "A씨는 'MBC 대상' 언급과 함께 '언론 카르텔'이라고 적었다.",
+      "전현무 측은 의료진 처방에 따른 치료였다고 입장을 밝혔다."
+    ],
+    "title": "\"언론 카르텔\"... A씨, 전현무 재저격",
+    "body": "방송인 박나래에게 불법 의료 행위를 한 것으로 알려진 이른바 '주사이모' A씨가 7개월 만에 다시 SNS로 전현무를 저격했습니다. 4일 A씨는 개인 SNS에 전현무가 올린 '2026 SBS 연예대상' MC 발탁 이미지를 캡처해 공개했습니다.\n\nA씨는 함께 호흡을 맞추는 차태현, 주우재의 얼굴은 가리고 전현무의 얼굴을 강조했습니다. 이어 MBC가 작년 논란에도 대상을 줬는데 SBS까지 그러느냐는 취지의 글과 함께 '언론 카르텔'이라고 덧붙였습니다.\n\nA씨는 앞서 여러 차례 전현무를 연상시키는 글과 이미지를 SNS에 올리며 저격을 이어왔습니다. 한동안 언급을 멈췄다가 7개월 만에 다시 저격 글을 올렸습니다. 박나래를 시작으로 샤이니 키, 유튜버 입짧은햇님 등이 A씨에게 불법 의료 시술을 받았다는 의혹에 연루돼 활동을 중단한 바 있습니다.\n\n이와 관련해 전현무 측은 병원에서 담당 의사의 진료와 처방에 따라 치료를 받았다는 입장을 밝혔습니다. 또한 의료인을 개인적으로 호출하거나 불법 시술을 받은 사실이 없다고 밝혔습니다.",
+    "hashtags": [
+      "#전현무",
+      "#JunHyunmoo",
+      "#A씨",
+      "#주사이모",
+      "#박나래",
+      "#차태현",
+      "#주우재",
+      "#SBS연예대상",
+      "#OSEN",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "전현무",
+      "Jun Hyun-moo"
+    ],
+    "person": "전현무",
+    "scene_queries": [
+      "Seoul broadcasting studio",
+      "TV awards ceremony stage"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005649401",
+    "source_title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 카르텔” [핫피플]",
+    "issue_no": 401
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261204-202957-m-ch3/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005649401",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
