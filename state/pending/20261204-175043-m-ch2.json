@@ -1,0 +1,68 @@
+{
+  "id": "20261204-175043-m-ch2",
+  "created": "2026-12-04T17:50:43.038954+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-04T10:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/F7FYG6LO",
+  "force": false,
+  "images": [
+    "docs/posts/20261204-175043-m-ch2/01.jpg",
+    "docs/posts/20261204-175043-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"계속 불안했던 것 같다\"… 트와이스 지효, 개인 유튜브 채널 개설\n\n트와이스 멤버 지효가 4일 공식 유튜브 채널 ‘JIHYO’를 개설하고 팬들과의 새로운 소통에 나섰습니다. 채널에는 ‘TEASER ‘Prologue’’라는 제목의 티저 영상이 올라왔습니다.\n\n영상 속 지효는 그레이 이너에 블랙 재킷과 팬츠를 매치한 시크한 스타일링으로 등장했습니다. 무대를 위해 치열하게 준비하는 모습도 함께 담겼습니다.\n\n지효는 독립 후 업계에 대해 아는 것도 없고 아는 사람도 없었다며, 계속 불안했다고 속마음을 털어놨습니다. 홀로서기를 하며 느꼈던 막막함과 고민도 전했습니다.\n\n지효는 ‘박지효’라는 사람으로서 자신의 인생을 살기 위해 앞으로를 준비한 것이라고 밝혔습니다. 단 한 가지도 쉬운 결정은 없었다며 배움의 날들을 살고 싶다는 말도 덧붙였습니다.\n\n사진 출처: 스포츠경향. All rights reserved.\n\n#트와이스 #TWICE #지효 #JIHYO #박지효 #유튜브 #유튜브채널 #티저 #Prologue #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "트와이스 지효, ‘JIHYO’",
+    "headline_bottom": "개인 유튜브 채널 개설",
+    "subline": "독립 이후 느꼈던 솔직한 속마음",
+    "card_summary": [
+      "트와이스 지효가 4일 개인 유튜브 채널 ‘JIHYO’를 열었다.",
+      "티저 영상 ‘TEASER ‘Prologue’’도 함께 공개했다.",
+      "영상에서 지효는 독립 후 막막했던 심경을 털어놨다.",
+      "배움의 날들을 살고 싶다는 바람도 덧붙였다."
+    ],
+    "title": "\"계속 불안했던 것 같다\"… 트와이스 지효, 개인 유튜브 채널 개설",
+    "body": "트와이스 멤버 지효가 4일 공식 유튜브 채널 ‘JIHYO’를 개설하고 팬들과의 새로운 소통에 나섰습니다. 채널에는 ‘TEASER ‘Prologue’’라는 제목의 티저 영상이 올라왔습니다.\n\n영상 속 지효는 그레이 이너에 블랙 재킷과 팬츠를 매치한 시크한 스타일링으로 등장했습니다. 무대를 위해 치열하게 준비하는 모습도 함께 담겼습니다.\n\n지효는 독립 후 업계에 대해 아는 것도 없고 아는 사람도 없었다며, 계속 불안했다고 속마음을 털어놨습니다. 홀로서기를 하며 느꼈던 막막함과 고민도 전했습니다.\n\n지효는 ‘박지효’라는 사람으로서 자신의 인생을 살기 위해 앞으로를 준비한 것이라고 밝혔습니다. 단 한 가지도 쉬운 결정은 없었다며 배움의 날들을 살고 싶다는 말도 덧붙였습니다.",
+    "hashtags": [
+      "#트와이스",
+      "#TWICE",
+      "#지효",
+      "#JIHYO",
+      "#박지효",
+      "#유튜브",
+      "#유튜브채널",
+      "#티저",
+      "#Prologue",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "지효",
+      "Jihyo"
+    ],
+    "person": "지효",
+    "scene_queries": [
+      "YouTube creator studio camera",
+      "K-pop stage lights concert"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/144/0001153336",
+    "source_title": "트와이스 지효, 개인 유튜브 채널 ‘JIHYO’ 개설…“독립 후 계속 불안했다” 솔직 고백",
+    "issue_no": 397
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261204-175043-m-ch2/_src.jpg",
+    "credit": "스포츠경향. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/144/0001153336",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
