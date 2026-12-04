@@ -1,0 +1,65 @@
+{
+  "id": "20261204-123120-m-ch3",
+  "created": "2026-12-04T12:31:20.170030+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-04T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/x1ucnPe7",
+  "force": false,
+  "images": [
+    "docs/posts/20261204-123120-m-ch3/01.jpg",
+    "docs/posts/20261204-123120-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"별다른 멘트 없이\"... 한채영, 블랙 롱코트 사진 공개\n\n배우 한채영이 3일 자신의 인스타그램에 별다른 멘트 없이 검은색 하트 이모티콘 3개와 함께 사진 여러 장을 게시했습니다.\n\n공개된 사진 속 한채영은 트위드가 곁들여진 블랙 롱 코트를 입고 다양한 포즈를 취했습니다. 정교한 언더라인 메이크업과 달라진 얼굴 분위기가 눈길을 끌었습니다.\n\n한채영은 지난 5월부터 성형설로 주목받았으며, 성형 의혹과 관련해 별다른 입장을 밝히지 않은 상태입니다.\n\n한채영은 2000년 데뷔 후 최근까지 영화 '악의 도시', 드라마 '스캔들'에 출연했습니다.\n\n사진 출처: 한채영 SNS\n\n#한채영 #HanChaeYoung #배우한채영 #악의도시 #스캔들 #연예뉴스 #인스타그램",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "한채영, 달라진 외모 인증",
+    "headline_bottom": "블랙 롱코트 포즈",
+    "subline": "3일 인스타그램에 사진 여러 장 게재",
+    "card_summary": [
+      "한채영이 3일 인스타그램에 사진 여러 장을 올렸다.",
+      "블랙 롱코트를 입고 다양한 포즈를 취했다.",
+      "성형 의혹과 관련해 별다른 입장을 밝히지 않았다."
+    ],
+    "title": "\"별다른 멘트 없이\"... 한채영, 블랙 롱코트 사진 공개",
+    "body": "배우 한채영이 3일 자신의 인스타그램에 별다른 멘트 없이 검은색 하트 이모티콘 3개와 함께 사진 여러 장을 게시했습니다.\n\n공개된 사진 속 한채영은 트위드가 곁들여진 블랙 롱 코트를 입고 다양한 포즈를 취했습니다. 정교한 언더라인 메이크업과 달라진 얼굴 분위기가 눈길을 끌었습니다.\n\n한채영은 지난 5월부터 성형설로 주목받았으며, 성형 의혹과 관련해 별다른 입장을 밝히지 않은 상태입니다.\n\n한채영은 2000년 데뷔 후 최근까지 영화 '악의 도시', 드라마 '스캔들'에 출연했습니다.",
+    "hashtags": [
+      "#한채영",
+      "#HanChaeYoung",
+      "#배우한채영",
+      "#악의도시",
+      "#스캔들",
+      "#텐아시아",
+      "#연예뉴스",
+      "#인스타그램"
+    ],
+    "photo_queries": [
+      "한채영",
+      "Han Chae-young"
+    ],
+    "person": "한채영",
+    "scene_queries": [
+      "Seoul fashion street night",
+      "black long coat fashion portrait"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/ranking/article/312/0000787332",
+    "source_title": "'성형설 묵묵부답' 한채영, 변해가는 얼굴…그때 그 시절 '바비인형' 아니다",
+    "issue_no": 387
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261204-123120-m-ch3/_src.jpg",
+    "credit": "한채영 SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/312/0000787332",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
