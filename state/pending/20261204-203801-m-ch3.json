@@ -1,0 +1,70 @@
+{
+  "id": "20261204-203801-m-ch3",
+  "created": "2026-12-04T20:38:01.534656+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-04T12:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5kPbClBp",
+  "force": false,
+  "images": [
+    "docs/posts/20261204-203801-m-ch3/01.jpg",
+    "docs/posts/20261204-203801-m-ch3/02.jpg"
+  ],
+  "caption": "📌 전도연, 인디와이어 아너스 한국 배우 최초 퍼포먼스 어워드 수상\n\n배우 전도연이 넷플릭스 영화 '가능한 사랑'으로 '2026 인디와이어 아너스'에서 퍼포먼스 어워드를 받았습니다. 한국 배우가 이 부문 트로피를 받은 것은 처음입니다.\n\n시상식은 지난 3일(현지 시간) 미국 로스앤젤레스에서 열렸습니다. 인디와이어는 전도연이 사회적 계층과 경제적 격차 속에서 살아가는 인물 미옥의 복합적인 내면을 섬세하게 구현했다고 평가했습니다.\n\n전도연은 이날 시상식에서 이창동 감독, 그리고 함께 연기한 설경구, 조여정, 조인성 배우에게 감사를 전했습니다. 이번 수상은 전도연이 이창동 감독과 약 19년 만에 재회해 이뤄낸 성취입니다.\n\n전도연은 '가능한 사랑'으로 뉴욕영화비평가협회 여우주연상과 제47회 청룡영화상 여우주연상을 받았습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#전도연 #JeonDoyeon #가능한사랑 #APossibleLove #인디와이어아너스 #IndieWireHonors #이창동 #설경구 #조여정 #조인성 #넷플릭스 #청룡영화상",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "전도연, '가능한 사랑'",
+    "headline_bottom": "인디와이어 아너스 수상",
+    "subline": "한국 배우 최초 퍼포먼스 어워드",
+    "card_summary": [
+      "전도연, '가능한 사랑'으로 인디와이어 아너스 수상",
+      "한국 배우 최초로 퍼포먼스 어워드 트로피를 받았다.",
+      "시상식은 지난 3일 미국 로스앤젤레스에서 열렸다.",
+      "앞서 뉴욕영화비평가협회 여우주연상도 받았다."
+    ],
+    "title": "전도연, 인디와이어 아너스 한국 배우 최초 퍼포먼스 어워드 수상",
+    "body": "배우 전도연이 넷플릭스 영화 '가능한 사랑'으로 '2026 인디와이어 아너스'에서 퍼포먼스 어워드를 받았습니다. 한국 배우가 이 부문 트로피를 받은 것은 처음입니다.\n\n시상식은 지난 3일(현지 시간) 미국 로스앤젤레스에서 열렸습니다. 인디와이어는 전도연이 사회적 계층과 경제적 격차 속에서 살아가는 인물 미옥의 복합적인 내면을 섬세하게 구현했다고 평가했습니다.\n\n전도연은 이날 시상식에서 이창동 감독, 그리고 함께 연기한 설경구, 조여정, 조인성 배우에게 감사를 전했습니다. 이번 수상은 전도연이 이창동 감독과 약 19년 만에 재회해 이뤄낸 성취입니다.\n\n전도연은 '가능한 사랑'으로 뉴욕영화비평가협회 여우주연상과 제47회 청룡영화상 여우주연상을 받았습니다.",
+    "hashtags": [
+      "#전도연",
+      "#JeonDoyeon",
+      "#가능한사랑",
+      "#APossibleLove",
+      "#인디와이어아너스",
+      "#IndieWireHonors",
+      "#이창동",
+      "#설경구",
+      "#조여정",
+      "#조인성",
+      "#넷플릭스",
+      "#청룡영화상"
+    ],
+    "photo_queries": [
+      "전도연",
+      "Jeon Do-yeon"
+    ],
+    "person": "전도연",
+    "scene_queries": [
+      "Los Angeles awards ceremony red carpet",
+      "film award trophy stage lights"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005649317",
+    "source_title": "[공식] \"경지에 이른 것 같아\" 전도연, 한국 배우 최초 美서 또 새 역사 썼다 '벌써 3관왕'",
+    "issue_no": 403
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261204-203801-m-ch3/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005649317",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
