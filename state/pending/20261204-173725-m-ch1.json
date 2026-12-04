@@ -1,8 +1,8 @@
 {
   "id": "20261204-173725-m-ch1",
   "created": "2026-12-04T17:37:25.817214+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "published",
+  "attempts": 1,
   "manual": true,
   "publish_at": "",
   "poll": null,
@@ -65,5 +65,7 @@
   },
   "channel": "ch1",
   "channel_handle": "ibduck_music",
-  "claimed": "2026-12-04T08:37:49.257798+00:00"
+  "claimed": "2026-12-04T08:37:49.257798+00:00",
+  "permalink": "https://www.instagram.com/p/DghSwdzjbR4/",
+  "done": "2026-12-04T08:38:17.360546+00:00"
 }
