@@ -1,8 +1,8 @@
 {
   "id": "20261204-163039-m-ch3",
   "created": "2026-12-04T16:30:39.709959+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "published",
+  "attempts": 1,
   "manual": true,
   "publish_at": "",
   "poll": null,
@@ -65,5 +65,7 @@
   },
   "channel": "ch3",
   "channel_handle": "gaem_seong_1spoon",
-  "claimed": "2026-12-04T07:31:03.882163+00:00"
+  "claimed": "2026-12-04T07:31:03.882163+00:00",
+  "permalink": "https://www.instagram.com/p/DghLHRZmu_n/",
+  "done": "2026-12-04T07:31:30.020560+00:00"
 }
