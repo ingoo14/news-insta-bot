@@ -1,0 +1,67 @@
+{
+  "id": "20261205-202327-m-ch3",
+  "created": "2026-12-05T20:23:27.494251+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/G9UnzQ8Z",
+  "force": false,
+  "images": [
+    "docs/posts/20261205-202327-m-ch3/01.jpg",
+    "docs/posts/20261205-202327-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"소년미 가득\"... 박진영, SNS 근황 공개\n\n배우 박진영이 5일 자신의 SNS에 여러 장의 사진을 올렸습니다.\n\n검정 셔츠를 입고 어딘가를 응시하는 모습이 담겼습니다. 자연스럽게 내려온 앞머리와 부드러운 눈빛이 훈훈한 분위기를 자아냈습니다.\n\n무언가를 먹는 듯 양 볼을 빵빵하게 부풀린 모습이 귀여움을 더했습니다.\n\n박진영은 최근 tvN 드라마 '100일의 거짓말'에서 조선총독부의 엘리트 통역관 사토 히데오 역을 연기해 시청자들의 큰 사랑을 받았습니다.\n\n사진 출처: 박진영 인스타그램\n\n#박진영 #ParkJinyoung #박진영근황 #배우박진영 #100일의거짓말 #tvN #사토히데오 #연예뉴스 #N샷",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박진영, '소년미' 근황",
+    "headline_bottom": "SNS 근황 사진 공개",
+    "subline": "드라마 '100일의 거짓말' 사토 히데오 역 연기",
+    "card_summary": [
+      "배우 박진영이 SNS에 여러 장의 사진을 공개했다.",
+      "검정 셔츠에 자연스러운 앞머리와 부드러운 눈빛",
+      "양 볼을 빵빵하게 부풀린 모습도 함께 공개됐다.",
+      "최근 tvN '100일의 거짓말'서 사토 히데오 역을 연기했다."
+    ],
+    "title": "\"소년미 가득\"... 박진영, SNS 근황 공개",
+    "body": "배우 박진영이 5일 자신의 SNS에 여러 장의 사진을 올렸습니다.\n\n검정 셔츠를 입고 어딘가를 응시하는 모습이 담겼습니다. 자연스럽게 내려온 앞머리와 부드러운 눈빛이 훈훈한 분위기를 자아냈습니다.\n\n무언가를 먹는 듯 양 볼을 빵빵하게 부풀린 모습이 귀여움을 더했습니다.\n\n박진영은 최근 tvN 드라마 '100일의 거짓말'에서 조선총독부의 엘리트 통역관 사토 히데오 역을 연기해 시청자들의 큰 사랑을 받았습니다.",
+    "hashtags": [
+      "#박진영",
+      "#ParkJinyoung",
+      "#박진영근황",
+      "#배우박진영",
+      "#100일의거짓말",
+      "#tvN",
+      "#사토히데오",
+      "#연예뉴스",
+      "#N샷"
+    ],
+    "photo_queries": [
+      "박진영",
+      "Park Jin-young"
+    ],
+    "person": "박진영",
+    "scene_queries": [
+      "portrait man black shirt soft light",
+      "Seoul street evening portrait"
+    ],
+    "fact_checked": true,
+    "press": "뉴스1",
+    "url": "https://m.entertain.naver.com/now/article/421/0009328674",
+    "source_title": "박진영, 소년미 가득한 근황…남친짤의 정석 [N샷]",
+    "issue_no": 413
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261205-202327-m-ch3/_src.jpg",
+    "credit": "박진영 인스타그램",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/421/0009328674",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
