@@ -1,0 +1,69 @@
+{
+  "id": "20261205-134252-m-ch2",
+  "created": "2026-12-05T13:42:52.666300+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-05T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/F93C2oqF",
+  "force": false,
+  "images": [
+    "docs/posts/20261205-134252-m-ch2/01.jpg",
+    "docs/posts/20261205-134252-m-ch2/02.jpg"
+  ],
+  "caption": "📌 전도연, 크리틱스초이스 여우주연상 후보 지명\n\n넷플릭스 영화 '가능한 사랑(Possible Love)'이 제32회 크리틱스초이스어워즈에서 작품상, 여우주연상, 외국어영화상 후보에 올랐습니다. 발표는 현지시간 4일에 이뤄졌습니다.\n\n시상식은 2027년 1월 3일 미국 로스앤젤레스에서 열립니다. 크리틱스초이스어워즈는 북미 최대 평론가 단체인 크리틱스초이스협회가 주관하는 시상식입니다.\n\n'가능한 사랑'은 해고 노동자와 그의 아내, 다큐멘터리 감독과 그녀의 남편인 두 부부가 다큐멘터리 제작을 위해 만나 서로 다른 삶과 숨은 욕망을 마주하는 이야기입니다. 이창동 감독이 연출했습니다.\n\n전도연은 한국 배우 최초로 크리틱스초이스 여우주연상 후보에 이름을 올렸습니다. 앞서 뉴욕영화비평가협회상 여우주연상도 받으며 92년 만에 아시아 배우 최초라는 기록을 세웠습니다.\n\n영화는 내년 3월 열리는 아카데미시상식의 한국 대표 출품작으로 선정됐습니다. 고담어워즈에서는 각본상과 최우수 국제장편영화상을 받았습니다.\n\n사진 출처: 공식 채널〉\n\n#가능한사랑 #PossibleLove #전도연 #JeonDoyeon #이창동 #LeeChangdong #크리틱스초이스어워즈 #CriticsChoiceAwards #넷플릭스 #오스카 #영화",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "전도연, '가능한 사랑'",
+    "headline_bottom": "3개 부문 후보 지명",
+    "subline": "크리틱스초이스 여우주연상 후보",
+    "card_summary": [
+      "'가능한 사랑'이 크리틱스초이스 3개 부문 후보에 올랐다.",
+      "작품상·여우주연상·외국어영화상이 지명됐다.",
+      "전도연은 한국 배우 최초로 여우주연상 후보가 됐다.",
+      "시상식은 2027년 1월 3일 미국 LA에서 열린다."
+    ],
+    "title": "전도연, 크리틱스초이스 여우주연상 후보 지명",
+    "body": "넷플릭스 영화 '가능한 사랑(Possible Love)'이 제32회 크리틱스초이스어워즈에서 작품상, 여우주연상, 외국어영화상 후보에 올랐습니다. 발표는 현지시간 4일에 이뤄졌습니다.\n\n시상식은 2027년 1월 3일 미국 로스앤젤레스에서 열립니다. 크리틱스초이스어워즈는 북미 최대 평론가 단체인 크리틱스초이스협회가 주관하는 시상식입니다.\n\n'가능한 사랑'은 해고 노동자와 그의 아내, 다큐멘터리 감독과 그녀의 남편인 두 부부가 다큐멘터리 제작을 위해 만나 서로 다른 삶과 숨은 욕망을 마주하는 이야기입니다. 이창동 감독이 연출했습니다.\n\n전도연은 한국 배우 최초로 크리틱스초이스 여우주연상 후보에 이름을 올렸습니다. 앞서 뉴욕영화비평가협회상 여우주연상도 받으며 92년 만에 아시아 배우 최초라는 기록을 세웠습니다.\n\n영화는 내년 3월 열리는 아카데미시상식의 한국 대표 출품작으로 선정됐습니다. 고담어워즈에서는 각본상과 최우수 국제장편영화상을 받았습니다.",
+    "hashtags": [
+      "#가능한사랑",
+      "#PossibleLove",
+      "#전도연",
+      "#JeonDoyeon",
+      "#이창동",
+      "#LeeChangdong",
+      "#크리틱스초이스어워즈",
+      "#CriticsChoiceAwards",
+      "#넷플릭스",
+      "#오스카",
+      "#영화"
+    ],
+    "photo_queries": [
+      "전도연",
+      "Jeon Do-yeon"
+    ],
+    "person": "전도연",
+    "scene_queries": [
+      "Oscars award ceremony red carpet",
+      "film awards trophy stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/437/0000524100",
+    "source_title": "'가능한사랑' 美크리틱스 3개 후보…전도연, 韓최초 여우주연상 지명",
+    "issue_no": 406
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261205-134252-m-ch2/_src.jpg",
+    "credit": "공식 채널〉",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/437/0000524100",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
