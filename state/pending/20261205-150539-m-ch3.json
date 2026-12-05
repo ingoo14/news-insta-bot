@@ -1,0 +1,68 @@
+{
+  "id": "20261205-150539-m-ch3",
+  "created": "2026-12-05T15:05:39.228895+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/G7Nm2eAO",
+  "force": false,
+  "images": [
+    "docs/posts/20261205-150539-m-ch3/01.jpg",
+    "docs/posts/20261205-150539-m-ch3/02.jpg"
+  ],
+  "caption": "📌 '나 자상하지?'... 이태성·류효영, 촬영 밖 만남 고백\n\n4일 방송된 채널A '신랑수업2'에서 이태성과 류효영의 데이트 모습이 그려졌습니다.\n\n카페에서 류효영은 오빠와 함께 단풍을 보니 좋다고 말했고, 이태성은 류효영처럼 적극적인 상대는 처음 겪어봤다고 밝혔습니다. 그는 먼저 다가가거나 대시해 본 경험은 없다고 털어놨습니다.\n\n이태성은 류효영에게 직접 아이스크림을 먹여준 뒤 '나 자상하지?'라고 말했습니다. 잘 먹는 여자가 좋다는 그의 말에 류효영이 '나처럼?'이라고 되물었고, 이태성은 '잘 먹더라'고 답했습니다.\n\n이날 방송에서는 제작진도 몰랐던 두 사람의 사적인 만남도 공개됐습니다. 이태성은 따로 만나 밥을 한 번 사줬다고 말했고, 류효영은 그때 밥을 먹고 좋았다고 떠올렸습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#신랑수업2 #신랑수업 #이태성 #류효영 #채널A #예능 #데이트 #Leetaesung #Ryuhyoyoung",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "이태성·류효영, 사적 만남",
+    "headline_bottom": "제작진도 몰랐던 만남",
+    "subline": "신랑수업2에서 밝힌 촬영 외 만남",
+    "card_summary": [
+      "채널A '신랑수업2'가 4일 방송됐다.",
+      "이태성과 류효영이 촬영이 없는 날 따로 식사했다고 밝혔다.",
+      "제작진도 몰랐던 만남이 방송에서 공개됐다."
+    ],
+    "title": "'나 자상하지?'... 이태성·류효영, 촬영 밖 만남 고백",
+    "body": "4일 방송된 채널A '신랑수업2'에서 이태성과 류효영의 데이트 모습이 그려졌습니다.\n\n카페에서 류효영은 오빠와 함께 단풍을 보니 좋다고 말했고, 이태성은 류효영처럼 적극적인 상대는 처음 겪어봤다고 밝혔습니다. 그는 먼저 다가가거나 대시해 본 경험은 없다고 털어놨습니다.\n\n이태성은 류효영에게 직접 아이스크림을 먹여준 뒤 '나 자상하지?'라고 말했습니다. 잘 먹는 여자가 좋다는 그의 말에 류효영이 '나처럼?'이라고 되물었고, 이태성은 '잘 먹더라'고 답했습니다.\n\n이날 방송에서는 제작진도 몰랐던 두 사람의 사적인 만남도 공개됐습니다. 이태성은 따로 만나 밥을 한 번 사줬다고 말했고, 류효영은 그때 밥을 먹고 좋았다고 떠올렸습니다.",
+    "hashtags": [
+      "#신랑수업2",
+      "#신랑수업",
+      "#이태성",
+      "#류효영",
+      "#채널A",
+      "#예능",
+      "#데이트",
+      "#Leetaesung",
+      "#Ryuhyoyoung"
+    ],
+    "photo_queries": [
+      "이태성",
+      "Lee Tae-sung",
+      "류효영",
+      "Ryu Hyo-young"
+    ],
+    "person": "이태성",
+    "scene_queries": [
+      "autumn foliage park Seoul",
+      "cafe date dessert couple"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/109/0005649480",
+    "source_title": "제작진도 몰랐다..이태성♥류효영, 촬영장 밖에서도 몰래 데이트 ('신랑수업2')",
+    "issue_no": 409
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261205-150539-m-ch3/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/109/0005649480",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
