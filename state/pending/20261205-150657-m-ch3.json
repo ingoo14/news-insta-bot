@@ -1,0 +1,69 @@
+{
+  "id": "20261205-150657-m-ch3",
+  "created": "2026-12-05T15:06:57.510722+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-05T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xvCkagMN",
+  "force": false,
+  "images": [
+    "docs/posts/20261205-150657-m-ch3/01.jpg",
+    "docs/posts/20261205-150657-m-ch3/02.jpg"
+  ],
+  "caption": "📌 ‘DIOR과 함께 장원영 한 하루 보내기’… 패션쇼 비하인드 공개\n\n아이브 공식 유튜브 채널에 ‘DIOR과 함께 장원영 한 하루 보내기’ 영상이 올라왔습니다.\n\n이 영상은 지난 9월 프랑스 파리에서 열린 장원영의 첫 디올 패션쇼 뒷이야기를 담고 있습니다. 메이크업 과정에서는 스태프 두 명이 머리 손질과 눈화장을 동시에 맡아 스타일링을 완성하는 모습이 나옵니다.\n\n장원영은 카메라를 향해 장난스러운 표정을 짓기도 했습니다. 메이크업이 진행되면서 분위기가 점차 세련되게 바뀌는 모습도 함께 공개됐습니다.\n\n장원영은 2021년부터 미우미우와 인연을 이어오다 올해 디올의 새로운 얼굴이 됐습니다. 첫 디올쇼를 위해 긴 머리를 자르는 등 헤어스타일에도 변화를 줬고, 쇼 현장에서 디올의 크리에이티브 디렉터 조나단 앤더슨과 만났습니다.\n\n사진 출처: 유튜브캡처\n\n#장원영 #JangWonyoung #아이브 #IVE #디올 #Dior #DiorShow #파리패션위크 #미우미우 #MiuMiu #조나단앤더슨 #JonathanAnderson",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "장원영, 디올 하루 보내기",
+    "headline_bottom": "디올 쇼 비하인드 공개",
+    "subline": "파리 디올 패션쇼 비하인드 영상 공개",
+    "card_summary": [
+      "아이브 공식 유튜브 채널에 디올 관련 영상이 올라왔다.",
+      "지난 9월 파리에서 열린 첫 디올 패션쇼 비하인드를 담았다.",
+      "장원영은 올해 디올의 새 얼굴로 나섰다."
+    ],
+    "title": "‘DIOR과 함께 장원영 한 하루 보내기’… 패션쇼 비하인드 공개",
+    "body": "아이브 공식 유튜브 채널에 ‘DIOR과 함께 장원영 한 하루 보내기’ 영상이 올라왔습니다.\n\n이 영상은 지난 9월 프랑스 파리에서 열린 장원영의 첫 디올 패션쇼 뒷이야기를 담고 있습니다. 메이크업 과정에서는 스태프 두 명이 머리 손질과 눈화장을 동시에 맡아 스타일링을 완성하는 모습이 나옵니다.\n\n장원영은 카메라를 향해 장난스러운 표정을 짓기도 했습니다. 메이크업이 진행되면서 분위기가 점차 세련되게 바뀌는 모습도 함께 공개됐습니다.\n\n장원영은 2021년부터 미우미우와 인연을 이어오다 올해 디올의 새로운 얼굴이 됐습니다. 첫 디올쇼를 위해 긴 머리를 자르는 등 헤어스타일에도 변화를 줬고, 쇼 현장에서 디올의 크리에이티브 디렉터 조나단 앤더슨과 만났습니다.",
+    "hashtags": [
+      "#장원영",
+      "#JangWonyoung",
+      "#아이브",
+      "#IVE",
+      "#디올",
+      "#Dior",
+      "#DiorShow",
+      "#파리패션위크",
+      "#미우미우",
+      "#MiuMiu",
+      "#조나단앤더슨",
+      "#JonathanAnderson"
+    ],
+    "photo_queries": [
+      "장원영",
+      "Jang Wonyoung"
+    ],
+    "person": "장원영",
+    "scene_queries": [
+      "Dior fashion show Paris runway",
+      "backstage makeup fashion show"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/468/0001285610",
+    "source_title": "장원영, 휴대폰 내리자 드러난 ‘앳된 얼굴’…22살의 ‘순둥순둥’ 반전 비주얼",
+    "issue_no": 410
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261205-150657-m-ch3/_src.jpg",
+    "credit": "유튜브캡처",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/468/0001285610",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
