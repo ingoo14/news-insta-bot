@@ -1,0 +1,68 @@
+{
+  "id": "20261206-170035-m-ch3",
+  "created": "2026-12-06T17:00:35.019794+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-06T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FFqUkHN6",
+  "force": false,
+  "images": [
+    "docs/posts/20261206-170035-m-ch3/01.jpg",
+    "docs/posts/20261206-170035-m-ch3/02.jpg"
+  ],
+  "caption": "📌 임바다·박예승, 우리들의 발라드 2 세미파이널 출격\n\nSBS 오디션 프로젝트 ‘우리들의 발라드 2’ 세미파이널 무대에 임바다와 박예승이 오릅니다. 두 사람은 7일 방송에서 결승 진출에 도전합니다.\n\n현재 허채민이 148표로 선두에 올랐고, 김도현이 98표로 TOP 6에 이름을 올렸습니다. 아직 무대를 선보이지 않은 참가자들이 남아 있습니다.\n\n임바다는 형을 떠올리며 패닉의 ‘달팽이’를 선곡했습니다. 탑백귀 대표단 윤상도 무대에 칭찬을 보냈다고 전해졌습니다.\n\n박예승은 친구들을 위해 이영현과 제아의 ‘하모니’를 부릅니다. 1라운드에서 150표 만점을 받았던 그는 로이킴, 정승환과 함께 무대를 들은 뒤 “어디 가서 노래 잘한다고 하지 말자”며 겸손한 반응을 보였다고 전해졌습니다.\n\n사진 출처: 스포츠월드. All rights reserved.\n\n#우리들의발라드2 #임바다 #박예승 #허채민 #김도현 #로이킴 #정승환 #윤상 #SBS #세미파이널 #오디션",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "임바다·박예승 세미파이널",
+    "headline_bottom": "7일 SBS 방송",
+    "subline": "우리들의 발라드 2 세미파이널 무대",
+    "card_summary": [
+      "‘우리들의 발라드 2’ 세미파이널에 임바다와 박예승이 나선다.",
+      "7일 방송되는 SBS 프로그램에서 최종 6인 진출을 겨룬다.",
+      "허채민이 148표로 선두, 김도현이 98표로 TOP 6에 올랐다."
+    ],
+    "title": "임바다·박예승, 우리들의 발라드 2 세미파이널 출격",
+    "body": "SBS 오디션 프로젝트 ‘우리들의 발라드 2’ 세미파이널 무대에 임바다와 박예승이 오릅니다. 두 사람은 7일 방송에서 결승 진출에 도전합니다.\n\n현재 허채민이 148표로 선두에 올랐고, 김도현이 98표로 TOP 6에 이름을 올렸습니다. 아직 무대를 선보이지 않은 참가자들이 남아 있습니다.\n\n임바다는 형을 떠올리며 패닉의 ‘달팽이’를 선곡했습니다. 탑백귀 대표단 윤상도 무대에 칭찬을 보냈다고 전해졌습니다.\n\n박예승은 친구들을 위해 이영현과 제아의 ‘하모니’를 부릅니다. 1라운드에서 150표 만점을 받았던 그는 로이킴, 정승환과 함께 무대를 들은 뒤 “어디 가서 노래 잘한다고 하지 말자”며 겸손한 반응을 보였다고 전해졌습니다.",
+    "hashtags": [
+      "#우리들의발라드2",
+      "#임바다",
+      "#박예승",
+      "#허채민",
+      "#김도현",
+      "#로이킴",
+      "#정승환",
+      "#윤상",
+      "#SBS",
+      "#세미파이널",
+      "#오디션"
+    ],
+    "photo_queries": [
+      "임바다",
+      "박예승"
+    ],
+    "person": "임바다",
+    "scene_queries": [
+      "audition show stage Korea",
+      "concert stage spotlight"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/396/0000762934",
+    "source_title": "임바다부터 박예승까지…‘우리들의 발라드 2’ 결승행 앞둔 진심의 무대",
+    "issue_no": 421
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261206-170035-m-ch3/_src.jpg",
+    "credit": "스포츠월드. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/396/0000762934",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
