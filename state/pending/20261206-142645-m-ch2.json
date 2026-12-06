@@ -1,0 +1,71 @@
+{
+  "id": "20261206-142645-m-ch2",
+  "created": "2026-12-06T14:26:45.935491+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-06T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xD8ai556",
+  "force": false,
+  "images": [
+    "docs/posts/20261206-142645-m-ch2/01.jpg",
+    "docs/posts/20261206-142645-m-ch2/02.jpg"
+  ],
+  "caption": "📌 다니엘, 호주 전시장에서 무라카미 타카시와 재회\n\n뉴진스 출신 다니엘이 호주에서 일본 현대미술 작가 무라카미 타카시와 다시 만났습니다.\n\n호주 뉴사우스웨일스미술관은 5일(현지시간) 공식 인스타그램을 통해 무라카미 타카시의 개인전 'When the Mountain Is High, the Moon Rises Higher' 개막 현장 사진과 영상을 공개했습니다.\n\n공개된 콘텐츠에는 짙은 와인색 홀터넥 원피스 차림으로 행사에 참석한 다니엘의 모습이 담겼습니다. 다니엘은 분홍색 의상을 입은 무라카미 타카시와 함께 전시장 곳곳을 돌며 작품을 감상했습니다.\n\n다니엘이 이동할 때마다 주변에 팬들과 취재진이 몰려, 행사 관계자들이 직접 현장 통제에 나서기도 했습니다.\n\n무라카미 타카시는 앞서 뉴진스의 일본 데뷔 싱글 제작 과정에 참여한 인물입니다. 이번 개인전을 계기로 두 사람이 다시 만났습니다.\n\n사진 출처: 인스타그램 캡처\n\n#다니엘 #Daniel #뉴진스 #NewJeans #무라카미타카시 #TakashiMurakami #무라카미타카시전 #뉴사우스웨일스미술관 #ArtGalleryNSW #호주 #현대미술 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "다니엘, '무라카미 타카시'",
+    "headline_bottom": "호주 전시 현장 포착",
+    "subline": "뉴사우스웨일스미술관 개인전에서",
+    "card_summary": [
+      "뉴진스 출신 다니엘이 호주에서 무라카미 타카시와 재회했다.",
+      "5일(현지시간) 미술관이 개막 현장을 공개했다.",
+      "다니엘은 무라카미 타카시와 전시장 곳곳을 돌며 작품을 감상했다."
+    ],
+    "title": "다니엘, 호주 전시장에서 무라카미 타카시와 재회",
+    "body": "뉴진스 출신 다니엘이 호주에서 일본 현대미술 작가 무라카미 타카시와 다시 만났습니다.\n\n호주 뉴사우스웨일스미술관은 5일(현지시간) 공식 인스타그램을 통해 무라카미 타카시의 개인전 'When the Mountain Is High, the Moon Rises Higher' 개막 현장 사진과 영상을 공개했습니다.\n\n공개된 콘텐츠에는 짙은 와인색 홀터넥 원피스 차림으로 행사에 참석한 다니엘의 모습이 담겼습니다. 다니엘은 분홍색 의상을 입은 무라카미 타카시와 함께 전시장 곳곳을 돌며 작품을 감상했습니다.\n\n다니엘이 이동할 때마다 주변에 팬들과 취재진이 몰려, 행사 관계자들이 직접 현장 통제에 나서기도 했습니다.\n\n무라카미 타카시는 앞서 뉴진스의 일본 데뷔 싱글 제작 과정에 참여한 인물입니다. 이번 개인전을 계기로 두 사람이 다시 만났습니다.",
+    "hashtags": [
+      "#다니엘",
+      "#Daniel",
+      "#뉴진스",
+      "#NewJeans",
+      "#무라카미타카시",
+      "#TakashiMurakami",
+      "#무라카미타카시전",
+      "#뉴사우스웨일스미술관",
+      "#ArtGalleryNSW",
+      "#호주",
+      "#현대미술",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "다니엘",
+      "Daniel",
+      "무라카미 타카시",
+      "Takashi Murakami"
+    ],
+    "person": "다니엘",
+    "scene_queries": [
+      "Art Gallery of New South Wales exhibition",
+      "Takashi Murakami art exhibition"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/now/article/312/0000787699",
+    "source_title": "뉴진스 출신 다니엘, 무라카미 타카시와 재회…호주서 포착",
+    "issue_no": 420
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261206-142645-m-ch2/_src.jpg",
+    "credit": "인스타그램 캡처",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/312/0000787699",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
