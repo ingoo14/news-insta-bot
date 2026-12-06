@@ -1,0 +1,69 @@
+{
+  "id": "20261206-141637-m-ch2",
+  "created": "2026-12-06T14:16:37.975780+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-06T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GM3r79ed",
+  "force": false,
+  "images": [
+    "docs/posts/20261206-141637-m-ch2/01.jpg",
+    "docs/posts/20261206-141637-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"숭고한 예술혼\"... 故 이호재 별세\n\n故 이호재가 지난 5일 오후 7시 39분께 별세했습니다. 향년 85세입니다.\n\n1941년생인 고인은 1963년 연극 '생쥐와 인간'으로 데뷔한 뒤 다수의 작품에서 활약했습니다. 드라마와 영화 등 매체와 장르를 가리지 않고 활약했습니다.\n\n국립극단에 따르면 고인은 급격한 컨디션 난조로 전날 오전 병원을 찾았다가 중환자실로 옮겨졌으나 세상을 떠났습니다. 별세 하루 전인 4일 저녁에도 무대에 올랐습니다.\n\n국립극단은 고인이 출연 중인 '안트로폴리스V 안티고네/에필로그' 전날 낮 공연을 취소했으며, 잔여 회차 공연은 잠정 중단한다고 밝혔습니다.\n\n'신병' 시리즈를 연출한 민진기 감독은 SNS에 추모글을 올려 고인을 애도했습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#故이호재 #이호재 #LeeHoJae #민진기 #신병 #국립극단 #안트로폴리스V #안티고네 #연극 #추모",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "故 이호재, ‘별세’",
+    "headline_bottom": "향년 85세",
+    "subline": "민진기 감독도 SNS로 추모",
+    "card_summary": [
+      "故 이호재가 5일 오후 7시 39분께 별세했다.",
+      "고인은 별세 전날인 4일 저녁에도 무대에 올랐다.",
+      "국립극단은 잔여 회차 공연을 잠정 중단했다.",
+      "민진기 감독은 SNS에 추모글을 올렸다."
+    ],
+    "title": "\"숭고한 예술혼\"... 故 이호재 별세",
+    "body": "故 이호재가 지난 5일 오후 7시 39분께 별세했습니다. 향년 85세입니다.\n\n1941년생인 고인은 1963년 연극 '생쥐와 인간'으로 데뷔한 뒤 다수의 작품에서 활약했습니다. 드라마와 영화 등 매체와 장르를 가리지 않고 활약했습니다.\n\n국립극단에 따르면 고인은 급격한 컨디션 난조로 전날 오전 병원을 찾았다가 중환자실로 옮겨졌으나 세상을 떠났습니다. 별세 하루 전인 4일 저녁에도 무대에 올랐습니다.\n\n국립극단은 고인이 출연 중인 '안트로폴리스V 안티고네/에필로그' 전날 낮 공연을 취소했으며, 잔여 회차 공연은 잠정 중단한다고 밝혔습니다.\n\n'신병' 시리즈를 연출한 민진기 감독은 SNS에 추모글을 올려 고인을 애도했습니다.",
+    "hashtags": [
+      "#故이호재",
+      "#이호재",
+      "#LeeHoJae",
+      "#민진기",
+      "#신병",
+      "#국립극단",
+      "#안트로폴리스V",
+      "#안티고네",
+      "#연극",
+      "#추모",
+      "#OSEN"
+    ],
+    "photo_queries": [
+      "이호재",
+      "Lee Ho-jae"
+    ],
+    "person": "이호재",
+    "scene_queries": [
+      "theater stage spotlight",
+      "empty theater seats"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005649972",
+    "source_title": "故 이호재 향년 85세 별세..'신병' 감독도 추모 \"숭고한 예술혼에 깊은 경의\"",
+    "issue_no": 417
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261206-141637-m-ch2/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005649972",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
