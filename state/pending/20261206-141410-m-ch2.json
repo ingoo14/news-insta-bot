@@ -1,0 +1,66 @@
+{
+  "id": "20261206-141410-m-ch2",
+  "created": "2026-12-06T14:14:10.089356+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/FFqUb9sw",
+  "force": false,
+  "images": [
+    "docs/posts/20261206-141410-m-ch2/01.jpg",
+    "docs/posts/20261206-141410-m-ch2/02.jpg"
+  ],
+  "caption": "📌 ‘환승연애’ 고민영·이주휘 결혼식…이용진 사회\n\n고민영과 이주휘가 지난 5일 서울 모처에서 결혼식을 올리고 부부가 됐습니다.\n\n사회는 이용진이 맡았고, 축가는 가수 적재가 불렀습니다. 시즌1 출연자 정혜임을 비롯해 이나연, 이유정, 박나언, 김우진, 홍지연, 신승용 등 다른 시즌 출연자들도 자리를 함께했습니다.\n\n두 사람은 2018년 11월 교제를 시작했고 이듬해 3월 결별했습니다. 이후 2021년 방송된 ‘환승연애’ 시즌1에서 다시 만나 재회했습니다.\n\n고민영은 하객들이 촬영한 결혼식 사진과 영상을 SNS에 공유하며 축하에 화답했습니다. 두 사람은 지난 2월 결혼 소식을 알렸고, 재결합 약 5년 만에 결혼식을 올렸습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#고민영 #이주휘 #환승연애 #이용진 #적재 #결혼식 #재회커플 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "고민영·이주휘, ‘결혼식’",
+    "headline_bottom": "이용진 사회·적재 축가",
+    "subline": "환승연애 재회 커플의 결혼식",
+    "card_summary": [
+      "고민영·이주휘가 5일 서울 모처에서 결혼식을 올렸다.",
+      "이용진이 사회를, 적재가 축가를 맡았다.",
+      "‘환승연애’ 출연자들이 참석해 두 사람을 축복했다.",
+      "두 사람은 2021년 방송된 ‘환승연애’ 시즌1에서 재회했다."
+    ],
+    "title": "‘환승연애’ 고민영·이주휘 결혼식…이용진 사회",
+    "body": "고민영과 이주휘가 지난 5일 서울 모처에서 결혼식을 올리고 부부가 됐습니다.\n\n사회는 이용진이 맡았고, 축가는 가수 적재가 불렀습니다. 시즌1 출연자 정혜임을 비롯해 이나연, 이유정, 박나언, 김우진, 홍지연, 신승용 등 다른 시즌 출연자들도 자리를 함께했습니다.\n\n두 사람은 2018년 11월 교제를 시작했고 이듬해 3월 결별했습니다. 이후 2021년 방송된 ‘환승연애’ 시즌1에서 다시 만나 재회했습니다.\n\n고민영은 하객들이 촬영한 결혼식 사진과 영상을 SNS에 공유하며 축하에 화답했습니다. 두 사람은 지난 2월 결혼 소식을 알렸고, 재결합 약 5년 만에 결혼식을 올렸습니다.",
+    "hashtags": [
+      "#고민영",
+      "#이주휘",
+      "#환승연애",
+      "#이용진",
+      "#적재",
+      "#결혼식",
+      "#재회커플",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "고민영",
+      "이주휘"
+    ],
+    "person": "고민영",
+    "scene_queries": [
+      "wedding ceremony white flowers",
+      "red rose bridal bouquet"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/now/article/117/0004130953",
+    "source_title": "'환승연애' 고민영♥이주휘, 재회 5년만 결혼…이용진 사회·적재 축가",
+    "issue_no": 415
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261206-141410-m-ch2/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/117/0004130953",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
