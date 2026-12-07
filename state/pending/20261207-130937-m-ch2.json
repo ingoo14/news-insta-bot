@@ -1,0 +1,69 @@
+{
+  "id": "20261207-130937-m-ch2",
+  "created": "2026-12-07T13:09:37.821167+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/54KAQo6Z",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-130937-m-ch2/01.jpg",
+    "docs/posts/20261207-130937-m-ch2/02.jpg"
+  ],
+  "caption": "📌 “아스팔트 위의 고래”... MJ, 청춘 응원 신곡 발매\n\n아스트로 MJ가 오늘(7일) 오후 6시 각종 온라인 음원 사이트를 통해 스페셜 싱글 ‘아스팔트 위의 고래’를 발매합니다.\n\n신곡은 고래가 바다가 아닌 아스팔트 위를 헤엄친다는 상상에서 출발했습니다. 현실에서는 불가능해 보이는 일도 상상 속에서는 가능하다는 의미를 담았습니다.\n\n경쾌한 밴드 사운드에 MJ의 보컬을 더해, 반복되는 일상 속에서도 꿈을 잃지 않고 자신만의 길을 찾아가자는 메시지를 전합니다.\n\nMJ는 올해 음반 발매와 단독 공연을 병행하며 솔로 활동을 이어왔습니다. 앞서 발매한 싱글 앨범 ‘Right..?’(라잇..?)의 타이틀곡 ‘1~10, 1분 전 (9에서 멈췄어)’의 작사·작곡에 직접 참여해 짝사랑의 감정을 재치 있게 풀어냈습니다.\n\n한국과 일본에서는 단독 팬미팅 ‘The Hangout’(더 행아웃)을 개최했습니다.\n\n사진 출처: 판타지오\n\n#아스트로 #ASTRO #MJ #엠제이 #아스팔트위의고래 #라잇 #Right #TheHangout #더행아웃 #신곡",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "MJ, 청춘 응원 신곡",
+    "headline_bottom": "오늘 7일 신곡 발매",
+    "subline": "‘아스팔트 위의 고래’ 발매",
+    "card_summary": [
+      "MJ가 스페셜 싱글 ‘아스팔트 위의 고래’를 발매한다.",
+      "고래가 아스팔트 위를 헤엄친다는 상상에서 출발한 곡이다.",
+      "경쾌한 밴드 사운드에 MJ의 보컬을 더했다."
+    ],
+    "title": "“아스팔트 위의 고래”... MJ, 청춘 응원 신곡 발매",
+    "body": "아스트로 MJ가 오늘(7일) 오후 6시 각종 온라인 음원 사이트를 통해 스페셜 싱글 ‘아스팔트 위의 고래’를 발매합니다.\n\n신곡은 고래가 바다가 아닌 아스팔트 위를 헤엄친다는 상상에서 출발했습니다. 현실에서는 불가능해 보이는 일도 상상 속에서는 가능하다는 의미를 담았습니다.\n\n경쾌한 밴드 사운드에 MJ의 보컬을 더해, 반복되는 일상 속에서도 꿈을 잃지 않고 자신만의 길을 찾아가자는 메시지를 전합니다.\n\nMJ는 올해 음반 발매와 단독 공연을 병행하며 솔로 활동을 이어왔습니다. 앞서 발매한 싱글 앨범 ‘Right..?’(라잇..?)의 타이틀곡 ‘1~10, 1분 전 (9에서 멈췄어)’의 작사·작곡에 직접 참여해 짝사랑의 감정을 재치 있게 풀어냈습니다.\n\n한국과 일본에서는 단독 팬미팅 ‘The Hangout’(더 행아웃)을 개최했습니다.",
+    "hashtags": [
+      "#아스트로",
+      "#ASTRO",
+      "#MJ",
+      "#엠제이",
+      "#아스팔트위의고래",
+      "#라잇",
+      "#Right",
+      "#TheHangout",
+      "#더행아웃",
+      "#신곡"
+    ],
+    "photo_queries": [
+      "엠제이",
+      "MJ",
+      "아스트로",
+      "ASTRO"
+    ],
+    "person": "엠제이",
+    "scene_queries": [
+      "asphalt road city street",
+      "music studio microphone recording"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/now/article/312/0000787829",
+    "source_title": "아스트로 MJ, 고래가 아스팔트 위를 헤엄친다고?…오늘(7일) 신곡 발매",
+    "issue_no": 431
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-130937-m-ch2/_src.jpg",
+    "credit": "판타지오",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/312/0000787829",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
