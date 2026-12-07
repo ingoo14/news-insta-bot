@@ -1,7 +1,7 @@
 {
   "id": "20261207-175027-m-ch3",
   "created": "2026-12-07T17:50:27.122048+09:00",
-  "status": "pending",
+  "status": "publishing",
   "attempts": 0,
   "manual": true,
   "publish_at": "2026-12-07T12:00:00+00:00",
@@ -63,5 +63,6 @@
     "kind": "기사 사진"
   },
   "channel": "ch3",
-  "channel_handle": "gaem_seong_1spoon"
+  "channel_handle": "gaem_seong_1spoon",
+  "claimed": "2026-12-07T12:01:29.706929+00:00"
 }
