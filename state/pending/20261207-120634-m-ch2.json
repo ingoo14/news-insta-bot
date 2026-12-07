@@ -1,0 +1,68 @@
+{
+  "id": "20261207-120634-m-ch2",
+  "created": "2026-12-07T12:06:34.507517+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xJcKNLXA",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-120634-m-ch2/01.jpg",
+    "docs/posts/20261207-120634-m-ch2/02.jpg"
+  ],
+  "caption": "📌 티파니 영 서울 콘서트 취소…전액 환불 진행\n\n소녀시대 출신 티파니 영의 솔로 데뷔 10주년 기념 아시아 투어 마지막 서울 공연이 취소됐습니다.\n\n공연 주최사 에렌델웍스는 지난 6일 공식 SNS를 통해 '엣지 오브 캄' 서울 공연 취소를 알리고 사과했습니다. 당초 공연은 27일 서대문구 이화여자대학교 대강당에서 열릴 예정이었습니다.\n\n환불은 7일부터 공연 예매 플랫폼 티켓링크를 통해 진행되며, 티켓 구매 금액은 전액 돌려받을 수 있습니다.\n\n티파니 영은 지난 8월 첫 정규앨범 '엣지 오브 캄'을 발표하고 9월부터 홍콩, 자카르타, 싱가포르, 타이베이, 호찌민, 방콕에서 공연을 이어왔습니다. 지난달 16일에는 국내 팬들을 위한 새로운 세트리스트를 준비 중이라는 영상 메시지를 올리기도 했습니다.\n\n주최 측은 '부득이한 사정'이라고만 밝혔으며, 구체적인 취소 이유는 공개하지 않았습니다.\n\n사진 출처: 앳스타일. All rights reserved.\n\n#티파니영 #TiffanyYoung #소녀시대 #SNSD #엣지오브캄 #EdgeOfCalm #서울콘서트 #콘서트취소 #티켓링크 #에렌델웍스 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "티파니 영, '서울 공연'",
+    "headline_bottom": "공연 취소, 전액 환불",
+    "subline": "솔로 10주년 아시아 투어의 마지막 서울 공연",
+    "card_summary": [
+      "소녀시대 출신 티파니 영의 서울 콘서트가 취소됐다.",
+      "오는 27일 이화여자대학교 대강당에서 열릴 예정이었다.",
+      "환불은 7일부터 티켓링크에서 전액 진행된다."
+    ],
+    "title": "티파니 영 서울 콘서트 취소…전액 환불 진행",
+    "body": "소녀시대 출신 티파니 영의 솔로 데뷔 10주년 기념 아시아 투어 마지막 서울 공연이 취소됐습니다.\n\n공연 주최사 에렌델웍스는 지난 6일 공식 SNS를 통해 '엣지 오브 캄' 서울 공연 취소를 알리고 사과했습니다. 당초 공연은 27일 서대문구 이화여자대학교 대강당에서 열릴 예정이었습니다.\n\n환불은 7일부터 공연 예매 플랫폼 티켓링크를 통해 진행되며, 티켓 구매 금액은 전액 돌려받을 수 있습니다.\n\n티파니 영은 지난 8월 첫 정규앨범 '엣지 오브 캄'을 발표하고 9월부터 홍콩, 자카르타, 싱가포르, 타이베이, 호찌민, 방콕에서 공연을 이어왔습니다. 지난달 16일에는 국내 팬들을 위한 새로운 세트리스트를 준비 중이라는 영상 메시지를 올리기도 했습니다.\n\n주최 측은 '부득이한 사정'이라고만 밝혔으며, 구체적인 취소 이유는 공개하지 않았습니다.",
+    "hashtags": [
+      "#티파니영",
+      "#TiffanyYoung",
+      "#소녀시대",
+      "#SNSD",
+      "#엣지오브캄",
+      "#EdgeOfCalm",
+      "#서울콘서트",
+      "#콘서트취소",
+      "#티켓링크",
+      "#에렌델웍스",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "티파니 영",
+      "Tiffany Young"
+    ],
+    "person": "티파니 영",
+    "scene_queries": [
+      "Ewha Womans University auditorium Seoul",
+      "concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/415/0000054554",
+    "source_title": "티파니 영, 솔로 10주년 서울콘 어쩌나…전액 환불 결정",
+    "issue_no": 427
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-120634-m-ch2/_src.jpg",
+    "credit": "앳스타일. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/415/0000054554",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
