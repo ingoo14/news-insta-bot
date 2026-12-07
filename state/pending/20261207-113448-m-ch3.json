@@ -1,0 +1,67 @@
+{
+  "id": "20261207-113448-m-ch3",
+  "created": "2026-12-07T11:34:48.035021+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GVVRA3AD",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-113448-m-ch3/01.jpg",
+    "docs/posts/20261207-113448-m-ch3/02.jpg"
+  ],
+  "caption": "📌 “믿고 뛰는 밴드”... 드래곤포니 단독 콘서트\n\n밴드 드래곤포니가 전곡을 새롭게 편곡한 단독 콘서트 ‘콜링 백(Calling back)’을 지난 5~6일 서울 용산구 블루스퀘어 우리WON뱅킹홀에서 열었습니다.\n\n공연은 ‘Not Out’으로 시작해 ‘Waste’, ‘Summerless Dream’ 등 7곡을 멘트 없이 이어서 선보였습니다. ‘이타심’ 무대에서는 안태규와 권세혁이 전동 드릴에 피크를 장착해 기타 솔로를 연주했습니다.\n\n최근 발매한 싱글 ‘Calling back’의 수록곡 ‘Back when we were young’ 무대도 처음 공개됐습니다. 이 곡은 1990년대 브리티시 록 사운드에 풋풋한 감성을 더한 곡입니다.\n\n‘NEVER’는 안태규의 차분한 보컬로 시작해 밴드 사운드가 점차 고조되는 방식으로 편곡됐습니다. 앙코르에서는 작업 중인 미공개 신곡 ‘Final Show’를 깜짝 공개했습니다.\n\n드래곤포니는 서울 공연을 마친 뒤 내년 1월10일 일본 도쿄 시부야 클럽 콰트로에서 단독 콘서트 ‘콜링 백’을 이어갑니다.\n\n사진 출처: 스포츠월드. All rights reserved.\n\n#드래곤포니 #DragonPony #콜링백 #CallingBack #단독콘서트 #블루스퀘어 #안태규 #권세혁 #밴드 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "드래곤포니, '콜링 백'",
+    "headline_bottom": "전곡 새 편곡 무대",
+    "subline": "전곡 편곡한 서울 단독 콘서트 개최",
+    "card_summary": [
+      "드래곤포니가 지난 5~6일 단독 콘서트를 열었다.",
+      "장소는 서울 용산구 블루스퀘어 우리WON뱅킹홀이다.",
+      "전곡을 새로 편곡한 세트리스트로 무대를 꾸몄다."
+    ],
+    "title": "“믿고 뛰는 밴드”... 드래곤포니 단독 콘서트",
+    "body": "밴드 드래곤포니가 전곡을 새롭게 편곡한 단독 콘서트 ‘콜링 백(Calling back)’을 지난 5~6일 서울 용산구 블루스퀘어 우리WON뱅킹홀에서 열었습니다.\n\n공연은 ‘Not Out’으로 시작해 ‘Waste’, ‘Summerless Dream’ 등 7곡을 멘트 없이 이어서 선보였습니다. ‘이타심’ 무대에서는 안태규와 권세혁이 전동 드릴에 피크를 장착해 기타 솔로를 연주했습니다.\n\n최근 발매한 싱글 ‘Calling back’의 수록곡 ‘Back when we were young’ 무대도 처음 공개됐습니다. 이 곡은 1990년대 브리티시 록 사운드에 풋풋한 감성을 더한 곡입니다.\n\n‘NEVER’는 안태규의 차분한 보컬로 시작해 밴드 사운드가 점차 고조되는 방식으로 편곡됐습니다. 앙코르에서는 작업 중인 미공개 신곡 ‘Final Show’를 깜짝 공개했습니다.\n\n드래곤포니는 서울 공연을 마친 뒤 내년 1월10일 일본 도쿄 시부야 클럽 콰트로에서 단독 콘서트 ‘콜링 백’을 이어갑니다.",
+    "hashtags": [
+      "#드래곤포니",
+      "#DragonPony",
+      "#콜링백",
+      "#CallingBack",
+      "#단독콘서트",
+      "#블루스퀘어",
+      "#안태규",
+      "#권세혁",
+      "#밴드",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "드래곤포니",
+      "Dragon Pony"
+    ],
+    "person": "드래곤포니",
+    "scene_queries": [
+      "rock band concert stage lights",
+      "live music concert crowd Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/396/0000762988",
+    "source_title": "드래곤포니, 전곡 새롭게 편곡한 단독 콘서트…‘믿고 뛰는 밴드’ 진가",
+    "issue_no": 425
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-113448-m-ch3/_src.jpg",
+    "credit": "스포츠월드. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/396/0000762988",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
