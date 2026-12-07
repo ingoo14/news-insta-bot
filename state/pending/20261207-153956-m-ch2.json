@@ -1,0 +1,72 @@
+{
+  "id": "20261207-153956-m-ch2",
+  "created": "2026-12-07T15:39:56.468932+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xqblo3z4",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-153956-m-ch2/01.jpg",
+    "docs/posts/20261207-153956-m-ch2/02.jpg"
+  ],
+  "caption": "📌 ‘검은 의상 총출동’… 더블랙레이블 10주년 티저\n\n더블랙레이블이 창립 10주년을 기념하는 프로젝트의 티저 영상을 공개했습니다. 영상은 지난 5일 회사의 공식 SNS 계정에 게재됐습니다.\n\n영상에는 태양, 전소미, 로제, 미야오(MEOVV), 올데이 프로젝트, 리정, 빈스(Vince), 곽동연, 이종원, 임시완, 이강인이 함께 담겼습니다. 아티스트들은 로고가 새겨진 검은색 의상을 맞춰 입고 저마다 개성 있는 포즈를 선보였습니다.\n\n더블랙레이블은 오는 11일 낮 12시 창립 10주년 기념 에디션과 굿즈를 공개할 예정입니다.\n\n더블랙레이블은 빅뱅, 2NE1, 블랙핑크 등의 곡 작업으로 알려진 프로듀서 테디가 2016년 설립한 연예 기획사입니다.\n\n사진 출처: 더블랙레이블 인스타그램\n\n#더블랙레이블 #THEBLACKLABEL #태양 #전소미 #로제 #MEOVV #올데이프로젝트 #리정 #빈스 #이강인 #테디 #10주년",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "더블랙레이블 '10주년'",
+    "headline_bottom": "티저 영상 공개",
+    "subline": "태양·로제·이강인 등 참여",
+    "card_summary": [
+      "더블랙레이블이 10주년 프로젝트 티저를 공개했다.",
+      "5일 공식 SNS 계정에 영상이 게재됐다.",
+      "태양·로제·이강인 등 소속 아티스트가 등장했다.",
+      "11일 낮 12시 10주년 에디션과 굿즈가 공개될 예정이다."
+    ],
+    "title": "‘검은 의상 총출동’… 더블랙레이블 10주년 티저",
+    "body": "더블랙레이블이 창립 10주년을 기념하는 프로젝트의 티저 영상을 공개했습니다. 영상은 지난 5일 회사의 공식 SNS 계정에 게재됐습니다.\n\n영상에는 태양, 전소미, 로제, 미야오(MEOVV), 올데이 프로젝트, 리정, 빈스(Vince), 곽동연, 이종원, 임시완, 이강인이 함께 담겼습니다. 아티스트들은 로고가 새겨진 검은색 의상을 맞춰 입고 저마다 개성 있는 포즈를 선보였습니다.\n\n더블랙레이블은 오는 11일 낮 12시 창립 10주년 기념 에디션과 굿즈를 공개할 예정입니다.\n\n더블랙레이블은 빅뱅, 2NE1, 블랙핑크 등의 곡 작업으로 알려진 프로듀서 테디가 2016년 설립한 연예 기획사입니다.",
+    "hashtags": [
+      "#더블랙레이블",
+      "#THEBLACKLABEL",
+      "#태양",
+      "#전소미",
+      "#로제",
+      "#MEOVV",
+      "#올데이프로젝트",
+      "#리정",
+      "#빈스",
+      "#이강인",
+      "#테디",
+      "#10주년"
+    ],
+    "photo_queries": [
+      "태양",
+      "Taeyang",
+      "로제",
+      "ROSÉ"
+    ],
+    "person": "태양",
+    "scene_queries": [
+      "black fashion photoshoot studio",
+      "Seoul entertainment company building"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/421/0009331007",
+    "source_title": "태양·로제부터 축구선수 이강인까지…더블랙레이블 10주년 행사 '총출동'",
+    "issue_no": 435
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-153956-m-ch2/_src.jpg",
+    "credit": "더블랙레이블 인스타그램",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/421/0009331007",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
