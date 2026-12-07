@@ -1,0 +1,69 @@
+{
+  "id": "20261207-113415-m-ch3",
+  "created": "2026-12-07T11:34:15.045021+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/5Yo71KHj",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-113415-m-ch3/01.jpg",
+    "docs/posts/20261207-113415-m-ch3/02.jpg"
+  ],
+  "caption": "📌 황민현, 플레디스 떠나 에이스팩토리행\n\n가수 겸 배우 황민현이 14년 동안 함께한 플레디스 엔터테인먼트를 떠나 에이스팩토리와 전속계약을 체결했습니다. 에이스팩토리는 7일 이 소식을 전하며 황민현이 다채로운 역량을 펼칠 수 있도록 전폭적인 지원을 약속했습니다.\n\n황민현은 최근 티빙 오리지널 ‘스터디그룹’으로 글로벌 흥행 성과를 거뒀습니다. 라쿠텐 비키 방영 3주 차 시청자 수 기준 74개국에서 TOP2, 147개국에서 TOP5에 진입했고, 뷰(Viu) 주간 차트에서는 인도네시아·태국·말레이시아 1위를 기록했습니다.\n\n이 작품은 2025 AACA(Asian Academy Creative Awards)에서 스트리밍 오리지널 최우수 작품상을 받았습니다. 황민현은 CJ ENM ‘2026 비저너리’에 ‘스터디그룹’의 윤가민 캐릭터로 선정됐습니다.\n\n차기작으로는 tvN 새 드라마 ‘이섭의 연애’의 타이틀롤 태이섭 역 출연을 확정하고 오피스 로맨스 장르에 도전합니다. 2027년 공개 예정인 티빙 오리지널 ‘스터디그룹 2’에서는 다시 윤가민 역을 맡아 글로벌 팬들과 만납니다.\n\n사진 출처: 에이스팩토리\n\n#황민현 #HwangMinhyun #에이스팩토리 #AceFactory #스터디그룹 #스터디그룹2 #이섭의연애 #티빙 #tvN #플레디스 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "황민현, ‘전속계약’",
+    "headline_bottom": "에이스팩토리 합류",
+    "subline": "플레디스 떠나 에이스팩토리행",
+    "card_summary": [
+      "황민현이 에이스팩토리와 전속계약을 맺었다.",
+      "그는 14년간 함께한 플레디스 엔터테인먼트를 떠났다.",
+      "‘스터디그룹’은 74개국에서 TOP2에 진입했다.",
+      "tvN ‘이섭의 연애’ 태이섭 역 출연을 확정했다."
+    ],
+    "title": "황민현, 플레디스 떠나 에이스팩토리행",
+    "body": "가수 겸 배우 황민현이 14년 동안 함께한 플레디스 엔터테인먼트를 떠나 에이스팩토리와 전속계약을 체결했습니다. 에이스팩토리는 7일 이 소식을 전하며 황민현이 다채로운 역량을 펼칠 수 있도록 전폭적인 지원을 약속했습니다.\n\n황민현은 최근 티빙 오리지널 ‘스터디그룹’으로 글로벌 흥행 성과를 거뒀습니다. 라쿠텐 비키 방영 3주 차 시청자 수 기준 74개국에서 TOP2, 147개국에서 TOP5에 진입했고, 뷰(Viu) 주간 차트에서는 인도네시아·태국·말레이시아 1위를 기록했습니다.\n\n이 작품은 2025 AACA(Asian Academy Creative Awards)에서 스트리밍 오리지널 최우수 작품상을 받았습니다. 황민현은 CJ ENM ‘2026 비저너리’에 ‘스터디그룹’의 윤가민 캐릭터로 선정됐습니다.\n\n차기작으로는 tvN 새 드라마 ‘이섭의 연애’의 타이틀롤 태이섭 역 출연을 확정하고 오피스 로맨스 장르에 도전합니다. 2027년 공개 예정인 티빙 오리지널 ‘스터디그룹 2’에서는 다시 윤가민 역을 맡아 글로벌 팬들과 만납니다.",
+    "hashtags": [
+      "#황민현",
+      "#HwangMinhyun",
+      "#에이스팩토리",
+      "#AceFactory",
+      "#스터디그룹",
+      "#스터디그룹2",
+      "#이섭의연애",
+      "#티빙",
+      "#tvN",
+      "#플레디스",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "황민현",
+      "Hwang Minhyun"
+    ],
+    "person": "황민현",
+    "scene_queries": [
+      "Seoul office building night",
+      "TV drama set lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/445/0000496684",
+    "source_title": "황민현, 에이스팩토리와 전속계약…이종석과 한솥밥 [공식]",
+    "issue_no": 424
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-113415-m-ch3/_src.jpg",
+    "credit": "에이스팩토리",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/445/0000496684",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
