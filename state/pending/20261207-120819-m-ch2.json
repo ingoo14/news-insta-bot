@@ -1,0 +1,70 @@
+{
+  "id": "20261207-120819-m-ch2",
+  "created": "2026-12-07T12:08:19.427161+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/5eDoeebQ",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-120819-m-ch2/01.jpg",
+    "docs/posts/20261207-120819-m-ch2/02.jpg"
+  ],
+  "caption": "📌 리센느, 'AAA 2026' 2관왕… 챌린지 전파\n\n리센느가 지난 5~6일 가오슝 내셔널 스타디움에서 열린 'Asia Artist Awards(AAA 2026)'에 이틀간 참석해 글로벌 팬들과 만났습니다.\n\n첫째 날에는 'LOVE ATTACK' 무대로 현장 분위기를 끌어올렸고, 둘째 날에는 'Bloom'과 'With' 무대를 선보였습니다.\n\n리센느는 'AAA 아이코닉 아티스트'와 'AAA 베스트 아티스트'를 수상하며 2관왕에 올랐습니다. 리센느는 첫 AAA 무대라며, 상을 받아 감사하다는 소감을 밝혔습니다.\n\n현장에서는 'Pretty Girl' 챌린지도 펼쳐졌습니다. 리브와 미나미가 재치 있는 포즈로 챌린지의 시작을 알렸고, 쯔위와 배우 김혜윤, 김유정, 윤경호 등이 각자의 매력을 담아 참여했습니다.\n\n사진 출처: 더뮤즈엔터테인먼트\n\n#리센느 #RESCENE #AAA2026 #AsiaArtistAwards #아시아아티스트어워즈 #쯔위 #TZUYU #김혜윤 #김유정 #윤경호 #PrettyGirl #프리티걸챌린지",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "리센느, 'AAA' 2관왕",
+    "headline_bottom": "2관왕, 챌린지 눈길",
+    "subline": "쯔위·김혜윤 등이 챌린지에 참여",
+    "card_summary": [
+      "리센느가 'AAA 2026'에서 2관왕에 올랐다.",
+      "지난 5~6일 가오슝 내셔널 스타디움 행사에 참석했다.",
+      "현장에서는 'Pretty Girl' 챌린지도 진행됐다.",
+      "쯔위, 김혜윤, 김유정, 윤경호 등이 참여했다."
+    ],
+    "title": "리센느, 'AAA 2026' 2관왕… 챌린지 전파",
+    "body": "리센느가 지난 5~6일 가오슝 내셔널 스타디움에서 열린 'Asia Artist Awards(AAA 2026)'에 이틀간 참석해 글로벌 팬들과 만났습니다.\n\n첫째 날에는 'LOVE ATTACK' 무대로 현장 분위기를 끌어올렸고, 둘째 날에는 'Bloom'과 'With' 무대를 선보였습니다.\n\n리센느는 'AAA 아이코닉 아티스트'와 'AAA 베스트 아티스트'를 수상하며 2관왕에 올랐습니다. 리센느는 첫 AAA 무대라며, 상을 받아 감사하다는 소감을 밝혔습니다.\n\n현장에서는 'Pretty Girl' 챌린지도 펼쳐졌습니다. 리브와 미나미가 재치 있는 포즈로 챌린지의 시작을 알렸고, 쯔위와 배우 김혜윤, 김유정, 윤경호 등이 각자의 매력을 담아 참여했습니다.",
+    "hashtags": [
+      "#리센느",
+      "#RESCENE",
+      "#AAA2026",
+      "#AsiaArtistAwards",
+      "#아시아아티스트어워즈",
+      "#쯔위",
+      "#TZUYU",
+      "#김혜윤",
+      "#김유정",
+      "#윤경호",
+      "#PrettyGirl",
+      "#프리티걸챌린지"
+    ],
+    "photo_queries": [
+      "리센느",
+      "RESCENE"
+    ],
+    "person": "리센느",
+    "scene_queries": [
+      "Asia Artist Awards stage",
+      "Kaohsiung National Stadium concert"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003493599",
+    "source_title": "리센느, 'AAA 2026' 2관왕..쯔위·김혜윤·김유정·윤경호에 챌린지 전파",
+    "issue_no": 428
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-120819-m-ch2/_src.jpg",
+    "credit": "더뮤즈엔터테인먼트",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/108/0003493599",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
