@@ -1,0 +1,68 @@
+{
+  "id": "20261207-131011-m-ch2",
+  "created": "2026-12-07T13:10:11.449132+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GT4jWBjX",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-131011-m-ch2/01.jpg",
+    "docs/posts/20261207-131011-m-ch2/02.jpg"
+  ],
+  "caption": "📌 박은빈, 6년만 사극 ‘궁에는 개꽃이 산다’ 출연\n\n배우 박은빈이 6년 만에 사극으로 돌아옵니다. 오는 2027년 방송되는 MBC 새 금토드라마 '궁에는 개꽃이 산다'에 출연합니다.\n\n이 드라마는 가상의 고려를 배경으로 한 궁중 로맨스입니다. 2007년 출간된 윤태루 작가의 동명 소설을 원작으로 합니다.\n\n박은빈은 여덟 살에 입궁해 왕언(김재원 분)의 첫 번째 후비가 되는 개리 역을 맡습니다. 개리는 빼어난 미모와 잔혹한 성정으로 '개꽃'이라 불리는 인물입니다.\n\n박은빈은 과거 인터뷰에서 원작 소설이 드라마화되기를 기다린다고 밝힌 바 있습니다.\n\n사진 출처: 스포츠서울. All rights reserved.\n\n#박은빈 #ParkEunBin #궁에는개꽃이산다 #MBC #금토드라마 #윤태루 #김재원 #사극 #드라마 #천의얼굴",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "박은빈, 6년만 사극 복귀",
+    "headline_bottom": "2027년 MBC 방송",
+    "subline": "원작 소설을 기다려온 드라마화",
+    "card_summary": [
+      "배우 박은빈이 6년 만에 사극으로 돌아온다.",
+      "‘궁에는 개꽃이 산다’는 2027년 MBC 금토드라마로 방송된다.",
+      "극 중 여덟 살에 입궁한 개리 역을 맡는다.",
+      "2007년 출간된 윤태루 작가의 동명 소설이 원작이다."
+    ],
+    "title": "박은빈, 6년만 사극 ‘궁에는 개꽃이 산다’ 출연",
+    "body": "배우 박은빈이 6년 만에 사극으로 돌아옵니다. 오는 2027년 방송되는 MBC 새 금토드라마 '궁에는 개꽃이 산다'에 출연합니다.\n\n이 드라마는 가상의 고려를 배경으로 한 궁중 로맨스입니다. 2007년 출간된 윤태루 작가의 동명 소설을 원작으로 합니다.\n\n박은빈은 여덟 살에 입궁해 왕언(김재원 분)의 첫 번째 후비가 되는 개리 역을 맡습니다. 개리는 빼어난 미모와 잔혹한 성정으로 '개꽃'이라 불리는 인물입니다.\n\n박은빈은 과거 인터뷰에서 원작 소설이 드라마화되기를 기다린다고 밝힌 바 있습니다.",
+    "hashtags": [
+      "#박은빈",
+      "#ParkEunBin",
+      "#궁에는개꽃이산다",
+      "#MBC",
+      "#금토드라마",
+      "#윤태루",
+      "#김재원",
+      "#사극",
+      "#드라마",
+      "#천의얼굴"
+    ],
+    "photo_queries": [
+      "박은빈",
+      "Park Eun-bin"
+    ],
+    "person": "박은빈",
+    "scene_queries": [
+      "traditional Korean palace courtyard hanbok",
+      "Korean palace at night lanterns"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/468/0001285890",
+    "source_title": "믿고 보는 박은빈, 6년만 사극 ‘궁에는 개꽃이 산다’ 출연",
+    "issue_no": 431
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-131011-m-ch2/_src.jpg",
+    "credit": "스포츠서울. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/468/0001285890",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
