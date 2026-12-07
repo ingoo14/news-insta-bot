@@ -1,0 +1,68 @@
+{
+  "id": "20261207-172623-m-ch2",
+  "created": "2026-12-07T17:26:23.221051+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FiPwOPv7",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-172623-m-ch2/01.jpg",
+    "docs/posts/20261207-172623-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"재미있게 촬영한 작품\"... 율희, 배우 근황 공개\n\n그룹 라붐 출신 율희가 배우로 변신한 근황을 공개했습니다.\n\n율희는 지난 6일 자신의 SNS에 \"좋은 분들과 재미있게 촬영한 작품\"이라는 글과 함께 여러 장의 사진을 올렸습니다. 해시태그에는 '이혼 결판'이라는 문구가 함께 적혔습니다.\n\n사진에는 화이트 슈트를 입고 브이 포즈를 취한 모습과 꽃무늬 환자복을 입고 침대에 누운 모습이 담겼습니다.\n\n남녀 출연진, 아역 배우와 나란히 찍은 단체 사진도 공개됐습니다. 율희는 숏폼 드라마에 연이어 출연하며 활동 폭을 넓히고 있습니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#율희 #Yulhee #라붐 #LABOUM #숏폼드라마 #배우율희 #드라마스타그램 #연예뉴스 #엔터뉴스 #율희근황",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "율희, ‘배우 행보’",
+    "headline_bottom": "숏폼 드라마 근황",
+    "subline": "숏폼 드라마 촬영 사진 공개",
+    "card_summary": [
+      "율희가 SNS에 숏폼 드라마 촬영 사진을 올렸다.",
+      "지난 6일 게시물에는 여러 장의 사진이 담겼다.",
+      "출연진, 아역 배우와 함께 찍은 단체 사진도 공개됐다.",
+      "율희는 숏폼 드라마 출연을 이어가고 있다."
+    ],
+    "title": "\"재미있게 촬영한 작품\"... 율희, 배우 근황 공개",
+    "body": "그룹 라붐 출신 율희가 배우로 변신한 근황을 공개했습니다.\n\n율희는 지난 6일 자신의 SNS에 \"좋은 분들과 재미있게 촬영한 작품\"이라는 글과 함께 여러 장의 사진을 올렸습니다. 해시태그에는 '이혼 결판'이라는 문구가 함께 적혔습니다.\n\n사진에는 화이트 슈트를 입고 브이 포즈를 취한 모습과 꽃무늬 환자복을 입고 침대에 누운 모습이 담겼습니다.\n\n남녀 출연진, 아역 배우와 나란히 찍은 단체 사진도 공개됐습니다. 율희는 숏폼 드라마에 연이어 출연하며 활동 폭을 넓히고 있습니다.",
+    "hashtags": [
+      "#율희",
+      "#Yulhee",
+      "#라붐",
+      "#LABOUM",
+      "#숏폼드라마",
+      "#배우율희",
+      "#드라마스타그램",
+      "#연예뉴스",
+      "#엔터뉴스",
+      "#율희근황"
+    ],
+    "photo_queries": [
+      "율희",
+      "Yulhee"
+    ],
+    "person": "율희",
+    "scene_queries": [
+      "short drama filming set",
+      "Korean actress photoshoot studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/076/0004473170",
+    "source_title": "'이혼 결판' 율희, 환자복에 붉은 얼룩까지 포착..배우로 새 출발",
+    "issue_no": 436
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-172623-m-ch2/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/076/0004473170",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
