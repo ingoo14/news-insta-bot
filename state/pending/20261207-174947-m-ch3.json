@@ -1,0 +1,71 @@
+{
+  "id": "20261207-174947-m-ch3",
+  "created": "2026-12-07T17:49:47.574329+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-07T11:30:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xD8ajxHS",
+  "force": false,
+  "images": [
+    "docs/posts/20261207-174947-m-ch3/01.jpg",
+    "docs/posts/20261207-174947-m-ch3/02.jpg"
+  ],
+  "caption": "📌 조윤희, '솔로라서2' 출연 소감 전해\n\n배우 조윤희가 SBS Plus·E채널 관찰 예능 '솔로라서2'의 출연 소감을 전했습니다. 7일 온라인으로 진행된 기자간담회에는 조윤희, 신동엽, 클라라, 유이, 한보름, 이시아, 남유정이 참석했습니다.\n\n조윤희는 시즌 2 출연 제안을 받고 너무 기뻤다고 밝혔습니다. 일상을 다시 공개하려고 해 설레는 마음으로 촬영에 임했다고 말했습니다.\n\n신동엽은 조윤희의 시어머니가 조윤희를 축하했다고 전했습니다. 이에 조윤희는 놀라며 사실이냐고 되물었고, 민망한 듯 웃음을 터뜨린 뒤 감사하다는 마음을 밝혔습니다.\n\n조윤희는 신동엽의 이런 발언을 조심하라는 취지로 다른 출연진에게 \"긴장 놓치지 말라\"고 농담처럼 충고했습니다.\n\n'솔로라서2' 첫 회는 7일 월요일 오후 8시 40분 SBS Plus, E채널에서 방송됩니다.\n\n사진 출처: TV리포트 DB, 채널 'SBS Plus, E채널'\n\n#조윤희 #솔로라서2 #신동엽 #클라라 #유이 #한보름 #이시아 #남유정 #SBSPlus #E채널 #관찰예능 #기자간담회",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "조윤희, '솔로라서2'",
+    "headline_bottom": "7일 오후 8시 40분",
+    "subline": "기자간담회서 출연 소감 전해",
+    "card_summary": [
+      "'솔로라서2' 기자간담회가 7일 온라인으로 열렸다.",
+      "조윤희·신동엽·클라라 등 7명이 참석했다.",
+      "첫 회는 7일 오후 8시 40분 방송된다."
+    ],
+    "title": "조윤희, '솔로라서2' 출연 소감 전해",
+    "body": "배우 조윤희가 SBS Plus·E채널 관찰 예능 '솔로라서2'의 출연 소감을 전했습니다. 7일 온라인으로 진행된 기자간담회에는 조윤희, 신동엽, 클라라, 유이, 한보름, 이시아, 남유정이 참석했습니다.\n\n조윤희는 시즌 2 출연 제안을 받고 너무 기뻤다고 밝혔습니다. 일상을 다시 공개하려고 해 설레는 마음으로 촬영에 임했다고 말했습니다.\n\n신동엽은 조윤희의 시어머니가 조윤희를 축하했다고 전했습니다. 이에 조윤희는 놀라며 사실이냐고 되물었고, 민망한 듯 웃음을 터뜨린 뒤 감사하다는 마음을 밝혔습니다.\n\n조윤희는 신동엽의 이런 발언을 조심하라는 취지로 다른 출연진에게 \"긴장 놓치지 말라\"고 농담처럼 충고했습니다.\n\n'솔로라서2' 첫 회는 7일 월요일 오후 8시 40분 SBS Plus, E채널에서 방송됩니다.",
+    "hashtags": [
+      "#조윤희",
+      "#솔로라서2",
+      "#신동엽",
+      "#클라라",
+      "#유이",
+      "#한보름",
+      "#이시아",
+      "#남유정",
+      "#SBSPlus",
+      "#E채널",
+      "#관찰예능",
+      "#기자간담회"
+    ],
+    "photo_queries": [
+      "조윤희",
+      "Cho Yoon-hee",
+      "신동엽",
+      "Shin Dong-yup"
+    ],
+    "person": "조윤희",
+    "scene_queries": [
+      "TV studio press conference Seoul",
+      "reality show filming set camera"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/213/0001410963",
+    "source_title": "이동건 母, 'X며느리' 조윤희에게 한마디 남겼다…현장 술렁→\"긴장 늦추지 마라\" ('솔로라서2')",
+    "issue_no": 442
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261207-174947-m-ch3/_src.jpg",
+    "credit": "TV리포트 DB, 채널 'SBS Plus, E채널'",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/213/0001410963",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
