@@ -1,0 +1,72 @@
+{
+  "id": "20261208-163609-m-ch3",
+  "created": "2026-12-08T16:36:09.176459+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-08T10:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5fdfB9lK",
+  "force": false,
+  "images": [
+    "docs/posts/20261208-163609-m-ch3/01.jpg",
+    "docs/posts/20261208-163609-m-ch3/02.jpg"
+  ],
+  "caption": "📌 미나미 MC·원이 시상자, 2026 MBC 방송연예대상 나선다\n\n리센느 원이가 오는 29일 진행되는 '2026 MBC 방송연예대상'에서 시상자로 나섭니다. '2026 MBC 방송연예대상' 측이 8일 밝혔습니다.\n\n멤버 미나미는 전현무, 장도연과 함께 이번 시상식의 MC를 맡습니다.\n\n리센느는 2년 전 발표한 '러브 어택'으로 사랑을 받았고, 원이의 개인 유튜브 채널 콘텐츠도 화제가 됐습니다. 지난 11월에는 미니 4집 'PULSE'를 발매했습니다.\n\n시상식은 29일 오후 8시 50분부터 방송되며, 대상과 올해의 예능 프로그램상, 베스트 커플상의 수상자가 공개됩니다.\n\n사진 출처: 뉴스1, 스타뉴스\n\n#리센느 #RESCENE #원이 #미나미 #MBC방송연예대상 #2026MBC방송연예대상 #전현무 #장도연 #러브어택 #PULSE #연예대상 #MBC",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "미나미 MC 원이 시상자",
+    "headline_bottom": "MBC 방송연예대상",
+    "subline": "리센느 원이·미나미, 연예대상 무대에 선다",
+    "card_summary": [
+      "원이가 29일 MBC 방송연예대상 시상자로 나선다.",
+      "미나미는 전현무, 장도연과 함께 MC를 맡는다.",
+      "시상식은 29일 오후 8시 50분부터 방송된다.",
+      "리센느는 지난 11월 미니 4집 'PULSE'를 발매했다."
+    ],
+    "title": "미나미 MC·원이 시상자, 2026 MBC 방송연예대상 나선다",
+    "body": "리센느 원이가 오는 29일 진행되는 '2026 MBC 방송연예대상'에서 시상자로 나섭니다. '2026 MBC 방송연예대상' 측이 8일 밝혔습니다.\n\n멤버 미나미는 전현무, 장도연과 함께 이번 시상식의 MC를 맡습니다.\n\n리센느는 2년 전 발표한 '러브 어택'으로 사랑을 받았고, 원이의 개인 유튜브 채널 콘텐츠도 화제가 됐습니다. 지난 11월에는 미니 4집 'PULSE'를 발매했습니다.\n\n시상식은 29일 오후 8시 50분부터 방송되며, 대상과 올해의 예능 프로그램상, 베스트 커플상의 수상자가 공개됩니다.",
+    "hashtags": [
+      "#리센느",
+      "#RESCENE",
+      "#원이",
+      "#미나미",
+      "#MBC방송연예대상",
+      "#2026MBC방송연예대상",
+      "#전현무",
+      "#장도연",
+      "#러브어택",
+      "#PULSE",
+      "#연예대상",
+      "#MBC"
+    ],
+    "photo_queries": [
+      "리센느",
+      "RESCENE",
+      "원이",
+      "미나미"
+    ],
+    "person": "원이",
+    "scene_queries": [
+      "MBC broadcasting building Seoul",
+      "award show stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003493945",
+    "source_title": "미나미는 MC, 원이는 시상자..'대세' 리센느 'MBC 방송연예대상' 빛낸다",
+    "issue_no": 457
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261208-163609-m-ch3/_src.jpg",
+    "credit": "뉴스1, 스타뉴스",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/108/0003493945",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
