@@ -1,0 +1,68 @@
+{
+  "id": "20261208-163422-m-ch3",
+  "created": "2026-12-08T16:34:22.244478+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-08T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/G1pq1Rqm",
+  "force": false,
+  "images": [
+    "docs/posts/20261208-163422-m-ch3/01.jpg",
+    "docs/posts/20261208-163422-m-ch3/02.jpg"
+  ],
+  "caption": "📌 홍진경, '옥탑방의 문제아들'서 주식 투자 실패담 공개\n\n홍진경이 KBS2 '옥탑방의 문제아들'에 출연해 주식 투자 상황을 밝힙니다.\n\n방송에는 보만 스님도 출연해 즉문즉설 시간이 마련됩니다. 출연자들은 이 시간에 주식 투자 실패담을 꺼냅니다.\n\n양세찬은 반토막 난 증시의 피해를 직격탄으로 맞았다고 고백했습니다. 양세찬이 가장 심각한 종목의 손실률이 -90%에 달한다고 말하자, 홍진경은 -97%짜리 종목도 있다고 밝혔습니다.\n\n한편 홍진경은 20년 넘게 김치를 대표 메뉴로 내세워 식품 기업을 운영 중입니다. 해당 기업의 2023년 기준 누적 매출은 3100억여 원이며, 홍진경은 연평균 매출이 180억 원이라고 밝힌 바 있습니다. '옥탑방의 문제아들'은 8일 오후 8시 30분에 방송됩니다.\n\n사진 출처: 앳스타일. All rights reserved.\n\n#홍진경 #옥탑방의문제아들 #옥문아 #KBS2 #양세찬 #보만스님 #주식투자 #예능 #연예뉴스 #HongJinkyung",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "홍진경, 주식 실패담",
+    "headline_bottom": "옥탑방서 실패담",
+    "subline": "KBS2 '옥탑방의 문제아들' 8일 방송",
+    "card_summary": [
+      "홍진경이 KBS2 '옥탑방의 문제아들'에 출연한다.",
+      "방송에서 출연자들이 주식 투자 실패담을 털어놓는다.",
+      "홍진경은 손실률이 -97%인 종목이 있다고 밝혔다.",
+      "방송은 8일 오후 8시 30분에 나간다."
+    ],
+    "title": "홍진경, '옥탑방의 문제아들'서 주식 투자 실패담 공개",
+    "body": "홍진경이 KBS2 '옥탑방의 문제아들'에 출연해 주식 투자 상황을 밝힙니다.\n\n방송에는 보만 스님도 출연해 즉문즉설 시간이 마련됩니다. 출연자들은 이 시간에 주식 투자 실패담을 꺼냅니다.\n\n양세찬은 반토막 난 증시의 피해를 직격탄으로 맞았다고 고백했습니다. 양세찬이 가장 심각한 종목의 손실률이 -90%에 달한다고 말하자, 홍진경은 -97%짜리 종목도 있다고 밝혔습니다.\n\n한편 홍진경은 20년 넘게 김치를 대표 메뉴로 내세워 식품 기업을 운영 중입니다. 해당 기업의 2023년 기준 누적 매출은 3100억여 원이며, 홍진경은 연평균 매출이 180억 원이라고 밝힌 바 있습니다. '옥탑방의 문제아들'은 8일 오후 8시 30분에 방송됩니다.",
+    "hashtags": [
+      "#홍진경",
+      "#옥탑방의문제아들",
+      "#옥문아",
+      "#KBS2",
+      "#양세찬",
+      "#보만스님",
+      "#주식투자",
+      "#예능",
+      "#연예뉴스",
+      "#HongJinkyung"
+    ],
+    "photo_queries": [
+      "홍진경",
+      "Hong Jin-kyung"
+    ],
+    "person": "홍진경",
+    "scene_queries": [
+      "Seoul TV studio set",
+      "stock market chart on screen"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/415/0000054597",
+    "source_title": "홍진경, 사업은 연매출 180억 원인데…\"주식 투자 –97%\" 처참",
+    "issue_no": 456
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261208-163422-m-ch3/_src.jpg",
+    "credit": "앳스타일. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/415/0000054597",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
