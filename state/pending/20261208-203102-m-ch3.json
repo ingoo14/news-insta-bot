@@ -1,0 +1,71 @@
+{
+  "id": "20261208-203102-m-ch3",
+  "created": "2026-12-08T20:31:02.493068+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-08T12:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5kPSVuNs",
+  "force": false,
+  "images": [
+    "docs/posts/20261208-203102-m-ch3/01.jpg",
+    "docs/posts/20261208-203102-m-ch3/02.jpg"
+  ],
+  "caption": "📌 '형님 죄송합니다'… 존박·곽진언, 투컷에 사과 랩\n\n가수 존박과 곽진언이 에픽하이 투컷을 디스한 지 하루 만에 사과에 나섰습니다. 8일 존박의 유튜브 채널에는 '세계 최초) 디스한 다음 날 사과하기'라는 제목의 영상이 올라왔습니다.\n\n존박은 사죄하는 마음으로 '에픽카세' 촬영장을 찾았다고 밝혔습니다. 디스 랩을 공개한 직후 투컷에게 전화가 왔다고 전했습니다. 모르는 번호로 걸려 온 전화에서 투컷은 다짜고짜 \"왜 나야?\"라고 물었다고 합니다.\n\n존박은 프리스타일 랩으로 사과하겠다고 했지만, 실제 랩은 곽진언이 맡았습니다. 곽진언은 투컷에게 사과하는 프리스타일 랩을 선보였습니다.\n\n투컷은 두 사람과 마주하자 사과는 받지 않겠다며 황당해했습니다. 대화도 없었다고 말했습니다. 투컷은 \"더 열받은 건 곽진언\"이라고 말해 폭소를 자아냈습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#존박 #곽진언 #투컷 #에픽하이 #에픽카세 #Sobbab #KwakJinEon #EpikHigh #프리스타일랩 #음악 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "존박·곽진언, '사과 랩'",
+    "headline_bottom": "투컷에 프리스타일 사과",
+    "subline": "디스 다음 날 공개된 사과 영상",
+    "card_summary": [
+      "존박이 8일 유튜브에 사과 영상을 올렸다.",
+      "존박은 디스한 다음 날 촬영장을 찾아 사과했다.",
+      "투컷은 사과는 안 받겠다며 황당해했다.",
+      "곽진언은 투컷에게 프리스타일 랩으로 사과했다."
+    ],
+    "title": "'형님 죄송합니다'… 존박·곽진언, 투컷에 사과 랩",
+    "body": "가수 존박과 곽진언이 에픽하이 투컷을 디스한 지 하루 만에 사과에 나섰습니다. 8일 존박의 유튜브 채널에는 '세계 최초) 디스한 다음 날 사과하기'라는 제목의 영상이 올라왔습니다.\n\n존박은 사죄하는 마음으로 '에픽카세' 촬영장을 찾았다고 밝혔습니다. 디스 랩을 공개한 직후 투컷에게 전화가 왔다고 전했습니다. 모르는 번호로 걸려 온 전화에서 투컷은 다짜고짜 \"왜 나야?\"라고 물었다고 합니다.\n\n존박은 프리스타일 랩으로 사과하겠다고 했지만, 실제 랩은 곽진언이 맡았습니다. 곽진언은 투컷에게 사과하는 프리스타일 랩을 선보였습니다.\n\n투컷은 두 사람과 마주하자 사과는 받지 않겠다며 황당해했습니다. 대화도 없었다고 말했습니다. 투컷은 \"더 열받은 건 곽진언\"이라고 말해 폭소를 자아냈습니다.",
+    "hashtags": [
+      "#존박",
+      "#곽진언",
+      "#투컷",
+      "#에픽하이",
+      "#에픽카세",
+      "#Sobbab",
+      "#KwakJinEon",
+      "#EpikHigh",
+      "#프리스타일랩",
+      "#음악",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "존박",
+      "Sobbab",
+      "곽진언",
+      "Kwak Jin-eon"
+    ],
+    "person": "존박",
+    "scene_queries": [
+      "recording studio microphone",
+      "rap stage performance"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/109/0005651060",
+    "source_title": "\"더 열받아\" 존박, 사과까지 들고 갔는데..투컷 더 킹받은 이유는  ('존이냐박이냐')",
+    "issue_no": 461
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261208-203102-m-ch3/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005651060",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
