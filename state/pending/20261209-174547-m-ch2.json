@@ -1,7 +1,7 @@
 {
   "id": "20261209-174547-m-ch2",
   "created": "2026-12-09T17:45:47.239622+09:00",
-  "status": "pending",
+  "status": "publishing",
   "attempts": 0,
   "manual": true,
   "publish_at": "2026-12-09T10:00:00+00:00",
@@ -65,5 +65,6 @@
     "kind": "직접 전송"
   },
   "channel": "ch2",
-  "channel_handle": "greenlight_music"
+  "channel_handle": "greenlight_music",
+  "claimed": "2026-12-09T10:02:09.752388+00:00"
 }
