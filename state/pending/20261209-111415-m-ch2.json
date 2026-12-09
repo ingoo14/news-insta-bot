@@ -1,0 +1,68 @@
+{
+  "id": "20261209-111415-m-ch2",
+  "created": "2026-12-09T11:14:15.627230+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-09T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xCjJZijz",
+  "force": false,
+  "images": [
+    "docs/posts/20261209-111415-m-ch2/01.jpg",
+    "docs/posts/20261209-111415-m-ch2/02.jpg"
+  ],
+  "caption": "📌 ‘첫눈이 뭐길래’… 남규리, 겨울 시즌송 발매\n\n가수 겸 배우 남규리가 ‘솔로들의 겨울 산타’로 변신해 유쾌한 겨울 시즌송 ‘첫눈이 뭐길래’를 발매합니다. 9일 오후 6시 각종 온라인 음원 사이트에서 발매됩니다.\n\n이 곡은 경쾌한 컨트리풍 기타 사운드가 돋보이며, 커플들을 향한 부러움을 담았습니다. 히트곡 메이커 박근태 작곡가가 작곡과 편곡에 참여했습니다.\n\n첫눈을 기다리는 연인을 향한 재치 있는 질투가 담긴 가사도 특징입니다.\n\n음원 발매와 함께 전광판 인증 이벤트와 팬 사연 장소 방문 이벤트 등 겨울 프로모션도 진행됩니다. 11일에는 코엑스 동측광장, 18일에는 강남역 강남스퀘어 광장에서 ‘남규리의 첫눈 게릴라 버스킹’이 열립니다.\n\n사진 출처: 일간스포츠. All rights reserved.\n\n#남규리 #NamKyuri #첫눈이뭐길래 #겨울시즌송 #신곡발매 #컨트리 #게릴라버스킹 #코엑스 #강남스퀘어 #박근태 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "남규리, ‘첫눈이 뭐길래’",
+    "headline_bottom": "오늘 오후 6시 발매",
+    "subline": "솔로를 위한 유쾌한 겨울 시즌송",
+    "card_summary": [
+      "남규리가 새 싱글 ‘첫눈이 뭐길래’를 낸다.",
+      "9일 오후 6시 각종 온라인 음원 사이트에서 발매된다.",
+      "경쾌한 컨트리풍 기타 사운드의 겨울 시즌송이다."
+    ],
+    "title": "‘첫눈이 뭐길래’… 남규리, 겨울 시즌송 발매",
+    "body": "가수 겸 배우 남규리가 ‘솔로들의 겨울 산타’로 변신해 유쾌한 겨울 시즌송 ‘첫눈이 뭐길래’를 발매합니다. 9일 오후 6시 각종 온라인 음원 사이트에서 발매됩니다.\n\n이 곡은 경쾌한 컨트리풍 기타 사운드가 돋보이며, 커플들을 향한 부러움을 담았습니다. 히트곡 메이커 박근태 작곡가가 작곡과 편곡에 참여했습니다.\n\n첫눈을 기다리는 연인을 향한 재치 있는 질투가 담긴 가사도 특징입니다.\n\n음원 발매와 함께 전광판 인증 이벤트와 팬 사연 장소 방문 이벤트 등 겨울 프로모션도 진행됩니다. 11일에는 코엑스 동측광장, 18일에는 강남역 강남스퀘어 광장에서 ‘남규리의 첫눈 게릴라 버스킹’이 열립니다.",
+    "hashtags": [
+      "#남규리",
+      "#NamKyuri",
+      "#첫눈이뭐길래",
+      "#겨울시즌송",
+      "#신곡발매",
+      "#컨트리",
+      "#게릴라버스킹",
+      "#코엑스",
+      "#강남스퀘어",
+      "#박근태",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "남규리",
+      "Nam Kyu-ri"
+    ],
+    "person": "남규리",
+    "scene_queries": [
+      "Seoul winter street snow",
+      "COEX plaza Seoul winter"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/241/0003545963",
+    "source_title": "솔로들의 겨울 산타…남규리, 오늘(9일) 신곡 ‘첫눈이 뭐길래’ 발매",
+    "issue_no": 469
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261209-111415-m-ch2/_src.jpg",
+    "credit": "일간스포츠. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/241/0003545963",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
