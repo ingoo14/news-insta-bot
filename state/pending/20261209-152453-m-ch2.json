@@ -1,0 +1,71 @@
+{
+  "id": "20261209-152453-m-ch2",
+  "created": "2026-12-09T15:24:53.243779+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-09T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5ulEqW3o",
+  "force": false,
+  "images": [
+    "docs/posts/20261209-152453-m-ch2/01.jpg",
+    "docs/posts/20261209-152453-m-ch2/02.jpg"
+  ],
+  "caption": "📌 크리스 에반스·헴스워스, 유재석과 ‘유퀴즈’ 촬영\n\n할리우드 배우 크리스 에반스와 크리스 헴스워스가 방송인 유재석과 함께 tvN ‘유 퀴즈 온 더 블럭’ 촬영에 임했습니다.\n\n제작진은 두 사람의 한국 마지막 스케줄이 유퀴즈라는 내용의 글과 함께 사진을 올렸습니다. 사진 속 세 사람은 나란히 카메라를 향해 손 하트를 날리고 있습니다.\n\n178cm로 알려진 유재석이 두 사람 사이에서 상대적으로 작아 보입니다.\n\n두 사람은 영화 ‘어벤져스: 둠스데이’ 홍보를 위해 지난 7일 한국을 찾았습니다. 해당 영화는 16일 국내 개봉을 앞두고 있으며, ‘유 퀴즈 온 더 블럭’ 방송은 16일 예정입니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#크리스에반스 #ChrisEvans #크리스헴스워스 #ChrisHemsworth #유재석 #유퀴즈온더블럭 #어벤져스둠스데이 #AvengersDoomsday #tvN #할리우드배우 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "에반스·헴스워스, 유퀴즈",
+    "headline_bottom": "16일 방송 예정",
+    "subline": "유재석과 손하트, 16일 방송",
+    "card_summary": [
+      "크리스 에반스·크리스 헴스워스가 유재석과 촬영했다",
+      "tvN ‘유 퀴즈 온 더 블럭’ 측이 사진을 공개했다",
+      "두 사람은 지난 7일 영화 홍보차 한국을 찾았다",
+      "영화는 16일 국내 개봉 예정이며 방송도 같은 날이다"
+    ],
+    "title": "크리스 에반스·헴스워스, 유재석과 ‘유퀴즈’ 촬영",
+    "body": "할리우드 배우 크리스 에반스와 크리스 헴스워스가 방송인 유재석과 함께 tvN ‘유 퀴즈 온 더 블럭’ 촬영에 임했습니다.\n\n제작진은 두 사람의 한국 마지막 스케줄이 유퀴즈라는 내용의 글과 함께 사진을 올렸습니다. 사진 속 세 사람은 나란히 카메라를 향해 손 하트를 날리고 있습니다.\n\n178cm로 알려진 유재석이 두 사람 사이에서 상대적으로 작아 보입니다.\n\n두 사람은 영화 ‘어벤져스: 둠스데이’ 홍보를 위해 지난 7일 한국을 찾았습니다. 해당 영화는 16일 국내 개봉을 앞두고 있으며, ‘유 퀴즈 온 더 블럭’ 방송은 16일 예정입니다.",
+    "hashtags": [
+      "#크리스에반스",
+      "#ChrisEvans",
+      "#크리스헴스워스",
+      "#ChrisHemsworth",
+      "#유재석",
+      "#유퀴즈온더블럭",
+      "#어벤져스둠스데이",
+      "#AvengersDoomsday",
+      "#tvN",
+      "#할리우드배우",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "크리스 에반스",
+      "Chris Evans",
+      "크리스 헴스워스",
+      "Chris Hemsworth"
+    ],
+    "person": "크리스 에반스",
+    "scene_queries": [
+      "Seoul TV studio set",
+      "Avengers Doomsday poster"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/076/0004473803",
+    "source_title": "유재석 옆 K-손하트 날리는 캡틴 아메리카·토르…'유퀴즈'에 떴다",
+    "issue_no": 471
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261209-152453-m-ch2/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/076/0004473803",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
