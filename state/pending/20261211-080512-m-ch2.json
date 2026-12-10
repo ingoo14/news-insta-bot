@@ -1,0 +1,67 @@
+{
+  "id": "20261211-080512-m-ch2",
+  "created": "2026-12-11T08:05:12.552638+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-11T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/539qq6n9",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-080512-m-ch2/01.jpg",
+    "docs/posts/20261211-080512-m-ch2/02.jpg"
+  ],
+  "caption": "📌 “진짜 나쁘다”… 미노이, 전 소속사 대표 저격\n\n가수 미노이가 10일 자신의 SNS에 과거 광고 촬영 불참 논란을 다시 언급하는 글을 올렸습니다. 당시 소속사 AOMG 대표였던 DJ펌킨을 공개적으로 비판했습니다.\n\n미노이는 “어느 날 일어났더니 돈을 더 받기 위해 2시간 전 노쇼한 사람이 됐지만, 오빠는 진짜 경찰서 안 가려고 저 이렇게까지 했던 게 진짜 나쁘다”고 적었습니다.\n\n게시물에는 미노이가 최근 출연한 웹예능 ‘더 비피엠’의 제작진 사과문도 함께 담겼습니다. 앞서 방송에서 미노이가 과거 노쇼 논란을 상황극으로 재현했고, 이를 두고 논란이 일자 제작진이 사과문을 게시했습니다.\n\n2024년 2월 미노이는 화장품 브랜드 광고 촬영을 앞두고 현장에 나타나지 않아 논란의 중심에 섰습니다. 당시 미노이 측과 AOMG는 광고 계약 체결 방식을 두고 갈등을 겪었고, 다음 달 DJ펌킨이 대표직에서 물러났습니다.\n\nAOMG 측은 사임이 논란 이전에 결정된 사안이라며 관련성을 부인했습니다. 미노이는 갈등을 봉합했으나 이듬해 AOMG를 떠났습니다.\n\n사진 출처: 스포츠월드. All rights reserved.\n\n#미노이 #Minoi #DJ펌킨 #AOMG #더비피엠 #웹예능 #노쇼논란 #연예뉴스 #가수",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "미노이, ‘진짜 나쁘다’",
+    "headline_bottom": "전 소속사 대표 저격",
+    "subline": "노쇼 논란 재언급, AOMG는 부인",
+    "card_summary": [
+      "미노이가 SNS에 과거 광고 촬영 불참 논란을 다시 언급했다.",
+      "전 소속사 AOMG 대표였던 DJ펌킨을 공개 비판했다.",
+      "AOMG 측은 사임이 논란 이전에 결정됐다며 부인했다.",
+      "미노이는 이듬해 AOMG를 떠났다."
+    ],
+    "title": "“진짜 나쁘다”… 미노이, 전 소속사 대표 저격",
+    "body": "가수 미노이가 10일 자신의 SNS에 과거 광고 촬영 불참 논란을 다시 언급하는 글을 올렸습니다. 당시 소속사 AOMG 대표였던 DJ펌킨을 공개적으로 비판했습니다.\n\n미노이는 “어느 날 일어났더니 돈을 더 받기 위해 2시간 전 노쇼한 사람이 됐지만, 오빠는 진짜 경찰서 안 가려고 저 이렇게까지 했던 게 진짜 나쁘다”고 적었습니다.\n\n게시물에는 미노이가 최근 출연한 웹예능 ‘더 비피엠’의 제작진 사과문도 함께 담겼습니다. 앞서 방송에서 미노이가 과거 노쇼 논란을 상황극으로 재현했고, 이를 두고 논란이 일자 제작진이 사과문을 게시했습니다.\n\n2024년 2월 미노이는 화장품 브랜드 광고 촬영을 앞두고 현장에 나타나지 않아 논란의 중심에 섰습니다. 당시 미노이 측과 AOMG는 광고 계약 체결 방식을 두고 갈등을 겪었고, 다음 달 DJ펌킨이 대표직에서 물러났습니다.\n\nAOMG 측은 사임이 논란 이전에 결정된 사안이라며 관련성을 부인했습니다. 미노이는 갈등을 봉합했으나 이듬해 AOMG를 떠났습니다.",
+    "hashtags": [
+      "#미노이",
+      "#Minoi",
+      "#DJ펌킨",
+      "#AOMG",
+      "#더비피엠",
+      "#웹예능",
+      "#노쇼논란",
+      "#연예뉴스",
+      "#가수"
+    ],
+    "photo_queries": [
+      "미노이",
+      "Minoi"
+    ],
+    "person": "미노이",
+    "scene_queries": [
+      "music studio microphone",
+      "Seoul city night street"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/396/0000763440",
+    "source_title": "“진짜 나쁘다”…미노이, 전 소속사 대표 저격",
+    "issue_no": 486
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-080512-m-ch2/_src.jpg",
+    "credit": "스포츠월드. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/396/0000763440",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
