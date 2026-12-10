@@ -1,0 +1,67 @@
+{
+  "id": "20261210-104022-m-ch3",
+  "created": "2026-12-10T10:40:22.693599+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GjyTVSHq",
+  "force": false,
+  "images": [
+    "docs/posts/20261210-104022-m-ch3/01.jpg",
+    "docs/posts/20261210-104022-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"생각지도 못한 선물, 오늘의 행복\"... 박수지 근황 전해\n\n인플루언서 박수지가 9일 소셜미디어에 근황을 전했습니다. \"생각지도 못한 선물, 오늘의 행복\"이라는 글과 함께 사진을 올렸습니다.\n\n사진에는 사탕 두 알과 손편지가 담겼습니다. 편지에는 \"만나서 반가웠어요~ 언제나 응원해요! 기다릴게요\"라는 응원의 말이 적혀 있었습니다.\n\n박수지는 지난 4월 이후 개인 채널에 새 게시물을 올리지 않았습니다. 앞서 가수 미나·배우 류필립 부부의 도움으로 150kg에서 78kg까지 감량에 성공해, 이 과정을 콘텐츠로 제작해 공개한 바 있습니다.\n\n이후 체중이 108kg까지 늘었다가 지난 3월 77kg을 달성한 몸무게를 다시 인증했습니다. 현재 소셜미디어 자기소개란에는 '172cm, 148kg 다이어트 시작'이라는 문구가 적혀 있습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#박수지 #미나 #류필립 #필미커플 #인플루언서 #근황 #다이어트 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박수지, 8개월 만 근황",
+    "headline_bottom": "소셜미디어 근황 공개",
+    "subline": "응원 손편지 받은 근황 공개",
+    "card_summary": [
+      "박수지가 9일 소셜미디어에 근황 사진을 올렸다.",
+      "사탕 두 알과 응원 문구가 적힌 손편지가 담긴 사진이다.",
+      "지난 3월 77kg 재인증 후 약 8개월간 소식이 뜸했다.",
+      "자기소개란에 '148kg 다이어트 시작' 문구가 적혀 있다."
+    ],
+    "title": "\"생각지도 못한 선물, 오늘의 행복\"... 박수지 근황 전해",
+    "body": "인플루언서 박수지가 9일 소셜미디어에 근황을 전했습니다. \"생각지도 못한 선물, 오늘의 행복\"이라는 글과 함께 사진을 올렸습니다.\n\n사진에는 사탕 두 알과 손편지가 담겼습니다. 편지에는 \"만나서 반가웠어요~ 언제나 응원해요! 기다릴게요\"라는 응원의 말이 적혀 있었습니다.\n\n박수지는 지난 4월 이후 개인 채널에 새 게시물을 올리지 않았습니다. 앞서 가수 미나·배우 류필립 부부의 도움으로 150kg에서 78kg까지 감량에 성공해, 이 과정을 콘텐츠로 제작해 공개한 바 있습니다.\n\n이후 체중이 108kg까지 늘었다가 지난 3월 77kg을 달성한 몸무게를 다시 인증했습니다. 현재 소셜미디어 자기소개란에는 '172cm, 148kg 다이어트 시작'이라는 문구가 적혀 있습니다.",
+    "hashtags": [
+      "#박수지",
+      "#미나",
+      "#류필립",
+      "#필미커플",
+      "#인플루언서",
+      "#근황",
+      "#다이어트",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "박수지",
+      "미나",
+      "류필립"
+    ],
+    "person": "박수지",
+    "scene_queries": [
+      "handwritten letter with candy on table",
+      "healthy diet food lifestyle Seoul"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/home/article/117/0004131993",
+    "source_title": "‘미나 시누이’ 박수지, 8개월 만 근황…150kg→78kg→요요 108kg→77kg",
+    "issue_no": 481
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261210-104022-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/117/0004131993",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
