@@ -1,0 +1,71 @@
+{
+  "id": "20261210-194057-m-ch3",
+  "created": "2026-12-10T19:40:57.099084+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xvC1509e",
+  "force": false,
+  "images": [
+    "docs/posts/20261210-194057-m-ch3/01.jpg",
+    "docs/posts/20261210-194057-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"12일 웨딩마치\"... 지예은·바타 라움아트센터서 결혼\n\n배우 지예은과 위댐보이즈 리더 바타가 12일 서울 역삼동 라움아트센터에서 결혼합니다. 마이데일리가 10일 취재해 확인한 내용입니다.\n\n라움아트센터는 소유진·백종원 부부, 소이현·인교진 부부 등이 결혼식을 올린 곳이며, 지난 5월에는 신지와 문원도 이곳에서 결혼식을 올렸습니다.\n\n두 사람은 올봄 어린이날 열린 '햇빛투게더' 행사에 함께 참석했습니다. 뇌전증 환아와 희귀난치질환 환아, 가족들을 응원하기 위해 마련된 자리였습니다.\n\n지예은은 2017년 웹드라마 '하우투'로 데뷔했고 SBS '런닝맨' 등에 출연했습니다. 바타는 2022년 Mnet '스트릿 맨 파이터'에서 준우승했습니다. 결혼식 사회는 유재석, 축가는 김종국이 맡습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#지예은 #바타 #위댐보이즈 #라움아트센터 #결혼식 #유재석 #김종국 #런닝맨 #스트릿맨파이터 #Jiyeeun #BATA",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "지예은·바타, '12일 결혼'",
+    "headline_bottom": "라움아트센터서 결혼식",
+    "subline": "유재석 사회, 김종국 축가로 진행",
+    "card_summary": [
+      "배우 지예은과 바타가 12일 결혼한다.",
+      "장소는 서울 역삼동 라움아트센터다.",
+      "결혼식 사회는 유재석, 축가는 김종국이 맡는다.",
+      "라움에서는 소유진·백종원 부부 등도 결혼식을 올렸다."
+    ],
+    "title": "\"12일 웨딩마치\"... 지예은·바타 라움아트센터서 결혼",
+    "body": "배우 지예은과 위댐보이즈 리더 바타가 12일 서울 역삼동 라움아트센터에서 결혼합니다. 마이데일리가 10일 취재해 확인한 내용입니다.\n\n라움아트센터는 소유진·백종원 부부, 소이현·인교진 부부 등이 결혼식을 올린 곳이며, 지난 5월에는 신지와 문원도 이곳에서 결혼식을 올렸습니다.\n\n두 사람은 올봄 어린이날 열린 '햇빛투게더' 행사에 함께 참석했습니다. 뇌전증 환아와 희귀난치질환 환아, 가족들을 응원하기 위해 마련된 자리였습니다.\n\n지예은은 2017년 웹드라마 '하우투'로 데뷔했고 SBS '런닝맨' 등에 출연했습니다. 바타는 2022년 Mnet '스트릿 맨 파이터'에서 준우승했습니다. 결혼식 사회는 유재석, 축가는 김종국이 맡습니다.",
+    "hashtags": [
+      "#지예은",
+      "#바타",
+      "#위댐보이즈",
+      "#라움아트센터",
+      "#결혼식",
+      "#유재석",
+      "#김종국",
+      "#런닝맨",
+      "#스트릿맨파이터",
+      "#Jiyeeun",
+      "#BATA"
+    ],
+    "photo_queries": [
+      "지예은",
+      "Ji Ye-eun",
+      "바타",
+      "BATA"
+    ],
+    "person": "지예은",
+    "scene_queries": [
+      "wedding hall reception decor",
+      "wedding ceremony flowers white"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/home/article/117/0004132018",
+    "source_title": "[단독]지예은♥바타, 12일 라움서 결혼… 최지우·소유진과 같은 장소",
+    "issue_no": 483
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261210-194057-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/117/0004132018",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
