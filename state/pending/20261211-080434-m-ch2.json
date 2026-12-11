@@ -1,7 +1,7 @@
 {
   "id": "20261211-080434-m-ch2",
   "created": "2026-12-11T08:04:34.542186+09:00",
-  "status": "pending",
+  "status": "publishing",
   "attempts": 0,
   "manual": true,
   "publish_at": "2026-12-11T01:00:00+00:00",
@@ -66,5 +66,6 @@
     "kind": "기사 사진"
   },
   "channel": "ch2",
-  "channel_handle": "greenlight_music"
+  "channel_handle": "greenlight_music",
+  "claimed": "2026-12-11T01:01:28.693332+00:00"
 }
