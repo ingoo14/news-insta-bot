@@ -1,0 +1,70 @@
+{
+  "id": "20261211-103050-m-ch3",
+  "created": "2026-12-11T10:30:50.450797+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-11T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GGGXI6Bo",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-103050-m-ch3/01.jpg",
+    "docs/posts/20261211-103050-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"여기, 한 남자가 있습니다\"... 헴스워스·에반스 출연\n\n배우 크리스 헴스워스와 크리스 에반스가 MBC '출발! 비디오 여행'의 인기 코너 '영화 대 영화'에 출연합니다.\n\n두 배우는 코너 진행자 김경식과 만나 \"여기, 한 남자가 있습니다\"라는 시그니처 멘트와 함께 등장합니다. 이들은 각자의 대표 영화를 직접 소개합니다.\n\n이번 회차는 '크리스 대 크리스' 특집으로 꾸며지며, 헴스워스가 주연을 맡은 '토르: 라그나로크'와 에반스의 주연작 '캡틴 아메리카: 윈터 솔저'가 맞붙어 두 히어로의 작품을 조명합니다.\n\n방송은 13일 일요일 낮 12시 5분 MBC '출발! 비디오 여행'에서 확인할 수 있습니다.\n\n사진 출처: 출발! 비디오 여행 스틸컷\n\n#크리스헴스워스 #ChrisHemsworth #크리스에반스 #ChrisEvans #출발비디오여행 #영화대영화 #김경식 #토르라그나로크 #캡틴아메리카윈터솔저 #MCU #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "헴스워스·에반스 출연",
+    "headline_bottom": "특집 13일 방송",
+    "subline": "'출발! 비디오 여행' 크리스 특집",
+    "card_summary": [
+      "헴스워스와 에반스가 출발! 비디오 여행에 출연한다.",
+      "두 배우는 김경식과 함께 '영화 대 영화' 코너에 등장한다.",
+      "토르: 라그나로크와 캡틴 아메리카: 윈터 솔저가 맞붙는다."
+    ],
+    "title": "\"여기, 한 남자가 있습니다\"... 헴스워스·에반스 출연",
+    "body": "배우 크리스 헴스워스와 크리스 에반스가 MBC '출발! 비디오 여행'의 인기 코너 '영화 대 영화'에 출연합니다.\n\n두 배우는 코너 진행자 김경식과 만나 \"여기, 한 남자가 있습니다\"라는 시그니처 멘트와 함께 등장합니다. 이들은 각자의 대표 영화를 직접 소개합니다.\n\n이번 회차는 '크리스 대 크리스' 특집으로 꾸며지며, 헴스워스가 주연을 맡은 '토르: 라그나로크'와 에반스의 주연작 '캡틴 아메리카: 윈터 솔저'가 맞붙어 두 히어로의 작품을 조명합니다.\n\n방송은 13일 일요일 낮 12시 5분 MBC '출발! 비디오 여행'에서 확인할 수 있습니다.",
+    "hashtags": [
+      "#크리스헴스워스",
+      "#ChrisHemsworth",
+      "#크리스에반스",
+      "#ChrisEvans",
+      "#출발비디오여행",
+      "#영화대영화",
+      "#김경식",
+      "#토르라그나로크",
+      "#캡틴아메리카윈터솔저",
+      "#MCU",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "크리스 헴스워스",
+      "Chris Hemsworth",
+      "크리스 에반스",
+      "Chris Evans"
+    ],
+    "person": "크리스 헴스워스",
+    "scene_queries": [
+      "Seoul TV studio variety show set",
+      "superhero movie premiere red carpet"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/445/0000497820",
+    "source_title": "크리스 헴스워스·에반스, '영화 대 영화' 출연… \"여기, 한 남자가 있습니다\" ('출비')",
+    "issue_no": 493
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-103050-m-ch3/_src.jpg",
+    "credit": "출발! 비디오 여행 스틸컷",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/445/0000497820",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
