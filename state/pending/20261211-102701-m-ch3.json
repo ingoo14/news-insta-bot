@@ -1,0 +1,68 @@
+{
+  "id": "20261211-102701-m-ch3",
+  "created": "2026-12-11T10:27:01.852949+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GjyT0YDT",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-102701-m-ch3/01.jpg",
+    "docs/posts/20261211-102701-m-ch3/02.jpg"
+  ],
+  "caption": "📌 아이유, 6년 만의 정규앨범 예고 후 SNS 초기화\n\n가수 겸 배우 아이유가 6년 만에 정규앨범을 선보인다고 밝힌 지 하루 만에 SNS 게시물이 모두 사라졌습니다.\n\n11일 아이유는 공식 SNS 계정의 게시물을 삭제하거나 비공개로 전환했고, 팔로우 목록도 0명으로 초기화했습니다. 프로필 사진도 사라졌으며 소개란에는 '신원 미상자(Unknown Person)'라는 문구만 남아 있습니다.\n\n팔로워가 3336만 명에 달하는 계정이 초기화되면서 팬들의 당혹감이 커지고 있습니다. X와 유튜브 게시글은 그대로 유지되고 있습니다.\n\n앞서 아이유는 10일 멜론 '2026 연말 결산' 캠페인 영상에서 \"2027년에 곧 공개될 새로운 정규앨범도 많은 기대 부탁드린다\"고 밝혔습니다. 당초 올해 정규 6집 발매와 9월 고양종합운동장 콘서트를 계획했으나, 고질병인 이관개방증 증세가 악화해 일정을 연기했습니다.\n\n사진 출처: 뉴스1\n\n#아이유 #IU #정규앨범 #멜론 #SNS #UnknownPerson #고양종합운동장 #라일락 #연예뉴스 #음악",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "아이유, 'SNS 초기화'",
+    "headline_bottom": "6년 만 정규앨범 예고",
+    "subline": "컴백 예고 하루 만에 SNS 게시물 삭제",
+    "card_summary": [
+      "아이유가 정규앨범 예고 하루 만에 SNS를 정리했다.",
+      "게시물은 삭제·비공개 전환됐고 팔로우 목록도 0명이 됐다.",
+      "소개란에는 '신원 미상자(Unknown Person)'만 남았다.",
+      "X와 유튜브 게시글은 그대로 유지되고 있다."
+    ],
+    "title": "아이유, 6년 만의 정규앨범 예고 후 SNS 초기화",
+    "body": "가수 겸 배우 아이유가 6년 만에 정규앨범을 선보인다고 밝힌 지 하루 만에 SNS 게시물이 모두 사라졌습니다.\n\n11일 아이유는 공식 SNS 계정의 게시물을 삭제하거나 비공개로 전환했고, 팔로우 목록도 0명으로 초기화했습니다. 프로필 사진도 사라졌으며 소개란에는 '신원 미상자(Unknown Person)'라는 문구만 남아 있습니다.\n\n팔로워가 3336만 명에 달하는 계정이 초기화되면서 팬들의 당혹감이 커지고 있습니다. X와 유튜브 게시글은 그대로 유지되고 있습니다.\n\n앞서 아이유는 10일 멜론 '2026 연말 결산' 캠페인 영상에서 \"2027년에 곧 공개될 새로운 정규앨범도 많은 기대 부탁드린다\"고 밝혔습니다. 당초 올해 정규 6집 발매와 9월 고양종합운동장 콘서트를 계획했으나, 고질병인 이관개방증 증세가 악화해 일정을 연기했습니다.",
+    "hashtags": [
+      "#아이유",
+      "#IU",
+      "#정규앨범",
+      "#멜론",
+      "#SNS",
+      "#UnknownPerson",
+      "#고양종합운동장",
+      "#라일락",
+      "#연예뉴스",
+      "#음악"
+    ],
+    "photo_queries": [
+      "아이유",
+      "IU"
+    ],
+    "person": "아이유",
+    "scene_queries": [
+      "concert stage lights",
+      "smartphone social media app"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/015/0005364641",
+    "source_title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+    "issue_no": 490
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-102701-m-ch3/_src.jpg",
+    "credit": "뉴스1",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/015/0005364641",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
