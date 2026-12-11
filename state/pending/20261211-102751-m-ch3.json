@@ -1,0 +1,68 @@
+{
+  "id": "20261211-102751-m-ch3",
+  "created": "2026-12-11T10:27:51.686598+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-11T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5VxywY3v",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-102751-m-ch3/01.jpg",
+    "docs/posts/20261211-102751-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"광장에 울릴 캐럴\"... 효린, 'My Santa' 버스킹 선언\n\n효린이 신곡 'My Santa' 발표를 기념해 도심 광장에서 직접 노래를 들려줍니다.\n\n효린은 오는 18일 오후 4시 30분부터 30분 동안 서울 한국은행 앞 분수광장에서 버스킹을 엽니다.\n\n이에 앞서 11일 오후 8시 30분에는 광화문역 5번 출구 채널A 오픈 스튜디오에서 퇴근길 라이브를 진행합니다.\n\n효린은 그동안 여름 가요계의 '써머퀸'으로 사랑받아 왔으며, 'My Santa'에서는 크리스마스 감성을 담은 비주얼과 콘셉트로 겨울 노래에 도전했습니다.\n\n신곡 발표 뒤에는 KBS2 '더 시즌즈-성시경의 고막남친'에 출연해 무대를 꾸몄습니다. '효산타의 오피스'를 콘셉트로 한 발매 기념 팝업에서는 현장을 깜짝 방문해 'My Santa' 라이브를 선보였습니다.\n\n사진 출처: ReH 엔터테인먼트\n\n#효린 #Hyolyn #MySanta #버스킹 #한국은행 #분수광장 #채널A #더시즌즈 #성시경의고막남친 #성시경 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "효린, 광장 버스킹 선언",
+    "headline_bottom": "18일 광장 버스킹",
+    "subline": "'My Santa' 발표 기념 도심 버스킹",
+    "card_summary": [
+      "효린, 'My Santa' 발표 기념 버스킹 예정",
+      "18일 오후 4시 30분, 한국은행 앞 분수광장서 진행 예정",
+      "11일 오후 8시 30분엔 채널A 오픈 스튜디오서 라이브 예정"
+    ],
+    "title": "\"광장에 울릴 캐럴\"... 효린, 'My Santa' 버스킹 선언",
+    "body": "효린이 신곡 'My Santa' 발표를 기념해 도심 광장에서 직접 노래를 들려줍니다.\n\n효린은 오는 18일 오후 4시 30분부터 30분 동안 서울 한국은행 앞 분수광장에서 버스킹을 엽니다.\n\n이에 앞서 11일 오후 8시 30분에는 광화문역 5번 출구 채널A 오픈 스튜디오에서 퇴근길 라이브를 진행합니다.\n\n효린은 그동안 여름 가요계의 '써머퀸'으로 사랑받아 왔으며, 'My Santa'에서는 크리스마스 감성을 담은 비주얼과 콘셉트로 겨울 노래에 도전했습니다.\n\n신곡 발표 뒤에는 KBS2 '더 시즌즈-성시경의 고막남친'에 출연해 무대를 꾸몄습니다. '효산타의 오피스'를 콘셉트로 한 발매 기념 팝업에서는 현장을 깜짝 방문해 'My Santa' 라이브를 선보였습니다.",
+    "hashtags": [
+      "#효린",
+      "#Hyolyn",
+      "#MySanta",
+      "#버스킹",
+      "#한국은행",
+      "#분수광장",
+      "#채널A",
+      "#더시즌즈",
+      "#성시경의고막남친",
+      "#성시경",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "효린",
+      "Hyolyn"
+    ],
+    "person": "효린",
+    "scene_queries": [
+      "Seoul plaza Christmas street",
+      "outdoor busking stage winter night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/030/0003495920",
+    "source_title": "광장에 울릴 캐럴…효린, 'My Santa' 버스킹 선언",
+    "issue_no": 490
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-102751-m-ch3/_src.jpg",
+    "credit": "ReH 엔터테인먼트",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/030/0003495920",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
