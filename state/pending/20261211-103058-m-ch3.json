@@ -1,0 +1,69 @@
+{
+  "id": "20261211-103058-m-ch3",
+  "created": "2026-12-11T10:30:58.142000+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-11T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GtYEC27W",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-103058-m-ch3/01.jpg",
+    "docs/posts/20261211-103058-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"페이스 체크\"... 슈퍼주니어-D&E, 정규 2집 선공개곡 티저 공개\n\n슈퍼주니어-D&E가 11일 0시 공식 계정에 정규 2집 선공개곡 '페이스 체크'의 뮤직비디오 티저를 올렸습니다. 정규 2집 앨범명은 'THE 15/15 Part 1'입니다.\n\n영상은 흑백으로 연출됐으며, 블랙 슈트 차림의 동해와 은혁이 등장했습니다. 강렬한 일렉트릭 기타 사운드와 함께 후렴구 일부도 공개됐습니다.\n\n올해 유닛 데뷔 15주년을 맞은 두 사람은 16일 '페이스 체크' 뮤직비디오를 공개하며 컴백에 시동을 겁니다. 정규 2집은 내년 1월 4일 오후 6시 각종 온라인 음원 사이트를 통해 발매됩니다.\n\n슈퍼주니어-D&E는 슈퍼주니어의 다섯 번째 유닛으로, 팀 내 댄스를 담당하는 1986년생 동갑내기 동해와 은혁으로 구성됐습니다. 2011년 디지털 싱글 '떴다 오빠(Oppa, Oppa)'로 데뷔했으며, 팀명은 동해(DONGHAE)의 'D'와 은혁(EUNHYUK)의 'E'에서 따왔습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#슈퍼주니어D&E #SUPERJUNIOR_DE #동해 #은혁 #DONGHAE #EUNHYUK #페이스체크 #FACECHECK #정규2집 #컴백",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "D&E, '페이스 체크'",
+    "headline_bottom": "MV 티저 공개",
+    "subline": "정규 2집 선공개곡 뮤직비디오 티저 공개",
+    "card_summary": [
+      "D&E가 11일 선공개곡 MV 티저를 공개했다.",
+      "흑백 영상에 블랙 슈트 차림의 동해와 은혁이 등장했다.",
+      "16일 뮤직비디오 공개, 내년 1월 4일 정규 2집 발매 예정."
+    ],
+    "title": "\"페이스 체크\"... 슈퍼주니어-D&E, 정규 2집 선공개곡 티저 공개",
+    "body": "슈퍼주니어-D&E가 11일 0시 공식 계정에 정규 2집 선공개곡 '페이스 체크'의 뮤직비디오 티저를 올렸습니다. 정규 2집 앨범명은 'THE 15/15 Part 1'입니다.\n\n영상은 흑백으로 연출됐으며, 블랙 슈트 차림의 동해와 은혁이 등장했습니다. 강렬한 일렉트릭 기타 사운드와 함께 후렴구 일부도 공개됐습니다.\n\n올해 유닛 데뷔 15주년을 맞은 두 사람은 16일 '페이스 체크' 뮤직비디오를 공개하며 컴백에 시동을 겁니다. 정규 2집은 내년 1월 4일 오후 6시 각종 온라인 음원 사이트를 통해 발매됩니다.\n\n슈퍼주니어-D&E는 슈퍼주니어의 다섯 번째 유닛으로, 팀 내 댄스를 담당하는 1986년생 동갑내기 동해와 은혁으로 구성됐습니다. 2011년 디지털 싱글 '떴다 오빠(Oppa, Oppa)'로 데뷔했으며, 팀명은 동해(DONGHAE)의 'D'와 은혁(EUNHYUK)의 'E'에서 따왔습니다.",
+    "hashtags": [
+      "#슈퍼주니어D&E",
+      "#SUPERJUNIOR_DE",
+      "#동해",
+      "#은혁",
+      "#DONGHAE",
+      "#EUNHYUK",
+      "#페이스체크",
+      "#FACECHECK",
+      "#정규2집",
+      "#컴백"
+    ],
+    "photo_queries": [
+      "슈퍼주니어-D&E",
+      "SUPER JUNIOR-D&E",
+      "동해",
+      "은혁"
+    ],
+    "person": "슈퍼주니어-D&E",
+    "scene_queries": [
+      "black and white studio portrait",
+      "electric guitar stage lights"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/now/article/117/0004132432",
+    "source_title": "슈퍼주니어 D&E, 정규 2집 선공개곡 '페이스 체크' MV 티저 오픈",
+    "issue_no": 493
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-103058-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/117/0004132432",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
