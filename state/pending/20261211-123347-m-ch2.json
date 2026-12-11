@@ -1,0 +1,70 @@
+{
+  "id": "20261211-123347-m-ch2",
+  "created": "2026-12-11T12:33:47.606150+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-11T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xpjh5XrU",
+  "force": false,
+  "images": [
+    "docs/posts/20261211-123347-m-ch2/01.jpg",
+    "docs/posts/20261211-123347-m-ch2/02.jpg"
+  ],
+  "caption": "📌 '천천히 강렬하게', 송혜교·공유 출연 넷플릭스 시리즈 공개\n\n넷플릭스 시리즈 '천천히 강렬하게'가 오늘(11일) 오후 5시 파트1을 공개했습니다.\n\n이 작품은 야만과 폭력이 판치던 시대, 가진 것 없이 태어나 성공을 꿈꾸며 쇼 비즈니스에 뛰어든 이들의 이야기를 그립니다. 노희경 작가와 이윤정 감독이 처음으로 의기투합한 작품입니다.\n\n1960년대부터 1980년대 초까지 인물들의 삶을 따라갑니다. 총 22부작으로, 최근 드라마의 회차가 짧아지는 추세와 달리 주인공들의 어린 시절부터 성인이 된 이후의 삶까지 긴 호흡으로 담았습니다.\n\n송혜교와 공유가 가난에서 벗어나 성공을 위해 치열하게 살아가는 민자와 동구 역을 맡았습니다. 김설현, 차승원, 이하늬, 김정우, 나문희, 김국희 등도 출연합니다.\n\n파트2는 18일, 파트3은 25일에 순차적으로 공개됩니다.\n\n사진 출처: JTBC. All rights reserved.\n\n#천천히강렬하게 #송혜교 #공유 #넷플릭스 #Netflix #노희경 #이윤정 #김설현 #차승원 #이하늬 #드라마",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "송혜교·공유 출연",
+    "headline_bottom": "넷플릭스 오늘 공개",
+    "subline": "넷플릭스 신작 파트1 오늘 공개",
+    "card_summary": [
+      "넷플릭스 '천천히 강렬하게' 파트1 공개",
+      "가진 것 없이 성공을 꿈꾸는 이들의 이야기, 총 22부작",
+      "파트2는 18일, 파트3은 25일에 순차 공개된다."
+    ],
+    "title": "'천천히 강렬하게', 송혜교·공유 출연 넷플릭스 시리즈 공개",
+    "body": "넷플릭스 시리즈 '천천히 강렬하게'가 오늘(11일) 오후 5시 파트1을 공개했습니다.\n\n이 작품은 야만과 폭력이 판치던 시대, 가진 것 없이 태어나 성공을 꿈꾸며 쇼 비즈니스에 뛰어든 이들의 이야기를 그립니다. 노희경 작가와 이윤정 감독이 처음으로 의기투합한 작품입니다.\n\n1960년대부터 1980년대 초까지 인물들의 삶을 따라갑니다. 총 22부작으로, 최근 드라마의 회차가 짧아지는 추세와 달리 주인공들의 어린 시절부터 성인이 된 이후의 삶까지 긴 호흡으로 담았습니다.\n\n송혜교와 공유가 가난에서 벗어나 성공을 위해 치열하게 살아가는 민자와 동구 역을 맡았습니다. 김설현, 차승원, 이하늬, 김정우, 나문희, 김국희 등도 출연합니다.\n\n파트2는 18일, 파트3은 25일에 순차적으로 공개됩니다.",
+    "hashtags": [
+      "#천천히강렬하게",
+      "#송혜교",
+      "#공유",
+      "#넷플릭스",
+      "#Netflix",
+      "#노희경",
+      "#이윤정",
+      "#김설현",
+      "#차승원",
+      "#이하늬",
+      "#드라마"
+    ],
+    "photo_queries": [
+      "송혜교",
+      "Song Hye-kyo",
+      "공유",
+      "Gong Yoo"
+    ],
+    "person": "송혜교",
+    "scene_queries": [
+      "1980s Seoul entertainment stage",
+      "vintage Korean concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/437/0000525113",
+    "source_title": "송혜교·공유부터 노희경 작가까지…'천천히 강렬하게' 오늘(11일) 공개",
+    "issue_no": 496
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261211-123347-m-ch2/_src.jpg",
+    "credit": "JTBC. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/437/0000525113",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
