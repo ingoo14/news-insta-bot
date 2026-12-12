@@ -1,0 +1,70 @@
+{
+  "id": "20261212-145330-m-ch2",
+  "created": "2026-12-12T14:53:30.118631+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-12T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GgUcDPz6",
+  "force": false,
+  "images": [
+    "docs/posts/20261212-145330-m-ch2/01.jpg",
+    "docs/posts/20261212-145330-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"연신 감탄\"... 멜로망스 김민석, 뉴스7 시민 인터뷰 출연\n\n멜로망스 김민석이 12월 11일 방송된 KBS 1TV '뉴스7'에 등장했습니다. 폭설이 내린 강원도를 찾은 김민석의 모습이 포착됐습니다.\n\n앵커는 강원 산지에 사흘간 많은 눈이 내리면서 백두대간이 온통 하얗게 변했다고 설명했습니다. 나뭇가지마다 피어난 눈꽃과 겨울산의 장관을 즐기려는 발길이 이어지고 있다고 전했습니다.\n\n'뉴스7' 측은 강원도 평창군 대관령 산길을 찾은 시민들과 인터뷰를 했고, 그 과정에서 김민석이 등장했습니다. 김민석은 '멜로망스 김민석'이 아닌 서울 신사동에 사는 김민석으로 출연했으며, 너무 예뻐서 연신 감탄하고 있다고 말했습니다.\n\n방송 후 김민석은 소셜미디어에 \"서울 신사동 사는 김민석입니다\"라는 글을 남겼습니다. 정준하, 뮤지컬 배우 장은아, 헤이즈, 동생인 배우 김우석 등이 댓글을 남겼습니다.\n\n사진 출처: KBS News 채널 캡처\n\n#멜로망스 #김민석 #MELOMANCE #KimMinseok #뉴스7 #KBS뉴스 #강원도 #대관령 #정준하 #헤이즈",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "김민석, '시민 김민석'",
+    "headline_bottom": "강원도 폭설 현장",
+    "subline": "KBS 뉴스7 시민 인터뷰에 등장",
+    "card_summary": [
+      "멜로망스 김민석, 12월 11일 KBS '뉴스7' 등장",
+      "폭설 내린 대관령 산길에서 시민들과 인터뷰에 나섰다.",
+      "멜로망스 김민석이 아닌 서울 신사동 사는 김민석으로 출연",
+      "방송 후 소셜미디어에 글을 남겼다."
+    ],
+    "title": "\"연신 감탄\"... 멜로망스 김민석, 뉴스7 시민 인터뷰 출연",
+    "body": "멜로망스 김민석이 12월 11일 방송된 KBS 1TV '뉴스7'에 등장했습니다. 폭설이 내린 강원도를 찾은 김민석의 모습이 포착됐습니다.\n\n앵커는 강원 산지에 사흘간 많은 눈이 내리면서 백두대간이 온통 하얗게 변했다고 설명했습니다. 나뭇가지마다 피어난 눈꽃과 겨울산의 장관을 즐기려는 발길이 이어지고 있다고 전했습니다.\n\n'뉴스7' 측은 강원도 평창군 대관령 산길을 찾은 시민들과 인터뷰를 했고, 그 과정에서 김민석이 등장했습니다. 김민석은 '멜로망스 김민석'이 아닌 서울 신사동에 사는 김민석으로 출연했으며, 너무 예뻐서 연신 감탄하고 있다고 말했습니다.\n\n방송 후 김민석은 소셜미디어에 \"서울 신사동 사는 김민석입니다\"라는 글을 남겼습니다. 정준하, 뮤지컬 배우 장은아, 헤이즈, 동생인 배우 김우석 등이 댓글을 남겼습니다.",
+    "hashtags": [
+      "#멜로망스",
+      "#김민석",
+      "#MELOMANCE",
+      "#KimMinseok",
+      "#뉴스7",
+      "#KBS뉴스",
+      "#강원도",
+      "#대관령",
+      "#정준하",
+      "#헤이즈"
+    ],
+    "photo_queries": [
+      "김민석",
+      "Kim Minseok",
+      "멜로망스",
+      "Melomance"
+    ],
+    "person": "김민석",
+    "scene_queries": [
+      "Daegwallyeong snow forest Pyeongchang",
+      "snowy mountain ridge Korea winter"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/609/0001196575",
+    "source_title": "멜로망스 김민석, 뉴스 등장한 신사동 시민…폭설 내린 즉흥 강원도行 “연신 감탄”",
+    "issue_no": 500
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261212-145330-m-ch2/_src.jpg",
+    "credit": "KBS News 채널 캡처",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/609/0001196575",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
