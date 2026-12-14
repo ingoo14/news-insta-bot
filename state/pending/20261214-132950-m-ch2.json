@@ -1,10 +1,9 @@
 {
   "id": "20261214-132950-m-ch2",
   "created": "2026-12-14T13:29:50.056762+09:00",
-  "status": "failed",
-  "attempts": 1,
+  "status": "pending",
+  "attempts": 0,
   "manual": true,
-  "publish_at": "",
   "poll": null,
   "src_url": "https://naver.me/xaT0oF4R",
   "force": false,
