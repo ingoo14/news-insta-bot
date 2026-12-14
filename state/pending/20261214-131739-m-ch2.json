@@ -1,8 +1,8 @@
 {
   "id": "20261214-131739-m-ch2",
   "created": "2026-12-14T13:17:39.380681+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "failed",
+  "attempts": 1,
   "manual": true,
   "publish_at": "",
   "poll": null,
@@ -64,5 +64,6 @@
   },
   "channel": "ch2",
   "channel_handle": "greenlight_music",
-  "claimed": "2026-12-14T04:18:10.480074+00:00"
+  "claimed": "2026-12-14T04:18:10.480074+00:00",
+  "done": "2026-12-14T04:18:21.987262+00:00"
 }
