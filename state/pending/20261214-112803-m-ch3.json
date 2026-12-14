@@ -1,8 +1,8 @@
 {
   "id": "20261214-112803-m-ch3",
   "created": "2026-12-14T11:28:03.641688+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "failed",
+  "attempts": 1,
   "manual": true,
   "publish_at": "2026-12-14T04:00:00+00:00",
   "poll": null,
@@ -65,5 +65,6 @@
   },
   "channel": "ch3",
   "channel_handle": "gaem_seong_1spoon",
-  "claimed": "2026-12-14T04:01:55.339609+00:00"
+  "claimed": "2026-12-14T04:01:55.339609+00:00",
+  "done": "2026-12-14T04:03:00.709335+00:00"
 }
