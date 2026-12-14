@@ -1,5 +1,6 @@
 """2시간마다 2단계: 대기열의 카드를 인스타에 자동 업로드 → 텔레그램으로 완료 알림."""
 import json
+import time
 import os
 import shutil
 import subprocess
@@ -119,9 +120,16 @@ def targets():
         return None
 
 
-def notify(text):
+def _transient(err) -> bool:
+    """인스타 서버 쪽 일시 오류인지 (기다렸다 다시 하면 되는 것)."""
+    t = str(err or "").lower()
+    return any(k in t for k in ("unknown error", "server error", "try again", "retry", "temporar", "timeout",
+                                "timed out", "too long to download", "please wait", "unexpected error"))
+
+
+def notify(text, buttons=None):
     try:
-        telegram.send_message(text)
+        telegram.send_message(text, buttons=buttons) if buttons else telegram.send_message(text)
     except Exception as e:
         print(f"[텔레그램 실패] {e}")
 
@@ -167,15 +175,24 @@ def main():
         rec["attempts"] = rec.get("attempts", 0) + 1
         title = rec.get("story", {}).get("title", rec["id"])
         link, err = None, None
-        for host in hosts:  # CDN이 안 되면 GitHub 원본 주소로 재시도
+        use_sha = rec.get("sha") or sha  # 다시 시도할 때도 처음 올린 사진 그대로 (기록에 남은 커밋 주소)
+        rec["sha"] = use_sha
+        tries = [(h, 0) for h in hosts] + [(hosts[0], 45), (hosts[-1], 90)]  # 인스타 일시 오류면 기다렸다 재시도
+        for host, wait in tries:
+            if link is not None:
+                break
+            if wait:
+                if not _transient(err):
+                    break
+                print(f"[인스타 일시 오류 → {wait}초 뒤 재시도] {rec['id']}")
+                time.sleep(wait)
             try:
                 if rec.get("type") == "reel":  # 릴스: 영상은 용량 때문에 GitHub 원본 주소로
                     repo = config.GITHUB_REPOSITORY
-                    vurl = f"https://raw.githubusercontent.com/{repo}/{sha}/{rec['video']}"
+                    vurl = f"https://raw.githubusercontent.com/{repo}/{use_sha}/{rec['video']}"
                     link = instagram.publish_reel(vurl, rec["caption"], rec.get("poll"))
                 else:
-                    link = instagram.publish(image_urls(rec, sha, host), rec["caption"], rec.get("poll"))
-                break
+                    link = instagram.publish(image_urls(rec, use_sha, host), rec["caption"], rec.get("poll"))
             except Exception as e:
                 err = e
                 print(f"[업로드 실패/{host}] {rec['id']}: {e}")
@@ -199,8 +216,10 @@ def main():
         elif rec["attempts"] >= MAX_ATTEMPTS or want is not None:  # 링크 업로드는 재시도 회차가 없으니 바로 알림
             rec["status"] = "failed"
             shutil.rmtree(config.POSTS_DIR / rec["id"], ignore_errors=True)
-            what = "영상을" if rec.get("type") == "reel" else "링크를"
-            notify(f"⚠️ [{ch['handle']}] 업로드 실패 — {what} 다시 보내줘\n{title}\n{err}")
+            hint = "\n(인스타 서버 쪽 일시 오류야. 잠시 뒤 아래 버튼으로 다시 시도해줘)" if _transient(err) else ""
+            notify(f"⚠️ [{ch['handle']}] 업로드 실패\n{title}\n{err}{hint}",
+                   buttons=[[{"text": "🔁 다시 시도", "callback_data": f"ok:{rec['id']}"},
+                             {"text": "🗑 버리기", "callback_data": f"no:{rec['id']}"}]])
         else:
             notify(f"⚠️ [{ch['handle']}] 업로드 실패 (다음 회차에 재시도)\n{title}\n{err}")
         rec["done"] = datetime.now(timezone.utc).isoformat()

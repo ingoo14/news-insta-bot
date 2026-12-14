@@ -204,7 +204,7 @@ def make_post(url: str, ch: dict | None = None, user_photo: dict | None = None) 
                 dest = out_dir / ("_src.jpg" if i == 0 else f"_x{i}.jpg")
                 telegram.download_file(fid, dest)
                 Image.open(dest).convert("RGB").save(dest, "JPEG", quality=95)
-                render.crop_capture(str(dest))  # 휴대폰 캡처면 앱 화면만 잘라냄 (일반 사진은 그대로)
+                # 링크와 같이 보낸 사진은 '보낸 그대로' 사용 (자르지 않음)
                 if i:
                     extras.append(dest)
             ph = {"path": str(out_dir / "_src.jpg"), "credit": user_photo.get("credit", ""), "license": "",
@@ -606,6 +606,19 @@ def handle_approval(args: list[str]):
         telegram.send_message("⚠️ 이미 처리됐거나 기한(2일)이 지난 카드야")
         return
     rec = json.loads(rec_path.read_text())
+    if rec.get("status") == "failed":  # 업로드 실패 알림의 🔁 다시 시도 / 🗑 버리기
+        if act == "ok":
+            rec["status"], rec["attempts"] = "pending", 0
+            rec.pop("publish_at", None)
+            rec_path.write_text(json.dumps(rec, ensure_ascii=False, indent=2))
+            RUN_IDS.append(post_id)
+            if msg_id:
+                telegram.edit_buttons(msg_id, "🔁 다시 올리는 중…")
+        else:
+            rec_path.unlink()
+            if msg_id:
+                telegram.edit_buttons(msg_id, "🗑 버림")
+        return
     if rec.get("status") != "awaiting":
         telegram.send_message(f"ℹ️ 이미 처리된 카드야 ({rec.get('status')})")
         return
