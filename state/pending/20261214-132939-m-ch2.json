@@ -1,8 +1,8 @@
 {
   "id": "20261214-132939-m-ch2",
   "created": "2026-12-14T13:29:39.521546+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "failed",
+  "attempts": 1,
   "manual": true,
   "poll": null,
   "src_url": "https://naver.me/5mvdBOYw",
@@ -67,5 +67,5 @@
   "channel_handle": "greenlight_music",
   "claimed": "2026-12-14T04:43:39.411493+00:00",
   "sha": "53568ac32643b1c02ab30c0a7bc52e12efff1120",
-  "done": "2026-12-14T04:32:27.235763+00:00"
+  "done": "2026-12-14T04:46:05.228282+00:00"
 }
