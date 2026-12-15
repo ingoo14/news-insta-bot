@@ -1,0 +1,68 @@
+{
+  "id": "20261215-144426-m-ch2",
+  "created": "2026-12-15T14:44:26.544655+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-15T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5bCk1F6k",
+  "force": false,
+  "images": [
+    "docs/posts/20261215-144426-m-ch2/01.jpg",
+    "docs/posts/20261215-144426-m-ch2/02.jpg"
+  ],
+  "caption": "📌 “명확한 설명 요청”... 이상민, 전처 발언에 반박\n\n방송인 이상민이 15일 SNS에 글을 올려 전처 이혜영의 ‘40억 빚 대납’ 발언에 반박했습니다. 그는 자신의 채무 총액은 70억 원이며 110억 원이 아니라고 밝혔습니다.\n\n이혜영은 14일 방송된 tvN STORY ‘남겨서 뭐하게’에 출연해 이혼 후 빚을 갚기 위해 쉼 없이 일했다고 주장했습니다. 빚이 30억~40억 원 정도였다고 언급했습니다. 이상민은 방송을 직접 확인한 뒤 입장을 밝히겠다고 설명했습니다.\n\n이상민은 이혼 전 사업과 관련해 두 사람 사이에 발생한 채무는 자신이 책임지고 변제했다고 말했습니다. 방송 전 제작진이 사실관계를 확인했어야 한다는 입장도 전했습니다. 그는 제작진의 게스트 출연 제안을 정중히 거절했다고 밝혔습니다.\n\n이상민은 방송에서 언급된 채무가 어떤 경위로 발생했는지, 누구에게 얼마를 변제했다는 것인지 구체적으로 밝혀 달라고 요청했습니다.\n\n\n#이상민 #이혜영 #남겨서뭐하게 #tvN #tvN STORY #LeeSangmin #LeeHyeyoung #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "이상민, 이혜영 발언 반박",
+    "headline_bottom": "명확한 설명 요청",
+    "subline": "채무 총액 입장 밝히며 설명 요청",
+    "card_summary": [
+      "이상민이 15일 SNS에 입장을 밝혔다.",
+      "이혜영이 14일 방송에서 빚 대납을 언급했다.",
+      "이상민은 자신의 채무 총액은 70억 원이라며 반박했다.",
+      "구체적인 사실관계에 대한 설명을 요청했다."
+    ],
+    "title": "“명확한 설명 요청”... 이상민, 전처 발언에 반박",
+    "body": "방송인 이상민이 15일 SNS에 글을 올려 전처 이혜영의 ‘40억 빚 대납’ 발언에 반박했습니다. 그는 자신의 채무 총액은 70억 원이며 110억 원이 아니라고 밝혔습니다.\n\n이혜영은 14일 방송된 tvN STORY ‘남겨서 뭐하게’에 출연해 이혼 후 빚을 갚기 위해 쉼 없이 일했다고 주장했습니다. 빚이 30억~40억 원 정도였다고 언급했습니다. 이상민은 방송을 직접 확인한 뒤 입장을 밝히겠다고 설명했습니다.\n\n이상민은 이혼 전 사업과 관련해 두 사람 사이에 발생한 채무는 자신이 책임지고 변제했다고 말했습니다. 방송 전 제작진이 사실관계를 확인했어야 한다는 입장도 전했습니다. 그는 제작진의 게스트 출연 제안을 정중히 거절했다고 밝혔습니다.\n\n이상민은 방송에서 언급된 채무가 어떤 경위로 발생했는지, 누구에게 얼마를 변제했다는 것인지 구체적으로 밝혀 달라고 요청했습니다.",
+    "hashtags": [
+      "#이상민",
+      "#이혜영",
+      "#남겨서뭐하게",
+      "#tvN",
+      "#tvN STORY",
+      "#LeeSangmin",
+      "#LeeHyeyoung",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "이상민",
+      "Lee Sang-min",
+      "이혜영",
+      "Lee Hye-young"
+    ],
+    "person": "이상민",
+    "scene_queries": [
+      "television studio set interview",
+      "smartphone social media post"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/144/0001155088",
+    "source_title": "[공식] 이상민, 전처 이혜영 ‘40억 빚 대납’ 발언에 반박…“내 빚 아냐, 명확한 설명 요청”",
+    "issue_no": 528
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261215-144426-m-ch2/_src.jpg",
+    "credit": "",
+    "license": "",
+    "page": "",
+    "source": "",
+    "kind": "직접 전송"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
