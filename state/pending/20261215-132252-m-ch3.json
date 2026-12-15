@@ -1,0 +1,66 @@
+{
+  "id": "20261215-132252-m-ch3",
+  "created": "2026-12-15T13:22:52.119165+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-15T05:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5jXSZLsu",
+  "force": false,
+  "images": [
+    "docs/posts/20261215-132252-m-ch3/01.jpg",
+    "docs/posts/20261215-132252-m-ch3/02.jpg"
+  ],
+  "caption": "📌 ‘미안하다는 한마디면 충분할 것 같다’… 이혜영, 과거 빚 고백\n\n이혜영이 14일 방송된 vN STORY ‘남겨서 뭐하게’에 게스트로 출연해 힘들었던 과거를 털어놨습니다.\n\n그는 전남편 이상민과 이혼할 당시 빚이 있는 줄 몰랐다고 밝혔습니다. 이후 30~40억 원 정도의 빚을 8년 동안 혼자 갚아 나갔으며, 드라마와 예능, 홈쇼핑까지 소화하며 일했다고 전했습니다.\n\n이혜영은 죽음까지 생각해 봤다고 고백했습니다. 빚을 갚아야 했던 상대가 자신이 모르는 사람들이었다고 설명했고, 당시에는 조용히 마무리되기를 바랐다고 말했습니다.\n\n그는 요즘 이상민에게 사과를 받고 싶다는 마음을 전했습니다. 이상민이 방송에서 빚을 갚느라 고생했던 이야기를 하는 모습을 보며 복잡한 심경이었다고도 밝혔습니다. 이후 영상편지를 통해 이상민에게 ‘미안하다는 한마디면 충분할 것 같다’며 진심을 전했고, 이 과정에서 눈물을 보였습니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#이혜영 #LeeHyeYoung #이상민 #남겨서뭐하게 #vN스토리 #김창옥 #이영자 #예능 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "이혜영, ‘사과 한마디’",
+    "headline_bottom": "영상편지로 심경 밝혀",
+    "subline": "예능 ‘남겨서 뭐하게’서 과거 고백",
+    "card_summary": [
+      "이혜영이 vN STORY ‘남겨서 뭐하게’에 출연했다.",
+      "이혼 뒤 30~40억 원 빚을 8년간 갚았다고 밝혔다.",
+      "이상민에게 사과를 바란다는 심경을 영상편지로 전했다."
+    ],
+    "title": "‘미안하다는 한마디면 충분할 것 같다’… 이혜영, 과거 빚 고백",
+    "body": "이혜영이 14일 방송된 vN STORY ‘남겨서 뭐하게’에 게스트로 출연해 힘들었던 과거를 털어놨습니다.\n\n그는 전남편 이상민과 이혼할 당시 빚이 있는 줄 몰랐다고 밝혔습니다. 이후 30~40억 원 정도의 빚을 8년 동안 혼자 갚아 나갔으며, 드라마와 예능, 홈쇼핑까지 소화하며 일했다고 전했습니다.\n\n이혜영은 죽음까지 생각해 봤다고 고백했습니다. 빚을 갚아야 했던 상대가 자신이 모르는 사람들이었다고 설명했고, 당시에는 조용히 마무리되기를 바랐다고 말했습니다.\n\n그는 요즘 이상민에게 사과를 받고 싶다는 마음을 전했습니다. 이상민이 방송에서 빚을 갚느라 고생했던 이야기를 하는 모습을 보며 복잡한 심경이었다고도 밝혔습니다. 이후 영상편지를 통해 이상민에게 ‘미안하다는 한마디면 충분할 것 같다’며 진심을 전했고, 이 과정에서 눈물을 보였습니다.",
+    "hashtags": [
+      "#이혜영",
+      "#LeeHyeYoung",
+      "#이상민",
+      "#남겨서뭐하게",
+      "#vN스토리",
+      "#김창옥",
+      "#이영자",
+      "#예능",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "이혜영",
+      "Lee Hye-young"
+    ],
+    "person": "이혜영",
+    "scene_queries": [
+      "TV studio talk show set",
+      "Korean restaurant dining table"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/076/0004475144",
+    "source_title": "이혜영, 이상민에 결국 사과 요구 \"빚 40억 알았다면 이혼 안 해\"",
+    "issue_no": 526
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261215-132252-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/076/0004475144",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
