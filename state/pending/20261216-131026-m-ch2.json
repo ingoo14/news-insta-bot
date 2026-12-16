@@ -1,0 +1,67 @@
+{
+  "id": "20261216-131026-m-ch2",
+  "created": "2026-12-16T13:10:26.531713+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/5MvJYJpi",
+  "force": false,
+  "images": [
+    "docs/posts/20261216-131026-m-ch2/01.jpg",
+    "docs/posts/20261216-131026-m-ch2/02.jpg"
+  ],
+  "caption": "📌 운전 중 도로변 불길 직접 진화에 나선 장성원\n\n배우 장성원이 운전 중 도로변에 난 불을 발견하고 직접 진화에 나섰습니다.\n\n장성원은 15일 자신의 개인 채널에 영상을 올리며, 누군가 담배꽁초를 마른 낙엽에 던진 뒤 불이 활활 타고 있었다고 전했습니다. 영상에는 한밤중 도로변에 쌓인 낙엽이 타고 있는 모습이 담겼습니다.\n\n그는 불이 더 번지지 않도록 발로 낙엽을 밟으며 불길을 잡고 있습니다. 댓글에는 그의 행동을 칭찬하는 반응이 이어졌습니다.\n\n장성원은 배우 장나라의 친오빠이자 배우 주호성의 아들입니다.\n\n사진 출처: 엑스포츠뉴스. All rights reserved.\n\n#장성원 #장나라 #주호성 #장나라오빠 #도로변화재 #화재진화 #배우 #연예뉴스 #JangSeongwon #JangNara",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "장성원, '직접 진화'",
+    "headline_bottom": "도로변 불길 진화",
+    "subline": "운전 중 발견한 불길, 발로 밟아 끄다",
+    "card_summary": [
+      "배우 장성원이 운전 중 도로변 불길을 발견했다.",
+      "마른 낙엽에 붙은 불을 발로 밟아 불길을 잡았다.",
+      "15일 개인 채널에 관련 영상을 올렸다."
+    ],
+    "title": "운전 중 도로변 불길 직접 진화에 나선 장성원",
+    "body": "배우 장성원이 운전 중 도로변에 난 불을 발견하고 직접 진화에 나섰습니다.\n\n장성원은 15일 자신의 개인 채널에 영상을 올리며, 누군가 담배꽁초를 마른 낙엽에 던진 뒤 불이 활활 타고 있었다고 전했습니다. 영상에는 한밤중 도로변에 쌓인 낙엽이 타고 있는 모습이 담겼습니다.\n\n그는 불이 더 번지지 않도록 발로 낙엽을 밟으며 불길을 잡고 있습니다. 댓글에는 그의 행동을 칭찬하는 반응이 이어졌습니다.\n\n장성원은 배우 장나라의 친오빠이자 배우 주호성의 아들입니다.",
+    "hashtags": [
+      "#장성원",
+      "#장나라",
+      "#주호성",
+      "#장나라오빠",
+      "#도로변화재",
+      "#화재진화",
+      "#배우",
+      "#연예뉴스",
+      "#JangSeongwon",
+      "#JangNara"
+    ],
+    "photo_queries": [
+      "장성원",
+      "Jang Seong-won"
+    ],
+    "person": "장성원",
+    "scene_queries": [
+      "road night dry leaves fire",
+      "Korean road at night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/311/0002090429",
+    "source_title": "'장나라 오빠' 장성원, 큰불 막았다…도로변 화재 직접 진화",
+    "issue_no": 537
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261216-131026-m-ch2/_src.jpg",
+    "credit": "엑스포츠뉴스. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/311/0002090429",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
