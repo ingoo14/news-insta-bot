@@ -1,0 +1,70 @@
+{
+  "id": "20261218-113305-m-ch2",
+  "created": "2026-12-18T11:33:05.050947+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/FUi27DSO",
+  "force": false,
+  "images": [
+    "docs/posts/20261218-113305-m-ch2/01.jpg",
+    "docs/posts/20261218-113305-m-ch2/02.jpg"
+  ],
+  "caption": "📌 '달의 여행' 런던 촬영 스틸 공개, 노재원·김소혜 주연\n\n배우 노재원과 김소혜가 김진형 감독의 장편 데뷔작 '달의 여행'(영문 제목 The Order of Time)에서 주연을 맡았습니다.\n영화는 영국 딜과 런던에서 촬영을 마쳤고, 12월에는 전라남도 고흥에서 한국 촬영을 이어갑니다. 이와 함께 런던 촬영 현장의 스틸도 처음 공개됐습니다.\n공개된 스틸은 비 내린 런던의 거리와 불 켜진 카페 앞에 선 영환(노재원)과 연희(김소혜)의 모습을 담고 있습니다.\n작품은 엠아이와 영화사 은하수가 제작하고, 영국 아이파이브 필름즈와 눈컴퍼니가 공동제작하는 한국-영국 국제공동제작 영화입니다. 촬영 후 후반작업을 거쳐 2027년 관객을 만날 예정입니다.\n\n사진 출처: 엑스포츠뉴스. All rights reserved.\n\n#노재원 #김소혜 #달의여행 #TheOrderofTime #김진형감독 #엠아이 #영화사은하수 #고흥 #런던 #영화스틸",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "영화",
+    "headline_top": "노재원·김소혜 주연",
+    "headline_bottom": "런던 촬영 스틸 공개",
+    "subline": "영화 '달의 여행' 런던 촬영 스틸 공개",
+    "card_summary": [
+      "노재원·김소혜가 영화 '달의 여행'의 주연을 맡았다.",
+      "영국 딜과 런던 촬영을 마치고 첫 스틸을 공개했다.",
+      "12월 전라남도 고흥에서 한국 촬영에 들어간다.",
+      "2027년 관객을 만날 예정이다."
+    ],
+    "title": "'달의 여행' 런던 촬영 스틸 공개, 노재원·김소혜 주연",
+    "body": "배우 노재원과 김소혜가 김진형 감독의 장편 데뷔작 '달의 여행'(영문 제목 The Order of Time)에서 주연을 맡았습니다.\n영화는 영국 딜과 런던에서 촬영을 마쳤고, 12월에는 전라남도 고흥에서 한국 촬영을 이어갑니다. 이와 함께 런던 촬영 현장의 스틸도 처음 공개됐습니다.\n공개된 스틸은 비 내린 런던의 거리와 불 켜진 카페 앞에 선 영환(노재원)과 연희(김소혜)의 모습을 담고 있습니다.\n작품은 엠아이와 영화사 은하수가 제작하고, 영국 아이파이브 필름즈와 눈컴퍼니가 공동제작하는 한국-영국 국제공동제작 영화입니다. 촬영 후 후반작업을 거쳐 2027년 관객을 만날 예정입니다.",
+    "hashtags": [
+      "#노재원",
+      "#김소혜",
+      "#달의여행",
+      "#TheOrderofTime",
+      "#김진형감독",
+      "#엠아이",
+      "#영화사은하수",
+      "#고흥",
+      "#런던",
+      "#영화스틸"
+    ],
+    "photo_queries": [
+      "노재원",
+      "김소혜",
+      "Noh Jae-won",
+      "Kim So-hye"
+    ],
+    "person": "노재원",
+    "scene_queries": [
+      "London street rain night cafe",
+      "Goheung Korea coast"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/311/0002090978",
+    "source_title": "노재원·김소혜, 영화 '달의 여행' 주연…영국 런던서 만났다, 첫 스틸 공개 눈길",
+    "issue_no": 547
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261218-113305-m-ch2/_src.jpg",
+    "credit": "엑스포츠뉴스. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/311/0002090978",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
