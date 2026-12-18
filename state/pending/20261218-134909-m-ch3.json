@@ -1,0 +1,70 @@
+{
+  "id": "20261218-134909-m-ch3",
+  "created": "2026-12-18T13:49:09.941415+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-18T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5bCkJ2W1",
+  "force": false,
+  "images": [
+    "docs/posts/20261218-134909-m-ch3/01.jpg",
+    "docs/posts/20261218-134909-m-ch3/02.jpg"
+  ],
+  "caption": "📌 스테파니·브래디 앤더슨, 미우새서 데이트 공개\n\n그룹 천상지희 더 그레이스 출신 스테파니와 전 메이저리거 브래디 앤더슨이 SBS 예능 '미운 우리 새끼'에 출연합니다. 20일 방송에서 두 사람의 데이트 현장이 처음 공개됩니다.\n\n녹화에서 스테파니는 아침부터 뛰어난 춤 실력으로 눈길을 사로잡았습니다. 이후 집 정리에 나선 스테파니는 남성용 슬리퍼와 면도기를 준비해 궁금증을 자아냈습니다.\n\n현재 미국에 사는 브래디 앤더슨은 스테파니를 보기 위해 생애 처음으로 한국을 방문합니다. 그는 한 시즌 50홈런을 기록했고 메이저리그 올스타에 세 차례 선정된 야구 스타입니다. 두 사람은 한국과 미국을 오가며 6년째 장거리 연애 중입니다.\n\n교제 6년 만에 처음으로 스테파니의 집을 찾은 브래디 앤더슨과 스테파니는 자연스러운 스킨십과 애정 표현을 보였습니다.\n\n사진 출처: 티브이데일리. All rights reserved.\n\n#미운우리새끼 #미우새 #스테파니 #브래디앤더슨 #BradyAnderson #천상지희더그레이스 #더그레이스 #SBS #예능 #메이저리거",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "스테파니, '데이트 공개'",
+    "headline_bottom": "20일 미우새 방송",
+    "subline": "교제 6년 차 두 사람의 최초 동반 출연",
+    "card_summary": [
+      "스테파니가 SBS '미우새'에 출연한다.",
+      "전 메이저리거 브래디 앤더슨과의 데이트가 처음 공개된다.",
+      "브래디 앤더슨은 스테파니를 보러 생애 처음 한국을 찾는다.",
+      "방송은 20일이며, 두 사람은 6년째 장거리 연애 중이다."
+    ],
+    "title": "스테파니·브래디 앤더슨, 미우새서 데이트 공개",
+    "body": "그룹 천상지희 더 그레이스 출신 스테파니와 전 메이저리거 브래디 앤더슨이 SBS 예능 '미운 우리 새끼'에 출연합니다. 20일 방송에서 두 사람의 데이트 현장이 처음 공개됩니다.\n\n녹화에서 스테파니는 아침부터 뛰어난 춤 실력으로 눈길을 사로잡았습니다. 이후 집 정리에 나선 스테파니는 남성용 슬리퍼와 면도기를 준비해 궁금증을 자아냈습니다.\n\n현재 미국에 사는 브래디 앤더슨은 스테파니를 보기 위해 생애 처음으로 한국을 방문합니다. 그는 한 시즌 50홈런을 기록했고 메이저리그 올스타에 세 차례 선정된 야구 스타입니다. 두 사람은 한국과 미국을 오가며 6년째 장거리 연애 중입니다.\n\n교제 6년 만에 처음으로 스테파니의 집을 찾은 브래디 앤더슨과 스테파니는 자연스러운 스킨십과 애정 표현을 보였습니다.",
+    "hashtags": [
+      "#미운우리새끼",
+      "#미우새",
+      "#스테파니",
+      "#브래디앤더슨",
+      "#BradyAnderson",
+      "#천상지희더그레이스",
+      "#더그레이스",
+      "#SBS",
+      "#예능",
+      "#메이저리거"
+    ],
+    "photo_queries": [
+      "스테파니",
+      "Stephanie",
+      "브래디 앤더슨",
+      "Brady Anderson"
+    ],
+    "person": "스테파니",
+    "scene_queries": [
+      "Seoul apartment living room",
+      "baseball stadium night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/440/0000056840",
+    "source_title": "'39세' 스테파니♥'62세' 브래디 앤더슨, 6년째 열애ing…데이트 공개 (미우새)",
+    "issue_no": 550
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261218-134909-m-ch3/_src.jpg",
+    "credit": "티브이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/440/0000056840",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
