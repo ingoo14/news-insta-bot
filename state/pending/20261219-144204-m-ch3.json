@@ -1,0 +1,65 @@
+{
+  "id": "20261219-144204-m-ch3",
+  "created": "2026-12-19T14:42:04.840681+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/G8fAj0Q7",
+  "force": false,
+  "images": [
+    "docs/posts/20261219-144204-m-ch3/01.jpg",
+    "docs/posts/20261219-144204-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"이국적인 풍경과 따스한 햇살\"... 한혜연 근황 공개\n\n스타일리스트 한혜연이 최근 개인 계정에 근황 사진을 올렸습니다. 글에는 '이국적인 풍경과 따스한 햇살, 그리고 일상의 소중한 순간들'이라고 적었습니다.\n\n사진 속 한혜연은 파란색 니트에 화이트 레이어드 스커트를 매치했습니다. 여기에 보라색 롱스커트를 겹쳐 입었습니다. 웨이브를 넣은 단발머리와 편안한 미소가 더해져 여유로운 분위기를 냈습니다.\n\n그는 지난해 16kg을 감량한 뒤 44kg을 달성했다고 밝혔습니다.\n\n한혜연은 유튜브 채널 '슈스스TV' 등을 통해 팬들과 활발히 소통하고 있습니다.\n\n사진 출처: 마이데일리. All rights reserved.\n\n#한혜연 #스타일리스트 #슈스스TV #근황 #일상 #연예뉴스 #연예인일상",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "한혜연, ‘이국적인 일상’",
+    "headline_bottom": "근황 사진 공개",
+    "subline": "파란 니트와 보라 롱스커트 매치",
+    "card_summary": [
+      "스타일리스트 한혜연이 개인 계정에 근황 사진을 올렸다.",
+      "파란 니트·화이트 스커트에 보라색 롱스커트를 겹쳐 입었다.",
+      "그는 지난해 16kg을 감량해 44kg을 달성했다고 밝혔다."
+    ],
+    "title": "\"이국적인 풍경과 따스한 햇살\"... 한혜연 근황 공개",
+    "body": "스타일리스트 한혜연이 최근 개인 계정에 근황 사진을 올렸습니다. 글에는 '이국적인 풍경과 따스한 햇살, 그리고 일상의 소중한 순간들'이라고 적었습니다.\n\n사진 속 한혜연은 파란색 니트에 화이트 레이어드 스커트를 매치했습니다. 여기에 보라색 롱스커트를 겹쳐 입었습니다. 웨이브를 넣은 단발머리와 편안한 미소가 더해져 여유로운 분위기를 냈습니다.\n\n그는 지난해 16kg을 감량한 뒤 44kg을 달성했다고 밝혔습니다.\n\n한혜연은 유튜브 채널 '슈스스TV' 등을 통해 팬들과 활발히 소통하고 있습니다.",
+    "hashtags": [
+      "#한혜연",
+      "#스타일리스트",
+      "#슈스스TV",
+      "#근황",
+      "#일상",
+      "#연예뉴스",
+      "#마이데일리",
+      "#연예인일상"
+    ],
+    "photo_queries": [
+      "한혜연",
+      "Han Hye-yeon"
+    ],
+    "person": "한혜연",
+    "scene_queries": [
+      "tropical landscape sunshine",
+      "sunny outdoor fashion portrait"
+    ],
+    "fact_checked": true,
+    "press": "마이데일리",
+    "url": "https://m.entertain.naver.com/now/article/117/0004134436",
+    "source_title": "16kg 빼더니 '44kg' 실화? 한혜연, 뼈말라 자태로 뽐낸 이국적 일상",
+    "issue_no": 560
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261219-144204-m-ch3/_src.jpg",
+    "credit": "마이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/117/0004134436",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
