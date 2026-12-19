@@ -1,0 +1,69 @@
+{
+  "id": "20261219-130416-m-ch3",
+  "created": "2026-12-19T13:04:16.153426+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/FYrov7OY",
+  "force": false,
+  "images": [
+    "docs/posts/20261219-130416-m-ch3/01.jpg",
+    "docs/posts/20261219-130416-m-ch3/02.jpg"
+  ],
+  "caption": "📌 “여기가 오스카”… 주지훈, 핑계고 시상식 현장 공개\n\n배우 주지훈이 유튜브 채널 ‘뜬뜬’에 공개된 제4회 ‘핑계고 시상식’ 현장에 김남길과 함께 모습을 드러냈습니다.\n\n한지민이 셔츠 단추를 오늘도 명치까지 푸는 거냐고 묻자, 주지훈은 머쓱하게 웃으며 오늘은 명치 위까지 풀었다고 답했습니다.\n\n이성민은 작년에 시상식을 봤는데 여기가 멋있더라며 설렘을 드러냈고, 주지훈은 오히려 여기가 오스카 같다고 말해 웃음을 자아냈습니다.\n\n제3회 핑계고 시상식은 20일 오전 9시 유튜브 채널 ‘뜬뜬’에서 공개됩니다.\n\n사진 출처: 유튜브 채널 '뜬뜬'\n\n#주지훈 #JooJiHoon #김남길 #KimNamGil #이성민 #LeeSungMin #한지민 #HanJiMin #핑계고 #뜬뜬",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "주지훈, ‘핑계고 시상식’",
+    "headline_bottom": "“여기가 오스카”",
+    "subline": "제4회 핑계고 시상식 현장 일부 공개",
+    "card_summary": [
+      "19일 ‘뜬뜬’에 제4회 핑계고 시상식 현장이 선공개됐다.",
+      "주지훈은 핑계고 시상식을 오스카에 비유해 웃음을 자아냈다.",
+      "제3회 핑계고 시상식은 20일 오전 9시 공개된다."
+    ],
+    "title": "“여기가 오스카”… 주지훈, 핑계고 시상식 현장 공개",
+    "body": "배우 주지훈이 유튜브 채널 ‘뜬뜬’에 공개된 제4회 ‘핑계고 시상식’ 현장에 김남길과 함께 모습을 드러냈습니다.\n\n한지민이 셔츠 단추를 오늘도 명치까지 푸는 거냐고 묻자, 주지훈은 머쓱하게 웃으며 오늘은 명치 위까지 풀었다고 답했습니다.\n\n이성민은 작년에 시상식을 봤는데 여기가 멋있더라며 설렘을 드러냈고, 주지훈은 오히려 여기가 오스카 같다고 말해 웃음을 자아냈습니다.\n\n제3회 핑계고 시상식은 20일 오전 9시 유튜브 채널 ‘뜬뜬’에서 공개됩니다.",
+    "hashtags": [
+      "#주지훈",
+      "#JooJiHoon",
+      "#김남길",
+      "#KimNamGil",
+      "#이성민",
+      "#LeeSungMin",
+      "#한지민",
+      "#HanJiMin",
+      "#핑계고",
+      "#뜬뜬"
+    ],
+    "photo_queries": [
+      "주지훈",
+      "Ju Ji-hoon",
+      "김남길",
+      "Kim Nam-gil"
+    ],
+    "person": "주지훈",
+    "scene_queries": [
+      "Oscar award ceremony stage",
+      "TV studio award show lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/108/0003496420",
+    "source_title": "주지훈, '핑계고 시상식'에 얼마나 설레길래..\"여기가 오스카\"[뜬뜬]",
+    "issue_no": 558
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261219-130416-m-ch3/_src.jpg",
+    "credit": "유튜브 채널 '뜬뜬'",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/108/0003496420",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
