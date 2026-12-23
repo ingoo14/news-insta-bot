@@ -1,0 +1,63 @@
+{
+  "id": "20261223-093159-m-ch3",
+  "created": "2026-12-23T09:31:59.991019+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/GKI9JGHG",
+  "force": false,
+  "images": [
+    "docs/posts/20261223-093159-m-ch3/01.jpg",
+    "docs/posts/20261223-093159-m-ch3/02.jpg"
+  ],
+  "caption": "📌 일본 공항서 체포된 한국 국적 스토킹 남성\n\n일본에 있는 전 여자친구를 스토킹한 한국 국적 남성이 일본 경찰에 체포됐습니다.\n\n이 남성은 전 여자친구에게 살해 협박이 담긴 메시지를 수십 차례 보내고, 일본 거주지까지 찾아갔습니다.\n\n22일 일본 TBS, 니혼테레비 등 현지 언론 보도에 따르면 체포 장소는 일본 공항이었습니다.\n\n사진 출처: 게티이미지뱅크\n\n#스토킹 #일본체포 #일본공항 #한국국적 #일본뉴스 #TBS #니혼테레비 #사건사고",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "전 여친 스토킹 한국 남성",
+    "headline_bottom": "일본 공항서 체포",
+    "subline": "살해 협박 메시지 보내고 거주지까지 찾아가",
+    "card_summary": [
+      "일본에 있는 전 여자친구를 스토킹한 한국 국적 남성이 체포됐다.",
+      "이 남성은 살해 협박이 담긴 메시지를 수십 차례 보냈다.",
+      "일본 거주지까지 찾아가는 등 스토킹했다.",
+      "22일 일본 TBS, 니혼테레비 등 현지 언론이 이 소식을 보도했다."
+    ],
+    "title": "일본 공항서 체포된 한국 국적 스토킹 남성",
+    "body": "일본에 있는 전 여자친구를 스토킹한 한국 국적 남성이 일본 경찰에 체포됐습니다.\n\n이 남성은 전 여자친구에게 살해 협박이 담긴 메시지를 수십 차례 보내고, 일본 거주지까지 찾아갔습니다.\n\n22일 일본 TBS, 니혼테레비 등 현지 언론 보도에 따르면 체포 장소는 일본 공항이었습니다.",
+    "hashtags": [
+      "#스토킹",
+      "#일본체포",
+      "#일본공항",
+      "#한국국적",
+      "#일본뉴스",
+      "#TBS",
+      "#니혼테레비",
+      "#사건사고"
+    ],
+    "photo_queries": [],
+    "person": "",
+    "scene_queries": [
+      "Japan airport terminal interior",
+      "Japanese police officer patrol"
+    ],
+    "fact_checked": true,
+    "press": "한국경제",
+    "url": "https://n.news.naver.com/mnews/article/015/0005368726",
+    "source_title": "\"너 찾아간다\" 전 여친 스토킹 韓 남성…일본 공항서 체포",
+    "issue_no": 582
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261223-093159-m-ch3/_src.jpg",
+    "credit": "게티이미지뱅크",
+    "license": "",
+    "page": "https://n.news.naver.com/mnews/article/015/0005368726",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
