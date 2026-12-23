@@ -1,8 +1,8 @@
 {
   "id": "20261223-092320-m-ch3",
   "created": "2026-12-23T09:23:20.836532+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "published",
+  "attempts": 1,
   "manual": true,
   "publish_at": "",
   "poll": null,
@@ -66,5 +66,8 @@
   },
   "channel": "ch3",
   "channel_handle": "gaem_seong_1spoon",
-  "claimed": "2026-12-23T00:23:44.628989+00:00"
+  "claimed": "2026-12-23T00:23:44.628989+00:00",
+  "sha": "9b6c62fe0c5ae2f6c5bccb4ee72d8896fdaff180",
+  "permalink": "https://www.instagram.com/p/DhRVUROFLW2/",
+  "done": "2026-12-23T00:24:14.350194+00:00"
 }
