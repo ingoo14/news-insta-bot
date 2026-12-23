@@ -1,0 +1,69 @@
+{
+  "id": "20261223-092951-m-ch3",
+  "created": "2026-12-23T09:29:51.459893+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-23T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FQuJGZdH",
+  "force": false,
+  "images": [
+    "docs/posts/20261223-092951-m-ch3/01.jpg",
+    "docs/posts/20261223-092951-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"욕망을 향해\"... 윤계상·추자현, ‘피라밋’ 출연 확정\n\n배우 윤계상과 추자현이 SBS 새 금토드라마 ‘피라밋’에서 부부로 호흡을 맞춥니다. 작품은 2027년 방송 예정입니다.\n\n‘피라밋’은 가족을 지키려고 금융사기에 뛰어들어 건국 이래 최대 사기범이 된 이장훈의 탄생과 몰락을 그린 드라마입니다. 연출은 박선호 감독, 집필은 박경수 작가가 맡습니다.\n\n윤계상은 전직 국가수사본부 형사이자 금융 피라밋 ‘파라오’의 이사가 된 이장훈을 연기합니다. 추자현은 이장훈의 아내 최은주 역을 맡습니다.\n\n최대훈은 ‘파라오’ 대표 송경필, 강한나는 투자 전문 회사 ‘스핑크스’의 오너 김도희를 연기합니다.\n\n제작진은 욕망을 향해 달려갈 수밖에 없던 이장훈의 서사와 세 인물의 치열한 심리전을 담아낼 예정이라고 밝혔습니다.\n\n사진 출처: 소속사 제공\n\n#피라밋 #윤계상 #추자현 #최대훈 #강한나 #SBS #금토드라마 #Yoonkyesang #ChooJahyun #드라마",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "윤계상·추자현, ‘피라밋’",
+    "headline_bottom": "부부 호흡 확정",
+    "subline": "SBS 금토드라마 ‘피라밋’ 출연 확정",
+    "card_summary": [
+      "윤계상·추자현이 SBS 금토드라마 ‘피라밋’에 출연한다.",
+      "2027년 방송 예정, 금융사기범의 탄생과 몰락을 다룬다.",
+      "윤계상은 이장훈, 추자현은 그의 아내 최은주를 맡는다."
+    ],
+    "title": "\"욕망을 향해\"... 윤계상·추자현, ‘피라밋’ 출연 확정",
+    "body": "배우 윤계상과 추자현이 SBS 새 금토드라마 ‘피라밋’에서 부부로 호흡을 맞춥니다. 작품은 2027년 방송 예정입니다.\n\n‘피라밋’은 가족을 지키려고 금융사기에 뛰어들어 건국 이래 최대 사기범이 된 이장훈의 탄생과 몰락을 그린 드라마입니다. 연출은 박선호 감독, 집필은 박경수 작가가 맡습니다.\n\n윤계상은 전직 국가수사본부 형사이자 금융 피라밋 ‘파라오’의 이사가 된 이장훈을 연기합니다. 추자현은 이장훈의 아내 최은주 역을 맡습니다.\n\n최대훈은 ‘파라오’ 대표 송경필, 강한나는 투자 전문 회사 ‘스핑크스’의 오너 김도희를 연기합니다.\n\n제작진은 욕망을 향해 달려갈 수밖에 없던 이장훈의 서사와 세 인물의 치열한 심리전을 담아낼 예정이라고 밝혔습니다.",
+    "hashtags": [
+      "#피라밋",
+      "#윤계상",
+      "#추자현",
+      "#최대훈",
+      "#강한나",
+      "#SBS",
+      "#금토드라마",
+      "#Yoonkyesang",
+      "#ChooJahyun",
+      "#드라마"
+    ],
+    "photo_queries": [
+      "윤계상",
+      "Yoon Kye-sang",
+      "추자현",
+      "Choo Ja-hyun"
+    ],
+    "person": "윤계상",
+    "scene_queries": [
+      "TV drama filming set at night",
+      "Seoul city night skyline"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/ranking/article/312/0000790110",
+    "source_title": "[공식] 윤계상, '1살 연하' 추자현과 부부 된다…성실한 가장에서 이사로, '피라밋' 출연 확정",
+    "issue_no": 581
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261223-092951-m-ch3/_src.jpg",
+    "credit": "소속사 제공",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/312/0000790110",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
