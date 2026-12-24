@@ -1,0 +1,68 @@
+{
+  "id": "20261224-122028-m-ch3",
+  "created": "2026-12-24T12:20:28.879723+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-24T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xvCmfjFb",
+  "force": false,
+  "images": [
+    "docs/posts/20261224-122028-m-ch3/01.jpg",
+    "docs/posts/20261224-122028-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"성탄 선물\"... 성시경, 신곡 ‘사랑이 눈에…’ 24일 발매\n\n가수 성시경이 크리스마스 이브인 24일 오후 6시 각종 온라인 음원 사이트를 통해 신곡을 발표했습니다.\n\n신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’(Love is closer than it appears)은 특별한 계기나 극적인 순간보다 일상 속에 자연스럽게 스며들어 마음 깊숙이 자리 잡은 사랑의 감정을 담백하게 풀어낸 곡입니다.\n\n싱어송라이터 적재가 작곡과 기타 연주로 참여했습니다.\n\n성시경 측은 화려한 기교 없이도 듣는 이의 마음을 파고드는 담백하고 섬세한 보컬이 곡의 중심을 이끈다고 전했습니다.\n\n성시경은 12월 31일부터 2027년 1월 3일까지 서울 올림픽공원 KSPO돔에서 ‘2026 성시경 연말 콘서트 〈성시경〉’을 진행합니다.\n\n사진 출처: 문화일보. All rights reserved.\n\n#성시경 #SungSiKyung #사랑이눈에보이는것보다가까이있음 #적재 #신곡 #성탄절 #연말콘서트 #KSPO돔 #올림픽공원 #발라드",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "성시경, '성탄 선물'",
+    "headline_bottom": "성탄절 신곡 발매",
+    "subline": "크리스마스 이브에 전한 담백한 발라드",
+    "card_summary": [
+      "성시경이 24일 오후 6시 신곡을 발표했다.",
+      "일상에 스민 사랑의 감정을 담백하게 담은 곡이다.",
+      "작곡과 기타 연주는 싱어송라이터 적재가 맡았다.",
+      "12월 31일~2027년 1월 3일 KSPO돔에서 연말 콘서트를 연다."
+    ],
+    "title": "\"성탄 선물\"... 성시경, 신곡 ‘사랑이 눈에…’ 24일 발매",
+    "body": "가수 성시경이 크리스마스 이브인 24일 오후 6시 각종 온라인 음원 사이트를 통해 신곡을 발표했습니다.\n\n신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’(Love is closer than it appears)은 특별한 계기나 극적인 순간보다 일상 속에 자연스럽게 스며들어 마음 깊숙이 자리 잡은 사랑의 감정을 담백하게 풀어낸 곡입니다.\n\n싱어송라이터 적재가 작곡과 기타 연주로 참여했습니다.\n\n성시경 측은 화려한 기교 없이도 듣는 이의 마음을 파고드는 담백하고 섬세한 보컬이 곡의 중심을 이끈다고 전했습니다.\n\n성시경은 12월 31일부터 2027년 1월 3일까지 서울 올림픽공원 KSPO돔에서 ‘2026 성시경 연말 콘서트 〈성시경〉’을 진행합니다.",
+    "hashtags": [
+      "#성시경",
+      "#SungSiKyung",
+      "#사랑이눈에보이는것보다가까이있음",
+      "#적재",
+      "#신곡",
+      "#성탄절",
+      "#연말콘서트",
+      "#KSPO돔",
+      "#올림픽공원",
+      "#발라드"
+    ],
+    "photo_queries": [
+      "성시경",
+      "Sung Si-kyung"
+    ],
+    "person": "성시경",
+    "scene_queries": [
+      "Seoul winter night city lights",
+      "concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/021/0002842300",
+    "source_title": "성시경의 성탄 선물, 신곡 ‘사랑이 눈에…’ 24일 발매",
+    "issue_no": 598
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261224-122028-m-ch3/_src.jpg",
+    "credit": "문화일보. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/021/0002842300",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
