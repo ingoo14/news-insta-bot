@@ -1,0 +1,64 @@
+{
+  "id": "20261224-123902-m-ch3",
+  "created": "2026-12-24T12:39:02.694593+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-24T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GlRnwWKv",
+  "force": false,
+  "images": [
+    "docs/posts/20261224-123902-m-ch3/01.jpg",
+    "docs/posts/20261224-123902-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"강한 한파\"... 성탄절 연휴 서해안 폭설 예보\n\n올겨울 성탄절 연휴에 전국적인 강한 한파와 서해안 폭설이 예보됐습니다.\n\n크리스마스인 25일(금) 오후부터 북서쪽에서 강한 찬 바람이 몰려오겠습니다.\n\n낮 체감온도는 영하 5도, 밤에는 영하 10도 안팎까지 떨어질 것으로 예보됐습니다. 주말에는 체감온도가 영하 20도까지 내려간다는 소식입니다.\n\n서해안에는 30㎝ 폭설이 내릴 예정입니다.\n\n사진 출처: 연합뉴스TV. All rights reserved.\n\n#성탄절 #한파 #서해안폭설 #크리스마스 #주말날씨 #겨울날씨 #체감온도 #폭설",
+  "story": {
+    "ok": true,
+    "reason": "직접 요청 기사라 정리했습니다. 연예 분야 기사가 아니어서 tag는 '뉴스'로 두었고, 본문이 잘려 있어 제목과 확인된 내용만 사용했습니다.",
+    "tag": "뉴스",
+    "headline_top": "성탄절 한파 체감 -20도",
+    "headline_bottom": "서해안 30㎝ 폭설",
+    "subline": "성탄 연휴 전국 강한 한파 예보",
+    "card_summary": [
+      "올겨울 성탄절 연휴, 전국에 강한 한파가 나타날 예정이다.",
+      "25일 오후부터 북서쪽 찬 바람이 몰려올 예정이다.",
+      "낮 체감 영하 5도, 밤 영하 10도 안팎으로 떨어진다.",
+      "서해안에는 30㎝ 폭설이 내릴 예정이다."
+    ],
+    "title": "\"강한 한파\"... 성탄절 연휴 서해안 폭설 예보",
+    "body": "올겨울 성탄절 연휴에 전국적인 강한 한파와 서해안 폭설이 예보됐습니다.\n\n크리스마스인 25일(금) 오후부터 북서쪽에서 강한 찬 바람이 몰려오겠습니다.\n\n낮 체감온도는 영하 5도, 밤에는 영하 10도 안팎까지 떨어질 것으로 예보됐습니다. 주말에는 체감온도가 영하 20도까지 내려간다는 소식입니다.\n\n서해안에는 30㎝ 폭설이 내릴 예정입니다.",
+    "hashtags": [
+      "#성탄절",
+      "#한파",
+      "#서해안폭설",
+      "#크리스마스",
+      "#주말날씨",
+      "#겨울날씨",
+      "#체감온도",
+      "#폭설",
+      "#연합뉴스TV"
+    ],
+    "photo_queries": [],
+    "person": "",
+    "scene_queries": [
+      "snowy winter street Korea",
+      "winter coast snow storm"
+    ],
+    "fact_checked": true,
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000939415",
+    "source_title": "성탄절 한파에 주말 체감 -20도…서해안 30㎝ 폭설",
+    "issue_no": 603
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261224-123902-m-ch3/_src.jpg",
+    "credit": "연합뉴스TV. All rights reserved.",
+    "license": "",
+    "page": "https://n.news.naver.com/mnews/article/422/0000939415",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
