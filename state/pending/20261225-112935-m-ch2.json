@@ -1,0 +1,68 @@
+{
+  "id": "20261225-112935-m-ch2",
+  "created": "2026-12-25T11:29:35.492696+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/551ANbxp",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-112935-m-ch2/01.jpg",
+    "docs/posts/20261225-112935-m-ch2/02.jpg"
+  ],
+  "caption": "📌 서은광, 7월 버스킹 수익금 한국소아암재단에 기부\n\n비투비 리더 서은광이 크리스마스를 맞아 소아암 아이들에게 온정을 전했습니다.\n\n서은광은 지난 7월 단독 야외 버스킹 콘서트로 얻은 수익금 일부를 한국소아암재단에 기부했습니다. 이번 기부는 당시 공연에서 한 약속을 지킨 것입니다.\n\n7월 26일 서울 어린이대공원 숲속 무대에서 나눔 공연 'REC : Feel Alive'가 열렸고, 관객과 팬덤 멜로디가 뜨겁게 호응했습니다.\n\n이성희 한국소아암재단 이사장은 공연과 기부에 감사를 전하며, 보내준 마음이 치료 중인 아이들에게 큰 힘이 되기를 바란다고 말했습니다.\n\n후원금은 소아암과 희귀난치성 질환 아이들의 치료비로 쓰일 예정입니다. 경제적 부담으로 치료에 어려움을 겪는 가정의 수술비, 이식비, 희귀의약품 구입비 등을 지원합니다.\n\n서은광은 2027년 1월 2일과 3일 서울 올림픽공원 올림픽홀에서 단독 콘서트 'LIGHTS ON'을 열고, 16일에는 타이베이에서 팬들과 만납니다.\n\n사진 출처: 비투비컴퍼니\n\n#서은광 #Seo_Eunkwang #비투비 #BTOB #한국소아암재단 #소아암 #성탄기부 #버스킹 #LIGHTSON #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "서은광, '성탄 기부'",
+    "headline_bottom": "소아암 아이들에 기부",
+    "subline": "7월 버스킹 수익금 일부 기부",
+    "card_summary": [
+      "서은광이 소아암 아이들을 위해 기부했다.",
+      "7월 버스킹 공연 수익금 일부를 한국소아암재단에 전달했다.",
+      "후원금은 수술비·이식비 등 치료비로 쓰일 예정이다.",
+      "2027년 1월 2~3일 올림픽홀서 단독 콘서트를 연다."
+    ],
+    "title": "서은광, 7월 버스킹 수익금 한국소아암재단에 기부",
+    "body": "비투비 리더 서은광이 크리스마스를 맞아 소아암 아이들에게 온정을 전했습니다.\n\n서은광은 지난 7월 단독 야외 버스킹 콘서트로 얻은 수익금 일부를 한국소아암재단에 기부했습니다. 이번 기부는 당시 공연에서 한 약속을 지킨 것입니다.\n\n7월 26일 서울 어린이대공원 숲속 무대에서 나눔 공연 'REC : Feel Alive'가 열렸고, 관객과 팬덤 멜로디가 뜨겁게 호응했습니다.\n\n이성희 한국소아암재단 이사장은 공연과 기부에 감사를 전하며, 보내준 마음이 치료 중인 아이들에게 큰 힘이 되기를 바란다고 말했습니다.\n\n후원금은 소아암과 희귀난치성 질환 아이들의 치료비로 쓰일 예정입니다. 경제적 부담으로 치료에 어려움을 겪는 가정의 수술비, 이식비, 희귀의약품 구입비 등을 지원합니다.\n\n서은광은 2027년 1월 2일과 3일 서울 올림픽공원 올림픽홀에서 단독 콘서트 'LIGHTS ON'을 열고, 16일에는 타이베이에서 팬들과 만납니다.",
+    "hashtags": [
+      "#서은광",
+      "#Seo_Eunkwang",
+      "#비투비",
+      "#BTOB",
+      "#한국소아암재단",
+      "#소아암",
+      "#성탄기부",
+      "#버스킹",
+      "#LIGHTSON",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "서은광",
+      "Seo Eun-kwang"
+    ],
+    "person": "서은광",
+    "scene_queries": [
+      "children hospital charity donation",
+      "outdoor concert stage night Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/030/0003500725",
+    "source_title": "서은광, 7월 버스킹 약속 지킨 '성탄 기부'",
+    "issue_no": 612
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-112935-m-ch2/_src.jpg",
+    "credit": "비투비컴퍼니",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/030/0003500725",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
