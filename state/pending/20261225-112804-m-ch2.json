@@ -1,0 +1,65 @@
+{
+  "id": "20261225-112804-m-ch2",
+  "created": "2026-12-25T11:28:04.609046+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5Yo3NocT",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-112804-m-ch2/01.jpg",
+    "docs/posts/20261225-112804-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"건강하게 만날 날 기다리고 있어\"... KCM 넷째 임신\n\n가수 KCM이 네 아이의 아빠가 됩니다. KCM은 25일 자신의 SNS를 통해 가족에게 넷째가 찾아왔다는 소식을 알렸습니다.\n\n그는 아직 여러모로 조심해야 하는 시기이지만, 가족에게 찾아온 축복에 감사하며 건강하게 만날 날을 기다리고 있다고 밝혔습니다. 세 아이를 키우며 또 한 번 소중한 생명을 품어준 아내에게 말로 다 표현할 수 없을 만큼 고맙다는 마음을 전했습니다.\n\nKCM은 2012년 첫째 딸 수연 양을 낳았지만 당시 상황으로 결혼식을 올리지 못했습니다. 당시 사기를 당하는 등 경제적으로 어려움을 겪었다고 밝혔습니다.\n\n결혼식 없이 결혼 생활을 시작한 두 사람은 2021년 혼인신고를 마쳤고, 2022년 둘째 딸 서연 양, 지난해 셋째 아들 하온 군을 출산했습니다.\n\n두 사람은 15년 만인 지난 10월 결혼식을 올려 화제를 모았습니다.\n\n사진 출처: KCM SNS\n\n#KCM #케이씨엠 #넷째임신 #가수KCM #결혼식 #셋째아들 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "KCM 네 아이 아빠 된다",
+    "headline_bottom": "넷째 임신 소식",
+    "subline": "아내의 넷째 임신을 SNS로 직접 전해",
+    "card_summary": [
+      "KCM이 25일 SNS로 아내의 넷째 임신 소식을 전했다.",
+      "KCM은 아직 여러모로 조심해야 할 시기라고 밝혔다.",
+      "두 사람은 지난 10월 15년 만에 결혼식을 올렸다."
+    ],
+    "title": "\"건강하게 만날 날 기다리고 있어\"... KCM 넷째 임신",
+    "body": "가수 KCM이 네 아이의 아빠가 됩니다. KCM은 25일 자신의 SNS를 통해 가족에게 넷째가 찾아왔다는 소식을 알렸습니다.\n\n그는 아직 여러모로 조심해야 하는 시기이지만, 가족에게 찾아온 축복에 감사하며 건강하게 만날 날을 기다리고 있다고 밝혔습니다. 세 아이를 키우며 또 한 번 소중한 생명을 품어준 아내에게 말로 다 표현할 수 없을 만큼 고맙다는 마음을 전했습니다.\n\nKCM은 2012년 첫째 딸 수연 양을 낳았지만 당시 상황으로 결혼식을 올리지 못했습니다. 당시 사기를 당하는 등 경제적으로 어려움을 겪었다고 밝혔습니다.\n\n결혼식 없이 결혼 생활을 시작한 두 사람은 2021년 혼인신고를 마쳤고, 2022년 둘째 딸 서연 양, 지난해 셋째 아들 하온 군을 출산했습니다.\n\n두 사람은 15년 만인 지난 10월 결혼식을 올려 화제를 모았습니다.",
+    "hashtags": [
+      "#KCM",
+      "#케이씨엠",
+      "#넷째임신",
+      "#가수KCM",
+      "#결혼식",
+      "#셋째아들",
+      "#연예뉴스",
+      "#이데일리"
+    ],
+    "photo_queries": [
+      "케이씨엠",
+      "KCM"
+    ],
+    "person": "케이씨엠",
+    "scene_queries": [
+      "family silhouette sunset",
+      "baby shoes on wooden floor"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/018/0006430886",
+    "source_title": "KCM, 네 아이 아빠 된다 \"아내 넷째 임신 중\"",
+    "issue_no": 611
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-112804-m-ch2/_src.jpg",
+    "credit": "KCM SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/018/0006430886",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
