@@ -1,0 +1,70 @@
+{
+  "id": "20261225-113434-m-ch2",
+  "created": "2026-12-25T11:34:34.389116+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GxrMKxGx",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-113434-m-ch2/01.jpg",
+    "docs/posts/20261225-113434-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"사랑타령\"... 유스피어, 기안84 내레이션 신곡 발매\n\n걸그룹 유스피어가 25일 오후 2시 새 싱글 '사랑타령 (Narr.기안84)'을 발매합니다. 6개월 만에 내놓는 신곡입니다.\n\n이번 곡은 i-dle 리더 소연이 작곡에 참여했고, 기안84가 내레이션을 맡았습니다. 사랑받고 싶은 소녀들의 솔직한 마음을 담은 곡이며, 시즌송의 전형을 탈피했습니다.\n\n유스피어는 기안84 채널을 통해 대중적인 인지도를 얻었으며, 같은 날 진행되는 '기안가요제'에 출연합니다. 기안가요제에는 박재정, 펀치, 최유정, 주시크도 참여합니다.\n\n유스피어는 2025년 6월 데뷔한 6인조 걸그룹으로, 시안, 로아, 소이, 다온, 채나, 서유로 이뤄져 있습니다. 그룹명은 'US'(우리)와 'SPEER'(질문하다)를 합성한 것입니다.\n\n사진 출처: 앳스타일. All rights reserved.\n\n#유스피어 #USPEER #사랑타령 #기안84 #소연 #아이들 #기안가요제 #박재정 #펀치 #최유정 #주시크",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "유스피어, '사랑타령'",
+    "headline_bottom": "신곡 '사랑타령' 발매",
+    "subline": "기안84 내레이션·소연 작곡 참여",
+    "card_summary": [
+      "유스피어, 오후 2시 새 싱글 '사랑타령' 발매.",
+      "6개월 만의 신곡, i-dle 소연이 작곡 참여.",
+      "기안84가 내레이션을 맡았고, 기안가요제에 출연한다."
+    ],
+    "title": "\"사랑타령\"... 유스피어, 기안84 내레이션 신곡 발매",
+    "body": "걸그룹 유스피어가 25일 오후 2시 새 싱글 '사랑타령 (Narr.기안84)'을 발매합니다. 6개월 만에 내놓는 신곡입니다.\n\n이번 곡은 i-dle 리더 소연이 작곡에 참여했고, 기안84가 내레이션을 맡았습니다. 사랑받고 싶은 소녀들의 솔직한 마음을 담은 곡이며, 시즌송의 전형을 탈피했습니다.\n\n유스피어는 기안84 채널을 통해 대중적인 인지도를 얻었으며, 같은 날 진행되는 '기안가요제'에 출연합니다. 기안가요제에는 박재정, 펀치, 최유정, 주시크도 참여합니다.\n\n유스피어는 2025년 6월 데뷔한 6인조 걸그룹으로, 시안, 로아, 소이, 다온, 채나, 서유로 이뤄져 있습니다. 그룹명은 'US'(우리)와 'SPEER'(질문하다)를 합성한 것입니다.",
+    "hashtags": [
+      "#유스피어",
+      "#USPEER",
+      "#사랑타령",
+      "#기안84",
+      "#소연",
+      "#아이들",
+      "#기안가요제",
+      "#박재정",
+      "#펀치",
+      "#최유정",
+      "#주시크"
+    ],
+    "photo_queries": [
+      "유스피어",
+      "USPEER",
+      "기안84",
+      "Gian84"
+    ],
+    "person": "유스피어",
+    "scene_queries": [
+      "girl group stage performance",
+      "recording studio microphone"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/415/0000055272",
+    "source_title": "기안84가 밀고, 아이들 소연이 끌고…유스피어는 오늘부터 '사랑타령'",
+    "issue_no": 614
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-113434-m-ch2/_src.jpg",
+    "credit": "앳스타일. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/415/0000055272",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
