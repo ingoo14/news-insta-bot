@@ -1,0 +1,67 @@
+{
+  "id": "20261225-112901-m-ch2",
+  "created": "2026-12-25T11:29:01.149290+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T05:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FZoH0jl9",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-112901-m-ch2/01.jpg",
+    "docs/posts/20261225-112901-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"소년미부터 카리스마까지\"... 슈퍼주니어-D&E, 정규 2집 콘셉트 공개\n\n슈퍼주니어-D&E(동해, 은혁)가 유닛 데뷔 15주년을 맞아 두 번째 정규앨범 ‘THE 15/15 Part 1’의 콘셉트 포토를 최근 공식 SNS에 순차적으로 공개했습니다.\n\n첫 번째 콘셉트는 푸른 하늘과 갈대밭을 배경으로 청춘 영화의 한 장면을 연출했습니다. 해먹과 소파에 몸을 기댄 두 사람이 장난기 넘치는 표정을 보였고, 'D&E'를 새긴 유리병을 소품으로 활용했습니다.\n\n두 번째 콘셉트에서는 빈티지 트럭을 배경으로 로드트립 분위기를 담았습니다. 트럼펫과 통기타를 든 두 사람이 캐주얼한 스타일링과 자연스러운 포즈로 나란히 앉아 있습니다.\n\n세 번째 콘셉트에서는 반전을 꾀했습니다. 올블랙 슈트를 입은 두 사람이 클래식 오픈카, 체스판, 가죽 장갑을 활용해 도회적이고 묵직한 분위기를 연출했습니다.\n\n앨범은 내년 1월 4일 오후 6시 각종 온라인 음원 사이트를 통해 발매됩니다.\n\n사진 출처: 오드엔터테인먼트\n\n#슈퍼주니어D&E #SuperJunior_DE #동해 #Donghae #은혁 #Eunhyuk #THE1515Part1 #유닛데뷔15주년 #정규2집 #콘셉트포토",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "동해·은혁, '15주년'",
+    "headline_bottom": "정규 2집 콘셉트 공개",
+    "subline": "슈퍼주니어-D&E 유닛 데뷔 15주년 기념",
+    "card_summary": [
+      "슈퍼주니어-D&E가 정규 2집 콘셉트 포토를 공개했다.",
+      "소년미·빈티지·카리스마까지 세 콘셉트로 담았다.",
+      "앨범은 내년 1월 4일 오후 6시 발매 예정이다."
+    ],
+    "title": "\"소년미부터 카리스마까지\"... 슈퍼주니어-D&E, 정규 2집 콘셉트 공개",
+    "body": "슈퍼주니어-D&E(동해, 은혁)가 유닛 데뷔 15주년을 맞아 두 번째 정규앨범 ‘THE 15/15 Part 1’의 콘셉트 포토를 최근 공식 SNS에 순차적으로 공개했습니다.\n\n첫 번째 콘셉트는 푸른 하늘과 갈대밭을 배경으로 청춘 영화의 한 장면을 연출했습니다. 해먹과 소파에 몸을 기댄 두 사람이 장난기 넘치는 표정을 보였고, 'D&E'를 새긴 유리병을 소품으로 활용했습니다.\n\n두 번째 콘셉트에서는 빈티지 트럭을 배경으로 로드트립 분위기를 담았습니다. 트럼펫과 통기타를 든 두 사람이 캐주얼한 스타일링과 자연스러운 포즈로 나란히 앉아 있습니다.\n\n세 번째 콘셉트에서는 반전을 꾀했습니다. 올블랙 슈트를 입은 두 사람이 클래식 오픈카, 체스판, 가죽 장갑을 활용해 도회적이고 묵직한 분위기를 연출했습니다.\n\n앨범은 내년 1월 4일 오후 6시 각종 온라인 음원 사이트를 통해 발매됩니다.",
+    "hashtags": [
+      "#슈퍼주니어D&E",
+      "#SuperJunior_DE",
+      "#동해",
+      "#Donghae",
+      "#은혁",
+      "#Eunhyuk",
+      "#THE1515Part1",
+      "#유닛데뷔15주년",
+      "#정규2집",
+      "#콘셉트포토"
+    ],
+    "photo_queries": [
+      "슈퍼주니어-D&E",
+      "Super Junior-D&E"
+    ],
+    "person": "슈퍼주니어-D&E",
+    "scene_queries": [
+      "vintage truck countryside road trip",
+      "classic convertible car black suit"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/468/0001289888",
+    "source_title": "데뷔 15주년에도 여전한 소년미…슈퍼주니어-D&E, 정규 2집 콘셉트 포토 공개",
+    "issue_no": 611
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-112901-m-ch2/_src.jpg",
+    "credit": "오드엔터테인먼트",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/468/0001289888",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
