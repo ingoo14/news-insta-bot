@@ -1,0 +1,70 @@
+{
+  "id": "20261225-113804-m-ch2",
+  "created": "2026-12-25T11:38:04.437569+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5ECmqAVs",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-113804-m-ch2/01.jpg",
+    "docs/posts/20261225-113804-m-ch2/02.jpg"
+  ],
+  "caption": "📌 호시, 크리스마스에 신곡 ‘TTEOKBOKKI’ 깜짝 공개\n\n세븐틴 호시가 크리스마스를 맞아 팬들에게 신곡 ‘TTEOKBOKKI’를 선물합니다. 이 곡은 25일 오후 6시에 깜짝 공개됩니다.\n\n이 곡은 좋아하는 상대에게 느끼는 이끌림을 매콤달콤한 떡볶이에 빗댄 노래입니다. 한 번 맛보면 자꾸 생각나는 떡볶이처럼 상대에게 점차 빠져드는 마음을 재치 있게 표현했습니다. 호시는 지난해 8월에 이 곡의 녹음을 마쳤습니다.\n\n호시는 신곡의 작사와 작곡에도 직접 참여했습니다. 빈티지한 질감의 사운드와 몽환적인 편곡이 어우러져 있습니다.\n\n호시는 2021년 믹스테이프 ‘Spider’를 시작으로 다양한 장르의 솔로곡을 발표해 왔습니다. 지난 10월에는 R&B 기반의 팝 곡 ‘BOYFRIEND’를 공개했고, 이 곡은 페루와 필리핀 아이튠즈 ‘톱 송’ 차트 1위에 올랐습니다.\n\n호시가 속한 세븐틴은 앨범, 공연, 뉴미디어 등 다양한 분야에서 활약을 이어가고 있습니다.\n\n사진 출처: 스포츠동아. All rights reserved.\n\n#호시 #Hoshi #세븐틴 #SEVENTEEN #TTEOKBOKKI #BOYFRIEND #떡볶이 #크리스마스신곡 #신곡 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "호시, 크리스마스 신곡",
+    "headline_bottom": "25일 오후 6시 공개",
+    "subline": "팬들을 위한 크리스마스 음악 선물",
+    "card_summary": [
+      "세븐틴 호시가 신곡 ‘TTEOKBOKKI’를 공개한다.",
+      "25일 오후 6시 깜짝 공개될 예정이다.",
+      "좋아하는 상대에게 느끼는 이끌림을 떡볶이에 빗댄 곡이다.",
+      "호시가 작사·작곡에 직접 참여했다."
+    ],
+    "title": "호시, 크리스마스에 신곡 ‘TTEOKBOKKI’ 깜짝 공개",
+    "body": "세븐틴 호시가 크리스마스를 맞아 팬들에게 신곡 ‘TTEOKBOKKI’를 선물합니다. 이 곡은 25일 오후 6시에 깜짝 공개됩니다.\n\n이 곡은 좋아하는 상대에게 느끼는 이끌림을 매콤달콤한 떡볶이에 빗댄 노래입니다. 한 번 맛보면 자꾸 생각나는 떡볶이처럼 상대에게 점차 빠져드는 마음을 재치 있게 표현했습니다. 호시는 지난해 8월에 이 곡의 녹음을 마쳤습니다.\n\n호시는 신곡의 작사와 작곡에도 직접 참여했습니다. 빈티지한 질감의 사운드와 몽환적인 편곡이 어우러져 있습니다.\n\n호시는 2021년 믹스테이프 ‘Spider’를 시작으로 다양한 장르의 솔로곡을 발표해 왔습니다. 지난 10월에는 R&B 기반의 팝 곡 ‘BOYFRIEND’를 공개했고, 이 곡은 페루와 필리핀 아이튠즈 ‘톱 송’ 차트 1위에 올랐습니다.\n\n호시가 속한 세븐틴은 앨범, 공연, 뉴미디어 등 다양한 분야에서 활약을 이어가고 있습니다.",
+    "hashtags": [
+      "#호시",
+      "#Hoshi",
+      "#세븐틴",
+      "#SEVENTEEN",
+      "#TTEOKBOKKI",
+      "#BOYFRIEND",
+      "#떡볶이",
+      "#크리스마스신곡",
+      "#신곡",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "호시",
+      "Hoshi",
+      "세븐틴",
+      "SEVENTEEN"
+    ],
+    "person": "호시",
+    "scene_queries": [
+      "Christmas lights Seoul night",
+      "vintage microphone recording studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/382/0001312484",
+    "source_title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
+    "issue_no": 615
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-113804-m-ch2/_src.jpg",
+    "credit": "스포츠동아. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/382/0001312484",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
