@@ -1,0 +1,64 @@
+{
+  "id": "20261225-092928-m-ch3",
+  "created": "2026-12-25T09:29:28.584904+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-25T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GjytHnFD",
+  "force": false,
+  "images": [
+    "docs/posts/20261225-092928-m-ch3/01.jpg",
+    "docs/posts/20261225-092928-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"영하 16도\"... 크리스마스 연휴 한파\n\n크리스마스 연휴 전국에 매서운 한파가 찾아온다.\n\n기상청에 따르면 크리스마스인 25일 오후부터 북쪽에서 찬 공기가 내려오면서 기온이 급격히 떨어진다.\n\n충청권과 전라권, 제주를 중심으로는 많은 눈도 예보됐다.\n\n사진 출처: 서울경제. All rights reserved.\n\n#크리스마스 #크리스마스연휴 #한파 #대설 #날씨 #기상청 #충청 #전라 #제주",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "날씨",
+    "headline_top": "크리스마스 연휴 '한파'",
+    "headline_bottom": "충청·호남 대설 예보",
+    "subline": "기온 급강하, 충청·전라·제주 많은 눈",
+    "card_summary": [
+      "크리스마스 연휴 전국에 매서운 한파가 찾아온다.",
+      "충청권·전라권·제주를 중심으로 많은 눈이 예보됐다.",
+      "25일 오후부터 북쪽 찬 공기가 내려와 기온이 떨어진다."
+    ],
+    "title": "\"영하 16도\"... 크리스마스 연휴 한파",
+    "body": "크리스마스 연휴 전국에 매서운 한파가 찾아온다.\n\n기상청에 따르면 크리스마스인 25일 오후부터 북쪽에서 찬 공기가 내려오면서 기온이 급격히 떨어진다.\n\n충청권과 전라권, 제주를 중심으로는 많은 눈도 예보됐다.",
+    "hashtags": [
+      "#크리스마스",
+      "#크리스마스연휴",
+      "#한파",
+      "#대설",
+      "#날씨",
+      "#기상청",
+      "#충청",
+      "#전라",
+      "#제주",
+      "#서울경제"
+    ],
+    "photo_queries": [],
+    "person": "",
+    "scene_queries": [
+      "winter snowfall Korea city",
+      "cold winter street Seoul"
+    ],
+    "fact_checked": true,
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004696511",
+    "source_title": "‘영하 16도’ 한파 크리스마스 연휴…충청·호남엔 대설",
+    "issue_no": 609
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261225-092928-m-ch3/_src.jpg",
+    "credit": "서울경제. All rights reserved.",
+    "license": "",
+    "page": "https://n.news.naver.com/mnews/article/011/0004696511",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
