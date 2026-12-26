@@ -1,0 +1,67 @@
+{
+  "id": "20261226-133050-m-ch3",
+  "created": "2026-12-26T13:30:50.086688+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-26T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5CC5U3fw",
+  "force": false,
+  "images": [
+    "docs/posts/20261226-133050-m-ch3/01.jpg",
+    "docs/posts/20261226-133050-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"너는 소중해\"... 조권, 크리스마스 일상 공개\n\n그룹 2AM 멤버 조권이 25일 자신의 SNS에 크리스마스 일상을 담은 사진 여러 장을 올렸습니다. 짧은 인사말도 함께 남겼습니다.\n\n공개된 사진에는 조권이 구용규를 비롯한 지인 2명과 함께 크리스마스를 보내는 모습이 담겼습니다. 네 사람은 나란히 모여 사진을 찍었습니다.\n\n별마당 도서관을 찾아 여유로운 시간을 보낸 모습도 공개했습니다. 조권과 구용규 씨는 나란히 카메라를 바라보며 다정한 포즈를 취했습니다.\n\n마지막 사진에는 \"너는 소중해\"라는 문구가 적힌 과자 사진도 올라왔습니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#조권 #JoKwon #2AM #투에이엠 #크리스마스 #크리스마스일상 #별마당도서관 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "조권, ‘너는 소중해’",
+    "headline_bottom": "크리스마스 일상 공개",
+    "subline": "지인들과 보낸 크리스마스 사진 공유",
+    "card_summary": [
+      "조권이 25일 자신의 SNS에 사진 여러 장을 올렸다.",
+      "구용규 등 지인 2명과 함께한 크리스마스 모습이 담겼다.",
+      "별마당 도서관을 찾은 사진도 함께 공개됐다."
+    ],
+    "title": "\"너는 소중해\"... 조권, 크리스마스 일상 공개",
+    "body": "그룹 2AM 멤버 조권이 25일 자신의 SNS에 크리스마스 일상을 담은 사진 여러 장을 올렸습니다. 짧은 인사말도 함께 남겼습니다.\n\n공개된 사진에는 조권이 구용규를 비롯한 지인 2명과 함께 크리스마스를 보내는 모습이 담겼습니다. 네 사람은 나란히 모여 사진을 찍었습니다.\n\n별마당 도서관을 찾아 여유로운 시간을 보낸 모습도 공개했습니다. 조권과 구용규 씨는 나란히 카메라를 바라보며 다정한 포즈를 취했습니다.\n\n마지막 사진에는 \"너는 소중해\"라는 문구가 적힌 과자 사진도 올라왔습니다.",
+    "hashtags": [
+      "#조권",
+      "#JoKwon",
+      "#2AM",
+      "#투에이엠",
+      "#크리스마스",
+      "#크리스마스일상",
+      "#별마당도서관",
+      "#연예뉴스",
+      "#스포츠조선"
+    ],
+    "photo_queries": [
+      "조권",
+      "Jo Kwon",
+      "2AM"
+    ],
+    "person": "조권",
+    "scene_queries": [
+      "Seoul bookstore library interior",
+      "Christmas decoration city night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/076/0004478358",
+    "source_title": "조권, '양성애자' 구용규와 크리스마스도 함께 \"너는 소중해\"",
+    "issue_no": 617
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261226-133050-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/076/0004478358",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
