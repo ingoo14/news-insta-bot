@@ -1,0 +1,70 @@
+{
+  "id": "20261226-133017-m-ch3",
+  "created": "2026-12-26T13:30:17.766443+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-26T05:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5fdmszt4",
+  "force": false,
+  "images": [
+    "docs/posts/20261226-133017-m-ch3/01.jpg",
+    "docs/posts/20261226-133017-m-ch3/02.jpg"
+  ],
+  "caption": "📌 김자연, 결혼 후 첫 크리스마스 근황 전해\n\n슈퍼모델 출신 김자연이 손영권 삼성전자 고문과 결혼 후 처음 맞은 크리스마스 소식을 전했습니다.\n\n김자연은 25일 자신의 SNS를 통해 감사한 마음으로 맞이한 크리스마스라고 밝히며, 여러분에게도 평화와 사랑이 가득하기를 바란다고 인사했습니다.\n\n함께 공개한 사진에는 결혼식 피로연에서 손 고문과 손을 맞잡고 춤추는 모습이 담겼습니다. 꽃 자수 드레스를 입은 김자연은 화이트 재킷 차림의 남편과 함께했습니다.\n\n김자연은 지난 11월 손 고문과의 결혼 소식을 직접 알린 바 있습니다. 두 사람은 2년 전 미국 매사추세츠공과대(MIT) 대학원 동문으로 인연을 맺었고, 올해 초 연인으로 발전한 것으로 전해졌습니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#김자연 #손영권 #삼성전자 #크리스마스 #메리크리스마스 #결혼 #슈퍼모델 #연예뉴스 #KimJayeon #Christmas",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "김자연, '첫 크리스마스'",
+    "headline_bottom": "결혼 후 맞은 연말",
+    "subline": "남편과 함께 맞은 첫 크리스마스 인사",
+    "card_summary": [
+      "김자연이 결혼 후 처음 맞은 크리스마스 소식을 전했다.",
+      "25일 자신의 SNS에 감사와 평화의 인사를 남겼다.",
+      "결혼식 피로연에서 손 고문과 춤추는 사진을 공개했다.",
+      "김자연은 지난 11월 손 고문과의 결혼 소식을 알렸다."
+    ],
+    "title": "김자연, 결혼 후 첫 크리스마스 근황 전해",
+    "body": "슈퍼모델 출신 김자연이 손영권 삼성전자 고문과 결혼 후 처음 맞은 크리스마스 소식을 전했습니다.\n\n김자연은 25일 자신의 SNS를 통해 감사한 마음으로 맞이한 크리스마스라고 밝히며, 여러분에게도 평화와 사랑이 가득하기를 바란다고 인사했습니다.\n\n함께 공개한 사진에는 결혼식 피로연에서 손 고문과 손을 맞잡고 춤추는 모습이 담겼습니다. 꽃 자수 드레스를 입은 김자연은 화이트 재킷 차림의 남편과 함께했습니다.\n\n김자연은 지난 11월 손 고문과의 결혼 소식을 직접 알린 바 있습니다. 두 사람은 2년 전 미국 매사추세츠공과대(MIT) 대학원 동문으로 인연을 맺었고, 올해 초 연인으로 발전한 것으로 전해졌습니다.",
+    "hashtags": [
+      "#김자연",
+      "#손영권",
+      "#삼성전자",
+      "#크리스마스",
+      "#메리크리스마스",
+      "#결혼",
+      "#슈퍼모델",
+      "#연예뉴스",
+      "#KimJayeon",
+      "#Christmas"
+    ],
+    "photo_queries": [
+      "김자연",
+      "Kim Ja-yeon",
+      "손영권",
+      "Son Young-kwon"
+    ],
+    "person": "김자연",
+    "scene_queries": [
+      "Christmas celebration Seoul",
+      "wedding reception dance couple"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/076/0004478178",
+    "source_title": "'45세' 모델 김자연, '70세' ♥삼성전자 고문과 결혼 후 첫 크리스마스 \"감사해\"",
+    "issue_no": 616
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261226-133017-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/076/0004478178",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
