@@ -1,0 +1,66 @@
+{
+  "id": "20261226-133118-m-ch3",
+  "created": "2026-12-26T13:31:18.995988+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-26T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FhuW41rr",
+  "force": false,
+  "images": [
+    "docs/posts/20261226-133118-m-ch3/01.jpg",
+    "docs/posts/20261226-133118-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"드디어 한국\"… 정백연, 28일 김포공항 입국\n\n중국배우 정백연이 28일 월요일 오후 김포국제공항을 통해 입국합니다.\n\n이번 내한은 패션 매거진 화보 촬영 때문입니다. 정백연의 항공편 소식이 팬들 사이에서 빠르게 퍼졌고, 마중 이벤트도 준비 중인 것으로 알려졌습니다.\n\n정백연은 넷플릭스 드라마 '조춘청랑'에서 주연을 맡아 중화권과 한국에서 큰 인기를 얻었습니다. 2026년 공개된 24부작 드라마에서 직장 내 사랑을 하는 롼녠 역을 맡아 여성 시청자들의 지지를 받고 있습니다.\n\n1989년생인 정백연은 오디션 프로그램 우승 후 아이돌 그룹으로 데뷔했습니다. 이후 솔로 가수로 전향했고, 연기 활동도 병행해 왔습니다. 2018년 영화 '먼 훗날 우리'로 주목받았습니다.\n\n사진 출처: 앳스타일. All rights reserved.\n\n#정백연 #징보란 #井柏然 #조춘천랑 #넷플릭스 #김포국제공항 #패션화보 #중국배우 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "정백연, 내한 확정",
+    "headline_bottom": "28일 김포공항 입국",
+    "subline": "패션 화보 촬영 위해 28일 입국",
+    "card_summary": [
+      "정백연이 28일 월요일 김포국제공항으로 입국한다.",
+      "패션 매거진 화보 촬영이 이번 내한의 목적이다.",
+      "넷플릭스 드라마 '조춘청랑' 주연으로 인기를 얻었다."
+    ],
+    "title": "\"드디어 한국\"… 정백연, 28일 김포공항 입국",
+    "body": "중국배우 정백연이 28일 월요일 오후 김포국제공항을 통해 입국합니다.\n\n이번 내한은 패션 매거진 화보 촬영 때문입니다. 정백연의 항공편 소식이 팬들 사이에서 빠르게 퍼졌고, 마중 이벤트도 준비 중인 것으로 알려졌습니다.\n\n정백연은 넷플릭스 드라마 '조춘청랑'에서 주연을 맡아 중화권과 한국에서 큰 인기를 얻었습니다. 2026년 공개된 24부작 드라마에서 직장 내 사랑을 하는 롼녠 역을 맡아 여성 시청자들의 지지를 받고 있습니다.\n\n1989년생인 정백연은 오디션 프로그램 우승 후 아이돌 그룹으로 데뷔했습니다. 이후 솔로 가수로 전향했고, 연기 활동도 병행해 왔습니다. 2018년 영화 '먼 훗날 우리'로 주목받았습니다.",
+    "hashtags": [
+      "#정백연",
+      "#징보란",
+      "#井柏然",
+      "#조춘천랑",
+      "#넷플릭스",
+      "#김포국제공항",
+      "#패션화보",
+      "#중국배우",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "정백연",
+      "井柏然"
+    ],
+    "person": "정백연",
+    "scene_queries": [
+      "Gimpo International Airport arrival",
+      "fashion magazine photo shoot studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/415/0000055293",
+    "source_title": "[단독] 정백연, 드디어 한국 온다…28일 김포공항 입국 확정",
+    "issue_no": 617
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261226-133118-m-ch3/_src.jpg",
+    "credit": "앳스타일. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/415/0000055293",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
