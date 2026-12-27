@@ -1,0 +1,67 @@
+{
+  "id": "20261227-135026-m-ch3",
+  "created": "2026-12-27T13:50:26.261494+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/x2YRIu0I",
+  "force": false,
+  "images": [
+    "docs/posts/20261227-135026-m-ch3/01.jpg",
+    "docs/posts/20261227-135026-m-ch3/02.jpg"
+  ],
+  "caption": "📌 보아, 18년 만에 SBS 가요대전 무대\n\n보아가 지난 24일 2026 SBS 가요대전에 출연했습니다. 18년 만의 출연입니다.\n\n이날 보아는 ‘베터’와 ‘크레이저’를 연달아 선보였습니다.\n\n공연의 마지막은 후배 가수들과 함께한 대표곡 ‘No.1’이었습니다. 2002년 발표한 이 곡은 당시 10대였던 보아를 가요계 정상에 올려놓은 노래입니다. 발표 24년이 지난 뒤에도 보아는 같은 곡에 맞춰 춤을 추고 노래했습니다.\n\n보아는 지난해 말 SM엔터테인먼트를 떠난 뒤, 올해 1인 기획사 ‘베이팔 엔터테인먼트’를 직접 설립해 독자적인 활동에 나섰습니다.\n\n2000년 데뷔한 보아는 올해로 데뷔 26년 차를 맞았습니다.\n\n사진 출처: SNS]\n\n#보아 #BoA #SBS가요대전 #2026SBS가요대전 #No1 #베터 #크레이저 #베이팔엔터테인먼트 #가요계 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "보아, '가요대전' 무대",
+    "headline_bottom": "18년 만의 SBS 출연",
+    "subline": "SBS 가요대전서 ‘No.1’ 무대",
+    "card_summary": [
+      "보아가 24일 2026 SBS 가요대전에 출연했다.",
+      "18년 만의 출연으로 ‘베터’와 ‘크레이저’를 선보였다.",
+      "후배 가수들과 ‘No.1’ 무대로 공연을 마무리했다."
+    ],
+    "title": "보아, 18년 만에 SBS 가요대전 무대",
+    "body": "보아가 지난 24일 2026 SBS 가요대전에 출연했습니다. 18년 만의 출연입니다.\n\n이날 보아는 ‘베터’와 ‘크레이저’를 연달아 선보였습니다.\n\n공연의 마지막은 후배 가수들과 함께한 대표곡 ‘No.1’이었습니다. 2002년 발표한 이 곡은 당시 10대였던 보아를 가요계 정상에 올려놓은 노래입니다. 발표 24년이 지난 뒤에도 보아는 같은 곡에 맞춰 춤을 추고 노래했습니다.\n\n보아는 지난해 말 SM엔터테인먼트를 떠난 뒤, 올해 1인 기획사 ‘베이팔 엔터테인먼트’를 직접 설립해 독자적인 활동에 나섰습니다.\n\n2000년 데뷔한 보아는 올해로 데뷔 26년 차를 맞았습니다.",
+    "hashtags": [
+      "#보아",
+      "#BoA",
+      "#SBS가요대전",
+      "#2026SBS가요대전",
+      "#No1",
+      "#베터",
+      "#크레이저",
+      "#베이팔엔터테인먼트",
+      "#가요계",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "보아",
+      "BoA"
+    ],
+    "person": "보아",
+    "scene_queries": [
+      "SBS stage performance concert lights",
+      "K-pop music festival stage"
+    ],
+    "fact_checked": true,
+    "press": "헤럴드뮤즈",
+    "url": "https://m.entertain.naver.com/home/article/112/0003816455",
+    "source_title": "‘자연 미인’이라더니…“너도 고쳤나?” 성형 논란 일파만파 번지는 ‘보아’",
+    "issue_no": 626
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261227-135026-m-ch3/_src.jpg",
+    "credit": "SNS]",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/112/0003816455",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
