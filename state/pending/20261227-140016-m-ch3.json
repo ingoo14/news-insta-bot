@@ -1,0 +1,70 @@
+{
+  "id": "20261227-140016-m-ch3",
+  "created": "2026-12-27T14:00:16.927226+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-27T10:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/54KsVvg0",
+  "force": false,
+  "images": [
+    "docs/posts/20261227-140016-m-ch3/01.jpg",
+    "docs/posts/20261227-140016-m-ch3/02.jpg"
+  ],
+  "caption": "📌 ‘각성’서 김예진 역 맡는 류다인\n\n배우 류다인이 SBS 새 금토드라마 ‘각성’으로 시청자를 만난다. 이 작품은 2027년 1월 15일 첫 방송될 예정이다.\n\n류다인은 극 중 종합병원 원장의 딸이자 성령고등학교 3학년 학생 김예진 역을 맡는다.\n\n류다인은 2023년 tvN 드라마 ‘일타 스캔들’에서 이채민과 같은 반 친구 역으로 호흡을 맞췄다. 당시 류다인은 장단지 역을 연기했다.\n\n한편 이채민은 정지인 PD의 신작 ‘드라마틱 체인지’ 출연 제안을 받고 긍정적으로 검토 중인 것으로 알려졌다.\n\n사진 출처: 속 유리창에 한 남성의 모습이 포착돼 관심이 쏠리고 있\n\n#류다인 #RyuDaIn #이채민 #LeeChaeMin #각성 #SBS #금토드라마 #일타스캔들 #드라마틱체인지 #정지인PD",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "류다인, ‘각성’ 출연",
+    "headline_bottom": "1월 15일 첫 방송",
+    "subline": "SBS 금토드라마 ‘각성’ 김예진 역",
+    "card_summary": [
+      "류다인이 SBS 새 금토드라마 ‘각성’에 출연한다.",
+      "2027년 1월 15일 첫 방송될 예정이다.",
+      "극 중 종합병원 원장의 딸 김예진 역을 맡는다.",
+      "이채민은 정지인 PD 신작 출연을 검토 중으로 알려졌다."
+    ],
+    "title": "‘각성’서 김예진 역 맡는 류다인",
+    "body": "배우 류다인이 SBS 새 금토드라마 ‘각성’으로 시청자를 만난다. 이 작품은 2027년 1월 15일 첫 방송될 예정이다.\n\n류다인은 극 중 종합병원 원장의 딸이자 성령고등학교 3학년 학생 김예진 역을 맡는다.\n\n류다인은 2023년 tvN 드라마 ‘일타 스캔들’에서 이채민과 같은 반 친구 역으로 호흡을 맞췄다. 당시 류다인은 장단지 역을 연기했다.\n\n한편 이채민은 정지인 PD의 신작 ‘드라마틱 체인지’ 출연 제안을 받고 긍정적으로 검토 중인 것으로 알려졌다.",
+    "hashtags": [
+      "#류다인",
+      "#RyuDaIn",
+      "#이채민",
+      "#LeeChaeMin",
+      "#각성",
+      "#SBS",
+      "#금토드라마",
+      "#일타스캔들",
+      "#드라마틱체인지",
+      "#정지인PD"
+    ],
+    "photo_queries": [
+      "류다인",
+      "Ryu Da In",
+      "이채민",
+      "Lee Chae Min"
+    ],
+    "person": "류다인",
+    "scene_queries": [
+      "Seoul hospital building exterior",
+      "Korean drama set night city"
+    ],
+    "fact_checked": true,
+    "press": "텐아시아",
+    "url": "https://m.entertain.naver.com/now/article/312/0000790599",
+    "source_title": "'♥이채민' 류다인, 럽스타 의혹에 사진 삭제했다…공개 열애 3년 차인데",
+    "issue_no": 630
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261227-140016-m-ch3/_src.jpg",
+    "credit": "속 유리창에 한 남성의 모습이 포착돼 관심이 쏠리고 있",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/312/0000790599",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
