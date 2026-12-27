@@ -1,0 +1,68 @@
+{
+  "id": "20261227-133014-m-ch2",
+  "created": "2026-12-27T13:30:14.746668+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-27T09:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5RAbc4U7",
+  "force": false,
+  "images": [
+    "docs/posts/20261227-133014-m-ch2/01.jpg",
+    "docs/posts/20261227-133014-m-ch2/02.jpg"
+  ],
+  "caption": "📌 '해리 포터' 영국 공개 첫날 270만 명 시청\n\nHBO 시리즈 '해리 포터와 마법사의 돌'이 영국에서 공개 첫날 270만 명의 시청자를 기록했습니다. 연예 전문매체 데드라인은 현지시간 26일 BBC 시청률 집계를 인용해 이같이 보도했습니다.\n\n이는 HBO 시리즈 기준으로 2019년 5월 '왕좌의 게임' 최종회(320만 명) 이후 약 7년여 만의 최고 기록입니다. '왕좌의 게임'은 스카이 채널에서 독점 방영됐고, 이번 작품은 OTT 서비스 HBO 맥스에서만 공개됐습니다.\n\nBBC에 따르면 크리스마스 당일 영국에서 가장 많이 본 프로그램은 찰스 3세 국왕의 연례 대국민 크리스마스 연설(510만 명)이었습니다. '해리 포터와 마법사의 돌'은 이날 시청 순위 8위에 올랐습니다.\n\n크리스마스 당일 시청률 상위 10위에 BBC1·ITV 방영작이 아닌 프로그램이 든 것도, OTT 독점작이 든 것도 이번이 처음입니다.\n\n'해리 포터'는 조앤 캐슬린 롤링이 쓴 아동 소설로, 1997년 1권을 시작으로 총 7권이 출간돼 전 세계에서 6억 부 이상 팔린 베스트셀러입니다.\n\n사진 출처: 연합뉴스TV. All rights reserved.\n\n#해리포터 #해리포터와마법사의돌 #HBO시리즈 #HBO #HBOMax #조앤캐슬린롤링 #JKRowling #HarryPotter #왕좌의게임 #영국드라마",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "HBO 시리즈 '해리포터'",
+    "headline_bottom": "英 270만 명 시청",
+    "subline": "HBO 시리즈 공개 첫날 기록",
+    "card_summary": [
+      "영국서 공개 첫날 시청자 270만 명 기록",
+      "HBO 시리즈 기준 약 7년 만의 최고 기록",
+      "OTT HBO 맥스 독점 공개작이다",
+      "크리스마스 당일 시청 순위 8위에 올랐다"
+    ],
+    "title": "'해리 포터' 영국 공개 첫날 270만 명 시청",
+    "body": "HBO 시리즈 '해리 포터와 마법사의 돌'이 영국에서 공개 첫날 270만 명의 시청자를 기록했습니다. 연예 전문매체 데드라인은 현지시간 26일 BBC 시청률 집계를 인용해 이같이 보도했습니다.\n\n이는 HBO 시리즈 기준으로 2019년 5월 '왕좌의 게임' 최종회(320만 명) 이후 약 7년여 만의 최고 기록입니다. '왕좌의 게임'은 스카이 채널에서 독점 방영됐고, 이번 작품은 OTT 서비스 HBO 맥스에서만 공개됐습니다.\n\nBBC에 따르면 크리스마스 당일 영국에서 가장 많이 본 프로그램은 찰스 3세 국왕의 연례 대국민 크리스마스 연설(510만 명)이었습니다. '해리 포터와 마법사의 돌'은 이날 시청 순위 8위에 올랐습니다.\n\n크리스마스 당일 시청률 상위 10위에 BBC1·ITV 방영작이 아닌 프로그램이 든 것도, OTT 독점작이 든 것도 이번이 처음입니다.\n\n'해리 포터'는 조앤 캐슬린 롤링이 쓴 아동 소설로, 1997년 1권을 시작으로 총 7권이 출간돼 전 세계에서 6억 부 이상 팔린 베스트셀러입니다.",
+    "hashtags": [
+      "#해리포터",
+      "#해리포터와마법사의돌",
+      "#HBO시리즈",
+      "#HBO",
+      "#HBOMax",
+      "#조앤캐슬린롤링",
+      "#JKRowling",
+      "#HarryPotter",
+      "#왕좌의게임",
+      "#영국드라마"
+    ],
+    "photo_queries": [
+      "조앤 캐슬린 롤링",
+      "J.K. Rowling"
+    ],
+    "person": "조앤 캐슬린 롤링",
+    "scene_queries": [
+      "Harry Potter castle movie set",
+      "UK family watching TV at night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/422/0000940069",
+    "source_title": "드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록",
+    "issue_no": 625
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261227-133014-m-ch2/_src.jpg",
+    "credit": "연합뉴스TV. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/422/0000940069",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
