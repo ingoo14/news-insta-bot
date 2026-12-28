@@ -1,0 +1,70 @@
+{
+  "id": "20261228-112808-m-ch2",
+  "created": "2026-12-28T11:28:08.249712+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-28T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/IIDaD3kZ",
+  "force": false,
+  "images": [
+    "docs/posts/20261228-112808-m-ch2/01.jpg",
+    "docs/posts/20261228-112808-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"더 건강해질 수 있는 시간\"... 더보이즈 영훈 입대 소식\n\n그룹 더보이즈의 영훈이 내년 2월 입대한다는 소식을 직접 전했습니다.\n\n영훈은 27일 서울 송파구 올림픽공원 KSPO돔에서 열린 더보이즈 단독 콘서트 '제너레이션 Ⅲ'(ZENERATION Ⅲ) 마지막 날 공연에서 이 같은 소식을 알렸습니다. 콘서트 전날 리허설 때 영장이 나왔고, 2월 중순에 입대한다고 밝혔습니다.\n\n영훈은 지난 9월 전역한 맏형 상연에 이어 팀에서 두 번째로 병역 의무를 이행하게 됐습니다. 누구나 가는 것이고 당연한 일이라며, 더 건강해질 수 있는 시간이라고 생각하니 너무 걱정하지 말라고 전했습니다.\n\n그는 자신의 새로운 이야기와 멤버 개개인의 이야기도 계속 펼쳐질 것이라고 덧붙였습니다. 영훈은 2017년 더보이즈로 데뷔해 '더 스틸러', '스릴 라이드', '매버릭' 등의 곡으로 활동했습니다.\n\n사진 출처: 재판매 및 DB 금지]\n\n#더보이즈 #THEBOYZ #영훈 #Younghoon #입대 #제너레이션 #ZENERATION #올림픽공원 #KSPO돔 #더스틸러",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "더보이즈 영훈, 입대 소식",
+    "headline_bottom": "내년 2월 입대",
+    "subline": "단독 콘서트 마지막 날 직접 전해",
+    "card_summary": [
+      "더보이즈 영훈이 내년 2월 입대한다.",
+      "27일 단독 콘서트 마지막 날 공연에서 직접 알렸다.",
+      "영훈은 2월 중순에 입대하며, 팀에서 두 번째로 병역 의무를 이행하게 됐다.",
+      "영훈은 2017년 더보이즈로 데뷔해 활동했다."
+    ],
+    "title": "\"더 건강해질 수 있는 시간\"... 더보이즈 영훈 입대 소식",
+    "body": "그룹 더보이즈의 영훈이 내년 2월 입대한다는 소식을 직접 전했습니다.\n\n영훈은 27일 서울 송파구 올림픽공원 KSPO돔에서 열린 더보이즈 단독 콘서트 '제너레이션 Ⅲ'(ZENERATION Ⅲ) 마지막 날 공연에서 이 같은 소식을 알렸습니다. 콘서트 전날 리허설 때 영장이 나왔고, 2월 중순에 입대한다고 밝혔습니다.\n\n영훈은 지난 9월 전역한 맏형 상연에 이어 팀에서 두 번째로 병역 의무를 이행하게 됐습니다. 누구나 가는 것이고 당연한 일이라며, 더 건강해질 수 있는 시간이라고 생각하니 너무 걱정하지 말라고 전했습니다.\n\n그는 자신의 새로운 이야기와 멤버 개개인의 이야기도 계속 펼쳐질 것이라고 덧붙였습니다. 영훈은 2017년 더보이즈로 데뷔해 '더 스틸러', '스릴 라이드', '매버릭' 등의 곡으로 활동했습니다.",
+    "hashtags": [
+      "#더보이즈",
+      "#THEBOYZ",
+      "#영훈",
+      "#Younghoon",
+      "#입대",
+      "#제너레이션",
+      "#ZENERATION",
+      "#올림픽공원",
+      "#KSPO돔",
+      "#더스틸러"
+    ],
+    "photo_queries": [
+      "영훈",
+      "Younghoon",
+      "더보이즈",
+      "THE BOYZ"
+    ],
+    "person": "영훈",
+    "scene_queries": [
+      "KSPO Dome Olympic Park Seoul",
+      "concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "연합뉴스",
+    "url": "https://m.entertain.naver.com/now/article/001/0016522982",
+    "source_title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
+    "issue_no": 633
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261228-112808-m-ch2/_src.jpg",
+    "credit": "재판매 및 DB 금지]",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/001/0016522982",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
