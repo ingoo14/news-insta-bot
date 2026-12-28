@@ -1,0 +1,70 @@
+{
+  "id": "20261228-113313-m-ch2",
+  "created": "2026-12-28T11:33:13.176778+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-28T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/Fjm0muwU",
+  "force": false,
+  "images": [
+    "docs/posts/20261228-113313-m-ch2/01.jpg",
+    "docs/posts/20261228-113313-m-ch2/02.jpg"
+  ],
+  "caption": "📌 에이티즈, 내년 5월 도쿄 돔 입성 확정\n\n에이티즈가 내년 5월 일본 도쿄 돔에 입성합니다. 월드투어 '제로 투 올'의 현지 공연이 확정됐습니다.\n\n산은 지난 27일 팬 소통 플랫폼 '프롬'을 통해 최근 제기된 열애설을 부인했습니다. 관련 질문에는 '아니야, 걱정마'라고 답했습니다. 그는 앞으로 해당 열애설과 관련해 직접 말할 일은 없었으면 좋겠다며, 회사가 잘 대처하길 바란다고 덧붙였습니다.\n\nKQ엔터테인먼트는 28일 허위사실의 지속적인 생성과 유포로 아티스트의 명예와 인격권이 심각하게 침해되고 있다고 우려했습니다. 최초 작성·게시 행위뿐 아니라 유포 행위에 대해서도 법적 책임을 묻겠다고 밝혔습니다.\n\n\n#에이티즈 #ATEEZ #산 #SAN #에이티즈도쿄돔 #도쿄돔 #TokyoDome #제로투올 #ZEROTOALL #KQ엔터테인먼트",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "에이티즈, 도쿄 돔 입성",
+    "headline_bottom": "내년 5월 공연 확정",
+    "subline": "월드투어 '제로 투 올' 현지 공연 확정",
+    "card_summary": [
+      "에이티즈가 내년 5월 일본 도쿄 돔에 입성한다.",
+      "월드투어 '제로 투 올'의 현지 공연이 확정됐다.",
+      "산은 열애설에 대해 '아니야, 걱정마'라고 밝혔다.",
+      "KQ엔터, 허위사실 유포 행위에도 법적 책임 묻겠다"
+    ],
+    "title": "에이티즈, 내년 5월 도쿄 돔 입성 확정",
+    "body": "에이티즈가 내년 5월 일본 도쿄 돔에 입성합니다. 월드투어 '제로 투 올'의 현지 공연이 확정됐습니다.\n\n산은 지난 27일 팬 소통 플랫폼 '프롬'을 통해 최근 제기된 열애설을 부인했습니다. 관련 질문에는 '아니야, 걱정마'라고 답했습니다. 그는 앞으로 해당 열애설과 관련해 직접 말할 일은 없었으면 좋겠다며, 회사가 잘 대처하길 바란다고 덧붙였습니다.\n\nKQ엔터테인먼트는 28일 허위사실의 지속적인 생성과 유포로 아티스트의 명예와 인격권이 심각하게 침해되고 있다고 우려했습니다. 최초 작성·게시 행위뿐 아니라 유포 행위에 대해서도 법적 책임을 묻겠다고 밝혔습니다.",
+    "hashtags": [
+      "#에이티즈",
+      "#ATEEZ",
+      "#산",
+      "#SAN",
+      "#에이티즈도쿄돔",
+      "#도쿄돔",
+      "#TokyoDome",
+      "#제로투올",
+      "#ZEROTOALL",
+      "#KQ엔터테인먼트"
+    ],
+    "photo_queries": [
+      "에이티즈",
+      "ATEEZ",
+      "산",
+      "SAN"
+    ],
+    "person": "에이티즈",
+    "scene_queries": [
+      "Tokyo Dome Japan exterior",
+      "concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/433/0000133504",
+    "source_title": "'에이티즈' 산, 열애설 부인…KQ엔터 \"허위사실, 고소 진행\"",
+    "issue_no": 636
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261228-113313-m-ch2/_src.jpg",
+    "credit": "",
+    "license": "",
+    "page": "",
+    "source": "",
+    "kind": "직접 전송"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
