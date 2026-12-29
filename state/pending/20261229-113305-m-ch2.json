@@ -1,8 +1,8 @@
 {
   "id": "20261229-113305-m-ch2",
   "created": "2026-12-29T11:33:05.973474+09:00",
-  "status": "publishing",
-  "attempts": 0,
+  "status": "published",
+  "attempts": 1,
   "manual": true,
   "publish_at": "2026-12-29T04:00:00+00:00",
   "poll": null,
@@ -67,5 +67,8 @@
   },
   "channel": "ch2",
   "channel_handle": "greenlight_music",
-  "claimed": "2026-12-29T04:02:12.567376+00:00"
+  "claimed": "2026-12-29T04:02:12.567376+00:00",
+  "sha": "2a5c455dfaa5a739a91180fecb872e7f5bffedca",
+  "permalink": "https://www.instagram.com/p/DhhLFtVpXaG/",
+  "done": "2026-12-29T04:02:44.129373+00:00"
 }
