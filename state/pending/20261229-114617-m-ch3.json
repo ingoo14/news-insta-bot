@@ -1,0 +1,68 @@
+{
+  "id": "20261229-114617-m-ch3",
+  "created": "2026-12-29T11:46:17.268980+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-29T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5ulHFIGv",
+  "force": false,
+  "images": [
+    "docs/posts/20261229-114617-m-ch3/01.jpg",
+    "docs/posts/20261229-114617-m-ch3/02.jpg"
+  ],
+  "caption": "📌 ‘세계 미모 2위’ 카리나, 여섯 계단 뛰어올라\n\n에스파 카리나가 미국 영화 비평 사이트 TC 캔들러의 ‘2026 세계에서 가장 아름다운 얼굴 100인’ 순위에서 2위에 올랐습니다.\n\n명단은 현지시간 28일 TC 캔들러 공식 채널을 통해 공개됐습니다. 1위는 모델 겸 배우 데바 카셀이 차지했습니다.\n\n카리나는 지난해 8위에서 올해 여섯 계단 뛰어올라 최상위권에 들었습니다.\n\n블랙핑크 로제는 올해 8위에 올라 2년 연속 상위 10위권에 이름을 올렸습니다. 리사는 26위, 지수는 32위, 제니는 38위를 기록해 블랙핑크 네 멤버 모두 40위 안에 들었습니다.\n\n아이브 장원영은 22위, 미야오 안나는 17위에 올랐습니다. 뉴진스 전 멤버 다니엘은 43위, 아이들 민니는 47위를 기록했습니다.\n\n사진 출처: 유튜브 채널 ‘connect’\n\n#카리나 #Karina #에스파 #aespa #로제 #ROSÉ #블랙핑크 #장원영 #TCCandler #세계에서가장아름다운얼굴",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "카리나, ‘글로벌 미모’",
+    "headline_bottom": "세계 2위 등극",
+    "subline": "지난해 8위에서 여섯 계단 상승",
+    "card_summary": [
+      "미국 영화 비평 사이트가 2026 순위를 발표했다.",
+      "카리나는 2위에 올랐다.",
+      "지난해 8위에서 여섯 계단 뛰어올랐다.",
+      "로제는 8위, 장원영은 22위에 올랐다."
+    ],
+    "title": "‘세계 미모 2위’ 카리나, 여섯 계단 뛰어올라",
+    "body": "에스파 카리나가 미국 영화 비평 사이트 TC 캔들러의 ‘2026 세계에서 가장 아름다운 얼굴 100인’ 순위에서 2위에 올랐습니다.\n\n명단은 현지시간 28일 TC 캔들러 공식 채널을 통해 공개됐습니다. 1위는 모델 겸 배우 데바 카셀이 차지했습니다.\n\n카리나는 지난해 8위에서 올해 여섯 계단 뛰어올라 최상위권에 들었습니다.\n\n블랙핑크 로제는 올해 8위에 올라 2년 연속 상위 10위권에 이름을 올렸습니다. 리사는 26위, 지수는 32위, 제니는 38위를 기록해 블랙핑크 네 멤버 모두 40위 안에 들었습니다.\n\n아이브 장원영은 22위, 미야오 안나는 17위에 올랐습니다. 뉴진스 전 멤버 다니엘은 43위, 아이들 민니는 47위를 기록했습니다.",
+    "hashtags": [
+      "#카리나",
+      "#Karina",
+      "#에스파",
+      "#aespa",
+      "#로제",
+      "#ROSÉ",
+      "#블랙핑크",
+      "#장원영",
+      "#TCCandler",
+      "#세계에서가장아름다운얼굴"
+    ],
+    "photo_queries": [
+      "카리나",
+      "Karina"
+    ],
+    "person": "카리나",
+    "scene_queries": [
+      "fashion photoshoot studio",
+      "city night lights Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/ranking/article/468/0001290436",
+    "source_title": "“산타복 미국서도 통했다” 카리나, 세계 미모 순위 2위 등극…로제·장원영 포함",
+    "issue_no": 650
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261229-114617-m-ch3/_src.jpg",
+    "credit": "유튜브 채널 ‘connect’",
+    "license": "",
+    "page": "https://m.entertain.naver.com/ranking/article/468/0001290436",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
