@@ -1,0 +1,67 @@
+{
+  "id": "20261230-124817-m-ch2",
+  "created": "2026-12-30T12:48:17.804566+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-30T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FuNfrjDj",
+  "force": false,
+  "images": [
+    "docs/posts/20261230-124817-m-ch2/01.jpg",
+    "docs/posts/20261230-124817-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"첫 예매부터 매진\"... FT아일랜드 20주년 콘서트 티켓\n\n밴드 FT아일랜드의 데뷔 20주년 기념 콘서트 특별 할인 양일권이 예매 시작과 동시에 모두 팔렸습니다. 소속사 FNC엔터테인먼트에 따르면 지난 29일 오픈한 티켓은 오픈 직후 매진됐습니다.\n\n이번 공연은 국내에서 열리는 특별 공연으로, 2027년 6월 5~6일 진행됩니다. FT아일랜드는 지난 20년간의 음악과 명곡들로 팬들과 함께한 시간을 돌아보는 무대를 준비합니다.\n\n앞서 FT아일랜드는 ‘FTSODE’ 서울과 타이베이 공연을 잇달아 매진시키며 티켓 파워를 보여준 바 있습니다. 이번 20주년 콘서트도 첫 오픈부터 매진을 기록했습니다.\n\n연말에는 ‘카운트다운 판타지 2026-2027’ 무대에 오르고, 내년 1월에는 ‘FTSODE’로 마카오·타이베이·도쿄 관객을 만날 예정입니다.\n\n사진 출처: FNC엔터테인먼트\n\n#FT아일랜드 #FTISLAND #데뷔20주년 #20주년콘서트 #FTSODE #카운트다운판타지 #FNC엔터테인먼트 #콘서트 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "FT아일랜드, ‘20주년’",
+    "headline_bottom": "기념 공연 양일권 매진",
+    "subline": "특별 할인 양일권, 오픈 직후 매진",
+    "card_summary": [
+      "FT아일랜드 20주년 콘서트 양일권이 오픈 직후 매진됐다.",
+      "공연은 2027년 6월 5~6일 국내에서 열린다.",
+      "앞서 ‘FTSODE’ 서울·타이베이 공연도 매진을 기록했다.",
+      "내년 1월 FTSODE 마카오·타이베이·도쿄 공연 예정."
+    ],
+    "title": "\"첫 예매부터 매진\"... FT아일랜드 20주년 콘서트 티켓",
+    "body": "밴드 FT아일랜드의 데뷔 20주년 기념 콘서트 특별 할인 양일권이 예매 시작과 동시에 모두 팔렸습니다. 소속사 FNC엔터테인먼트에 따르면 지난 29일 오픈한 티켓은 오픈 직후 매진됐습니다.\n\n이번 공연은 국내에서 열리는 특별 공연으로, 2027년 6월 5~6일 진행됩니다. FT아일랜드는 지난 20년간의 음악과 명곡들로 팬들과 함께한 시간을 돌아보는 무대를 준비합니다.\n\n앞서 FT아일랜드는 ‘FTSODE’ 서울과 타이베이 공연을 잇달아 매진시키며 티켓 파워를 보여준 바 있습니다. 이번 20주년 콘서트도 첫 오픈부터 매진을 기록했습니다.\n\n연말에는 ‘카운트다운 판타지 2026-2027’ 무대에 오르고, 내년 1월에는 ‘FTSODE’로 마카오·타이베이·도쿄 관객을 만날 예정입니다.",
+    "hashtags": [
+      "#FT아일랜드",
+      "#FTISLAND",
+      "#데뷔20주년",
+      "#20주년콘서트",
+      "#FTSODE",
+      "#카운트다운판타지",
+      "#FNC엔터테인먼트",
+      "#콘서트",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "FT아일랜드",
+      "FT Island"
+    ],
+    "person": "FT아일랜드",
+    "scene_queries": [
+      "concert stage lights",
+      "live band performance stage"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/445/0000502912",
+    "source_title": "FT아일랜드, '데뷔 20주년' 기념 콘서트 티켓 오픈 직후 매진",
+    "issue_no": 659
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261230-124817-m-ch2/_src.jpg",
+    "credit": "FNC엔터테인먼트",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/445/0000502912",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
