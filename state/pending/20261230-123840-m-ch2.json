@@ -1,0 +1,68 @@
+{
+  "id": "20261230-123840-m-ch2",
+  "created": "2026-12-30T12:38:40.728046+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-30T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GprEz77T",
+  "force": false,
+  "images": [
+    "docs/posts/20261230-123840-m-ch2/01.jpg",
+    "docs/posts/20261230-123840-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"언노운 퍼슨\"... 아이유 타이틀곡 KBS 부적격\n\n가수 아이유가 정규 6집 컴백을 닷새 앞두고 타이틀곡이 KBS 방송 부적격 판정을 받았습니다.\n\n30일 공개된 KBS 가요심의 결과에 따르면, 정규 6집 '언노운 퍼슨(Unknown Person)'의 타이틀곡 '굿 걸 레시피(Good girl recipe)'가 부적격 통보를 받았습니다. KBS 심의실은 욕설, 비속어, 저속한 표현이 사용된 가사를 이유로 들었습니다.\n\n이번 앨범에서 아이유는 12곡 전곡을 단독 작사했습니다. 수록곡 11곡은 모두 적격 판정을 받았고, 타이틀곡 1곡만 유일하게 심의 문턱을 넘지 못했습니다.\n\n정규 6집은 1월 4일 발매됩니다.\n\n사진 출처: SNS\n\n#아이유 #IU #언노운퍼슨 #UnknownPerson #굿걸레시피 #Goodgirlrecipe #KBS #가요심의 #정규6집 #컴백",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "아이유, '언노운 퍼슨'",
+    "headline_bottom": "타이틀곡 부적격 판정",
+    "subline": "타이틀곡 '굿 걸 레시피' KBS 심의 부적격",
+    "card_summary": [
+      "아이유 정규 6집 타이틀곡, KBS 부적격 판정.",
+      "KBS는 욕설·비속어·저속한 표현이 쓰인 가사라고 밝혔다.",
+      "12곡을 단독 작사했고 수록곡 11곡은 적격이었다.",
+      "정규 6집은 1월 4일 발매될 예정이다."
+    ],
+    "title": "\"언노운 퍼슨\"... 아이유 타이틀곡 KBS 부적격",
+    "body": "가수 아이유가 정규 6집 컴백을 닷새 앞두고 타이틀곡이 KBS 방송 부적격 판정을 받았습니다.\n\n30일 공개된 KBS 가요심의 결과에 따르면, 정규 6집 '언노운 퍼슨(Unknown Person)'의 타이틀곡 '굿 걸 레시피(Good girl recipe)'가 부적격 통보를 받았습니다. KBS 심의실은 욕설, 비속어, 저속한 표현이 사용된 가사를 이유로 들었습니다.\n\n이번 앨범에서 아이유는 12곡 전곡을 단독 작사했습니다. 수록곡 11곡은 모두 적격 판정을 받았고, 타이틀곡 1곡만 유일하게 심의 문턱을 넘지 못했습니다.\n\n정규 6집은 1월 4일 발매됩니다.",
+    "hashtags": [
+      "#아이유",
+      "#IU",
+      "#언노운퍼슨",
+      "#UnknownPerson",
+      "#굿걸레시피",
+      "#Goodgirlrecipe",
+      "#KBS",
+      "#가요심의",
+      "#정규6집",
+      "#컴백"
+    ],
+    "photo_queries": [
+      "아이유",
+      "IU"
+    ],
+    "person": "아이유",
+    "scene_queries": [
+      "KBS broadcasting building Seoul",
+      "music recording studio microphone"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/468/0001290905",
+    "source_title": "12곡 단독 작사했는데…아이유, 정규 6집 타이틀곡 방송 ‘부적격’",
+    "issue_no": 654
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261230-123840-m-ch2/_src.jpg",
+    "credit": "SNS",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/468/0001290905",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
