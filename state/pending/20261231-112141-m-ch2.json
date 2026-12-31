@@ -1,0 +1,66 @@
+{
+  "id": "20261231-112141-m-ch2",
+  "created": "2026-12-31T11:21:41.259046+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-31T07:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FbVhTV7j",
+  "force": false,
+  "images": [
+    "docs/posts/20261231-112141-m-ch2/01.jpg",
+    "docs/posts/20261231-112141-m-ch2/02.jpg"
+  ],
+  "caption": "📌 원위, 2027년 미국 15개 도시 투어 시작\n\n원위가 31일 경기도 고양 킨텍스에서 열리는 '카운트다운 판타지 2026-2027' 무대에 오릅니다.\n\n밴드 음악을 중심으로 구성된 이번 페스티벌은 카운트다운을 거쳐 2027년 1월 1일 새벽까지 이어집니다. 원위는 보컬, 기타, 베이스, 드럼, 키보드 등 다섯 멤버의 연주로 올해 마지막 공연을 꾸밉니다.\n\n원위는 2019년 정식 데뷔 후 '야행성', '나의 계절 봄은 끝났다', '비를 몰고 오는 소년', '별 (STAR)' 등 멤버들이 직접 곡 작업에 참여한 음악을 꾸준히 발표해 왔습니다.\n\n새해 첫 공연은 미국에서 열립니다. 원위는 2027년 1월 6일 뉴욕에서 단독 콘서트 '2027 ONEWE 6th Live Concert 'O! NEW E!volution Ⅵ' IN USA'의 막을 올리고, 워싱턴 D.C., 필라델피아, 시카고, 로스앤젤레스 등 미국 동부·중부·서부 15개 도시를 찾습니다.\n\n사진 출처: 앳스타일. All rights reserved.\n\n#원위 #ONEWE #카운트다운판타지 #COUNTDOWNFANTASY #원위투어 #뉴욕콘서트 #밴드 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "원위, '새해 첫 투어'",
+    "headline_bottom": "1월 6일 뉴욕 개막",
+    "subline": "미국 15개 도시 투어 예정",
+    "card_summary": [
+      "원위가 31일 고양 킨텍스 카운트다운 무대에 오른다.",
+      "2027년 1월 1일 새벽까지 이어지는 밴드 페스티벌이다.",
+      "원위는 2027년 1월 6일 뉴욕에서 단독 콘서트를 연다.",
+      "이후 미국 15개 도시에서 현지 팬들을 만날 예정이다."
+    ],
+    "title": "원위, 2027년 미국 15개 도시 투어 시작",
+    "body": "원위가 31일 경기도 고양 킨텍스에서 열리는 '카운트다운 판타지 2026-2027' 무대에 오릅니다.\n\n밴드 음악을 중심으로 구성된 이번 페스티벌은 카운트다운을 거쳐 2027년 1월 1일 새벽까지 이어집니다. 원위는 보컬, 기타, 베이스, 드럼, 키보드 등 다섯 멤버의 연주로 올해 마지막 공연을 꾸밉니다.\n\n원위는 2019년 정식 데뷔 후 '야행성', '나의 계절 봄은 끝났다', '비를 몰고 오는 소년', '별 (STAR)' 등 멤버들이 직접 곡 작업에 참여한 음악을 꾸준히 발표해 왔습니다.\n\n새해 첫 공연은 미국에서 열립니다. 원위는 2027년 1월 6일 뉴욕에서 단독 콘서트 '2027 ONEWE 6th Live Concert 'O! NEW E!volution Ⅵ' IN USA'의 막을 올리고, 워싱턴 D.C., 필라델피아, 시카고, 로스앤젤레스 등 미국 동부·중부·서부 15개 도시를 찾습니다.",
+    "hashtags": [
+      "#원위",
+      "#ONEWE",
+      "#카운트다운판타지",
+      "#COUNTDOWNFANTASY",
+      "#원위투어",
+      "#뉴욕콘서트",
+      "#밴드",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "원위",
+      "ONEWE"
+    ],
+    "person": "원위",
+    "scene_queries": [
+      "concert stage lights band",
+      "New York City skyline night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/415/0000055433",
+    "source_title": "원위, 새해 첫 투어는 뉴욕…거침없는 밴드 행보",
+    "issue_no": 667
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261231-112141-m-ch2/_src.jpg",
+    "credit": "앳스타일. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/415/0000055433",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
