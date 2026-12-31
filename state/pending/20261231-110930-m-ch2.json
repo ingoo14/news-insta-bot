@@ -1,0 +1,70 @@
+{
+  "id": "20261231-110930-m-ch2",
+  "created": "2026-12-31T11:09:30.776312+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-31T03:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5t7nqjwa",
+  "force": false,
+  "images": [
+    "docs/posts/20261231-110930-m-ch2/01.jpg",
+    "docs/posts/20261231-110930-m-ch2/02.jpg"
+  ],
+  "caption": "📌 리노, 첫 솔로 앨범 ‘KNOW’ 티저 공개\n\n스트레이 키즈 리노가 첫 스페셜 솔로 미니 앨범 ‘KNOW’(노)의 티저를 공개했습니다. 소속사 JYP엔터테인먼트는 12월 29일과 30일 스트레이 키즈 공식 계정에 티저를 올렸습니다.\n\n티저에서 리노는 만화 주인공 같은 비주얼과 아련한 눈빛으로 뜻대로 되지 않는 순정만화 속 사랑 이야기를 구현했습니다. 2000년대 만화 ‘궁’의 원작자 박소희 작가가 탄생시킨 리노의 작화도 함께 공개됐습니다.\n\n앨범은 2027년 1월 19일 오후 2시 발표됩니다. 트랙리스트에 따르면 1월 12일 선공개되는 ‘Phone Me (Feat. PENOMECO)’를 시작으로 타이틀곡 ‘You or Nothing’, ‘롤링페이퍼 (Love Letter) (Feat. 한 (Stray Kids))’, ‘As You Are’, ‘없잖아 (Lost In You)’까지 5곡이 수록됩니다. 리노는 ‘As You Are’의 작사에도 참여했습니다.\n\n1월 1일과 2일에는 구로구 고척스카이돔에서 스페셜 공연 ‘RUN IT SEOUL SPECIAL’을 엽니다. 앨범 발매 당일에는 리스닝 이벤트 ‘LISTEN & KNOW’를 개최합니다.\n\n사진 출처: JYP엔터테인먼트\n\n#리노 #LINO #스트레이키즈 #StrayKids #KNOW #PhoneMe #YouOrNothing #JYP엔터테인먼트 #고척스카이돔 #RUNITSEOULSPECIAL",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "리노, 첫 솔로 앨범",
+    "headline_bottom": "1월 19일 앨범 발매",
+    "subline": "1월 12일 ‘Phone Me’ 선공개",
+    "card_summary": [
+      "스트레이 키즈 리노가 첫 솔로 미니 앨범 티저를 공개했다.",
+      "앨범 ‘KNOW’(노)는 1월 19일 오후 2시 발표된다.",
+      "1월 12일 ‘Phone Me’가 먼저 공개되며 총 5곡이 수록된다.",
+      "1월 1·2일에는 고척스카이돔에서 스페셜 공연을 연다."
+    ],
+    "title": "리노, 첫 솔로 앨범 ‘KNOW’ 티저 공개",
+    "body": "스트레이 키즈 리노가 첫 스페셜 솔로 미니 앨범 ‘KNOW’(노)의 티저를 공개했습니다. 소속사 JYP엔터테인먼트는 12월 29일과 30일 스트레이 키즈 공식 계정에 티저를 올렸습니다.\n\n티저에서 리노는 만화 주인공 같은 비주얼과 아련한 눈빛으로 뜻대로 되지 않는 순정만화 속 사랑 이야기를 구현했습니다. 2000년대 만화 ‘궁’의 원작자 박소희 작가가 탄생시킨 리노의 작화도 함께 공개됐습니다.\n\n앨범은 2027년 1월 19일 오후 2시 발표됩니다. 트랙리스트에 따르면 1월 12일 선공개되는 ‘Phone Me (Feat. PENOMECO)’를 시작으로 타이틀곡 ‘You or Nothing’, ‘롤링페이퍼 (Love Letter) (Feat. 한 (Stray Kids))’, ‘As You Are’, ‘없잖아 (Lost In You)’까지 5곡이 수록됩니다. 리노는 ‘As You Are’의 작사에도 참여했습니다.\n\n1월 1일과 2일에는 구로구 고척스카이돔에서 스페셜 공연 ‘RUN IT SEOUL SPECIAL’을 엽니다. 앨범 발매 당일에는 리스닝 이벤트 ‘LISTEN & KNOW’를 개최합니다.",
+    "hashtags": [
+      "#리노",
+      "#LINO",
+      "#스트레이키즈",
+      "#StrayKids",
+      "#KNOW",
+      "#PhoneMe",
+      "#YouOrNothing",
+      "#JYP엔터테인먼트",
+      "#고척스카이돔",
+      "#RUNITSEOULSPECIAL"
+    ],
+    "photo_queries": [
+      "리노",
+      "LINO",
+      "스트레이 키즈",
+      "Stray Kids"
+    ],
+    "person": "리노",
+    "scene_queries": [
+      "Stray Kids concert stage",
+      "Gocheok Sky Dome Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/609/0001201723",
+    "source_title": "스트레이 키즈 리노, 만화 찢고나온 청순가련美…12일 솔로 데뷔",
+    "issue_no": 661
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261231-110930-m-ch2/_src.jpg",
+    "credit": "JYP엔터테인먼트",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/609/0001201723",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
