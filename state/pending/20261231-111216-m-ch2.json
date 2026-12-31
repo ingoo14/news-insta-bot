@@ -1,0 +1,68 @@
+{
+  "id": "20261231-111216-m-ch2",
+  "created": "2026-12-31T11:12:16.593281+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2026-12-31T05:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5XcrQUO3",
+  "force": false,
+  "images": [
+    "docs/posts/20261231-111216-m-ch2/01.jpg",
+    "docs/posts/20261231-111216-m-ch2/02.jpg"
+  ],
+  "caption": "📌 QWER, 시민과 맞는 카운트다운 공연… DDP·광화문 무대\n\nQWER이 31일 서울 동대문디자인플라자(DDP)에서 열리는 '2026 서울콘 - 빌보드 코리아 나이트 : 카운트다운'에 참석합니다.\n\n이후 내년 1월 1일 새벽 광화문광장에서 열리는 '2027 광화문 신년 카운트다운'에서 '커넥티드 라이브'를 선보입니다. 특유의 긍정 에너지와 경쾌한 밴드 퍼포먼스를 선보일 예정입니다.\n\n올해 미니 4집 '세리머니(CEREMONY)'는 초동 판매량 11만 장을 돌파했습니다. 데뷔 첫 월드투어는 미주와 아시아를 아우르는 일정으로 마쳤습니다.\n\n인천펜타포트 락 페스티벌에는 3년 연속 출연해 메인 스테이지에 올랐습니다. '2026 아시아 아티스트 어워즈'에서는 'AAA 베스트 뮤지션'을 수상했습니다.\n\n새해에도 팬들과는 공연으로 만납니다. 1월 2일 홍콩에서 두 번째 투어 'ROCKET LAUNCH!!'를 이어갈 예정입니다.\n\n사진 출처: 쓰리와이코프레이션 제공>\n\n#QWER #큐더블유이알 #쵸단 #마젠타 #히나 #시연 #세리머니 #광화문카운트다운 #서울콘 #ROCKETLAUNCH",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "QWER, '카운트다운'",
+    "headline_bottom": "DDP부터 광화문까지",
+    "subline": "동대문과 광화문에서 새해를 맞는다",
+    "card_summary": [
+      "QWER은 31일 서울 DDP 카운트다운 무대에 선다",
+      "이어 1월 1일 새벽 광화문광장에서 공연한다",
+      "미니 4집 '세리머니'는 초동 11만 장을 넘겼다",
+      "1월 2일에는 홍콩에서 두 번째 투어를 이어간다"
+    ],
+    "title": "QWER, 시민과 맞는 카운트다운 공연… DDP·광화문 무대",
+    "body": "QWER이 31일 서울 동대문디자인플라자(DDP)에서 열리는 '2026 서울콘 - 빌보드 코리아 나이트 : 카운트다운'에 참석합니다.\n\n이후 내년 1월 1일 새벽 광화문광장에서 열리는 '2027 광화문 신년 카운트다운'에서 '커넥티드 라이브'를 선보입니다. 특유의 긍정 에너지와 경쾌한 밴드 퍼포먼스를 선보일 예정입니다.\n\n올해 미니 4집 '세리머니(CEREMONY)'는 초동 판매량 11만 장을 돌파했습니다. 데뷔 첫 월드투어는 미주와 아시아를 아우르는 일정으로 마쳤습니다.\n\n인천펜타포트 락 페스티벌에는 3년 연속 출연해 메인 스테이지에 올랐습니다. '2026 아시아 아티스트 어워즈'에서는 'AAA 베스트 뮤지션'을 수상했습니다.\n\n새해에도 팬들과는 공연으로 만납니다. 1월 2일 홍콩에서 두 번째 투어 'ROCKET LAUNCH!!'를 이어갈 예정입니다.",
+    "hashtags": [
+      "#QWER",
+      "#큐더블유이알",
+      "#쵸단",
+      "#마젠타",
+      "#히나",
+      "#시연",
+      "#세리머니",
+      "#광화문카운트다운",
+      "#서울콘",
+      "#ROCKETLAUNCH"
+    ],
+    "photo_queries": [
+      "큐더블유이알",
+      "QWER"
+    ],
+    "person": "큐더블유이알",
+    "scene_queries": [
+      "Gwanghwamun Square Seoul night",
+      "New Year countdown concert crowd"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/213/0001413387",
+    "source_title": "QWER, DDP서 광화문까지…카운트다운 무대로 새해 연다",
+    "issue_no": 663
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20261231-111216-m-ch2/_src.jpg",
+    "credit": "쓰리와이코프레이션 제공>",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/213/0001413387",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
