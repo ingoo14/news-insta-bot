@@ -1,0 +1,70 @@
+{
+  "id": "20270101-112528-m-ch2",
+  "created": "2027-01-01T11:25:28.894491+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-01T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/xTyNt3N7",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-112528-m-ch2/01.jpg",
+    "docs/posts/20270101-112528-m-ch2/02.jpg"
+  ],
+  "caption": "📌 벨, ‘너의 그라운드’ OST 가창…설렘 담은 ‘What else?’ 발매\n\nKISS OF LIFE 멤버 벨이 MBC 금토드라마 ‘너의 그라운드’ OST Part.4 ‘What else?’를 가창했습니다.\n\n이 곡은 커져 가는 감정이 확신으로 변하는 순간의 설렘을 노래했습니다. 경쾌한 일렉 기타 사운드와 벨의 음색이 조화를 이뤄 사랑이 시작될 때의 두근거림을 생동감 있게 표현했습니다.\n\n‘What else?’는 2일 오후 6시 각종 음원 사이트에서 발매됩니다.\n\n‘너의 그라운드’는 지난 25일 첫 방송됐습니다. 학창 시절 특별한 인연이었던 두 남녀의 이야기를 다룹니다. 서희승(한효주)과 강해환(공명)은 13년 만에 재회하며 첫사랑의 기억을 소환했습니다.\n\n두 사람은 전담 에이전트와 선수라는 새로운 관계로 얽히며 그라운드 안팎에서 로맨스를 펼칩니다. 이번 OST는 두 사람의 감정이 조금씩 피어나는 장면과 어우러져 극의 로맨틱한 분위기를 높이는 역할을 합니다.\n\n사진 출처: MBC 금토드라마 ‘너의 그라운드’\n\n#벨 #KISSOFLIFE #키스오브라이프 #너의그라운드 #WhatElse #OSTPart4 #OST #한효주 #공명 #MBC금토드라마 #음원발매",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "벨 ‘What else?’",
+    "headline_bottom": "너의 그라운드 OST",
+    "subline": "‘너의 그라운드’ OST 가창",
+    "card_summary": [
+      "벨이 드라마 ‘너의 그라운드’ OST Part.4를 가창했다.",
+      "‘What else?’는 2일 오후 6시 발매된다.",
+      "경쾌한 일렉 기타 사운드에 설렘을 담은 곡이다."
+    ],
+    "title": "벨, ‘너의 그라운드’ OST 가창…설렘 담은 ‘What else?’ 발매",
+    "body": "KISS OF LIFE 멤버 벨이 MBC 금토드라마 ‘너의 그라운드’ OST Part.4 ‘What else?’를 가창했습니다.\n\n이 곡은 커져 가는 감정이 확신으로 변하는 순간의 설렘을 노래했습니다. 경쾌한 일렉 기타 사운드와 벨의 음색이 조화를 이뤄 사랑이 시작될 때의 두근거림을 생동감 있게 표현했습니다.\n\n‘What else?’는 2일 오후 6시 각종 음원 사이트에서 발매됩니다.\n\n‘너의 그라운드’는 지난 25일 첫 방송됐습니다. 학창 시절 특별한 인연이었던 두 남녀의 이야기를 다룹니다. 서희승(한효주)과 강해환(공명)은 13년 만에 재회하며 첫사랑의 기억을 소환했습니다.\n\n두 사람은 전담 에이전트와 선수라는 새로운 관계로 얽히며 그라운드 안팎에서 로맨스를 펼칩니다. 이번 OST는 두 사람의 감정이 조금씩 피어나는 장면과 어우러져 극의 로맨틱한 분위기를 높이는 역할을 합니다.",
+    "hashtags": [
+      "#벨",
+      "#KISSOFLIFE",
+      "#키스오브라이프",
+      "#너의그라운드",
+      "#WhatElse",
+      "#OSTPart4",
+      "#OST",
+      "#한효주",
+      "#공명",
+      "#MBC금토드라마",
+      "#음원발매"
+    ],
+    "photo_queries": [
+      "벨",
+      "Bell",
+      "키스오브라이프",
+      "KISS OF LIFE"
+    ],
+    "person": "벨",
+    "scene_queries": [
+      "Seoul baseball stadium night",
+      "romantic city night lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/445/0000503710",
+    "source_title": "벨, '너의 그라운드' OST 가창…설렘 담은 'What else?' 발매 ('너의 그라운드')",
+    "issue_no": 676
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-112528-m-ch2/_src.jpg",
+    "credit": "MBC 금토드라마 ‘너의 그라운드’",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/445/0000503710",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
