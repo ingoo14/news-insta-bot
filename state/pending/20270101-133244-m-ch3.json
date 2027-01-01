@@ -1,0 +1,69 @@
+{
+  "id": "20270101-133244-m-ch3",
+  "created": "2027-01-01T13:32:44.010978+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-01T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/now/article/382/0001313524",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-133244-m-ch3/01.jpg",
+    "docs/posts/20270101-133244-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"버추얼 아이돌\" 이민호, 박규영과 로맨스\n\n이민호와 박규영이 SBS 2027년 하반기 새 드라마 ‘버추얼 러브’로 호흡을 맞춥니다. 이 작품은 차가운 게임회사 디렉터에서 버추얼 아이돌로 변신한 차욱현과, 현실의 그를 싫어하면서도 가상 세계의 그에게 빠져든 탁소나의 이중생활을 그린 오피스 로맨틱 코미디입니다.\n\n이민호는 게임회사 엔메이블의 1본부 총괄 디렉터 차욱현을, 박규영은 같은 회사 기획/퍼블리싱 1팀 대리 탁소나를 연기합니다.\n\n공개된 티저에서 탁소나는 버추얼 아이돌 그룹 리플래시의 막내 단을 간절한 마음으로 응원하는 팬으로 그려집니다. 그런데 그 최애 단이 출근하면 마주치는 상사 차욱현이라는 사실이 드러나고, 회사에서는 차욱현에게 차갑게 대하지만 퇴근 후에는 단에게 다정한 탁소나의 극과 극 반응이 담깁니다.\n\n드라마는 2027년 하반기 SBS에서 첫 방송됩니다.\n\n사진 출처: 스포츠동아. All rights reserved.\n\n#이민호 #박규영 #버추얼러브 #버추얼아이돌 #SBS드라마 #SBS #2027하반기 #이민호박규영 #LeeMinho #ParkGyuYoung",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "드라마",
+    "headline_top": "이민호, 버추얼 아이돌로",
+    "headline_bottom": "박규영과 첫 로맨스",
+    "subline": "SBS 새 드라마 '버추얼 러브'",
+    "card_summary": [
+      "이민호와 박규영이 SBS 새 드라마에 출연한다.",
+      "이민호는 차욱현, 박규영은 탁소나 역을 맡았다.",
+      "2027년 하반기 SBS에서 첫 방송될 예정이다."
+    ],
+    "title": "\"버추얼 아이돌\" 이민호, 박규영과 로맨스",
+    "body": "이민호와 박규영이 SBS 2027년 하반기 새 드라마 ‘버추얼 러브’로 호흡을 맞춥니다. 이 작품은 차가운 게임회사 디렉터에서 버추얼 아이돌로 변신한 차욱현과, 현실의 그를 싫어하면서도 가상 세계의 그에게 빠져든 탁소나의 이중생활을 그린 오피스 로맨틱 코미디입니다.\n\n이민호는 게임회사 엔메이블의 1본부 총괄 디렉터 차욱현을, 박규영은 같은 회사 기획/퍼블리싱 1팀 대리 탁소나를 연기합니다.\n\n공개된 티저에서 탁소나는 버추얼 아이돌 그룹 리플래시의 막내 단을 간절한 마음으로 응원하는 팬으로 그려집니다. 그런데 그 최애 단이 출근하면 마주치는 상사 차욱현이라는 사실이 드러나고, 회사에서는 차욱현에게 차갑게 대하지만 퇴근 후에는 단에게 다정한 탁소나의 극과 극 반응이 담깁니다.\n\n드라마는 2027년 하반기 SBS에서 첫 방송됩니다.",
+    "hashtags": [
+      "#이민호",
+      "#박규영",
+      "#버추얼러브",
+      "#버추얼아이돌",
+      "#SBS드라마",
+      "#SBS",
+      "#2027하반기",
+      "#이민호박규영",
+      "#LeeMinho",
+      "#ParkGyuYoung"
+    ],
+    "photo_queries": [
+      "이민호",
+      "Lee Min-ho",
+      "박규영",
+      "Park Gyu-young"
+    ],
+    "person": "이민호",
+    "scene_queries": [
+      "Seoul office building night",
+      "virtual idol concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/382/0001313524",
+    "source_title": "이민호, 버추얼 아이돌로 변신…박규영과 로맨스 (버추얼 러브)",
+    "issue_no": 683
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-133244-m-ch3/_src.jpg",
+    "credit": "스포츠동아. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/382/0001313524",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
