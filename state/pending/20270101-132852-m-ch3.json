@@ -1,0 +1,66 @@
+{
+  "id": "20270101-132852-m-ch3",
+  "created": "2027-01-01T13:28:52.828915+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/home/article/076/0004480077",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-132852-m-ch3/01.jpg",
+    "docs/posts/20270101-132852-m-ch3/02.jpg"
+  ],
+  "caption": "📌 MC몽, 결혼 이틀 앞두고 파혼설에 '해킹' 해명\n\n가수 MC몽이 결혼식을 이틀 앞둔 시점에 갑작스러운 파혼설에 휘말렸습니다. 31일 온라인 커뮤니티와 SNS에는 그의 인스타그램에 올라왔던 게시물 캡처본이 빠르게 퍼졌습니다.\n\n캡처본에는 1월 2일 결혼을 없던 일로 하기로 했다는 내용과 혼란에 대한 사과 문구가 담겨 있었습니다. 이 때문에 파혼설이 불거졌습니다.\n\nMC몽은 같은 계정을 통해 직접 나서 해명했습니다. 본인이 올린 글이 아니라며 외부 침입에 따른 해프닝임을 강조했고, '#해킹' 해시태그를 덧붙였습니다.\n\n앞서 MC몽은 지난 16일 인스타그램으로 결혼 소식을 전하며 예비 신부에 대한 애정을 드러냈습니다. 결혼식은 2027년 1월 2일 서울 시내 한 호텔에서 가족과 가까운 지인들만 초대해 비공개로 열릴 예정입니다.\n\n사진 출처: 스포츠조선. All rights reserved.\n\n#MC몽 #MC몽결혼 #파혼설 #해킹 #엔터뉴스 #연예뉴스 #인스타그램",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "MC몽, '파혼설' 부인",
+    "headline_bottom": "\"해킹\" 긴급 해명",
+    "subline": "파혼설 부인, 계정 해킹 주장",
+    "card_summary": [
+      "MC몽의 인스타그램에 결혼을 없던 일로 하자는 글의 캡처가 퍼졌다.",
+      "MC몽은 계정 해킹이라며 직접 부인했다.",
+      "그는 '#해킹' 해시태그를 달고 해명했다.",
+      "2027년 1월 2일 서울 한 호텔에서 비공개 결혼 예정."
+    ],
+    "title": "MC몽, 결혼 이틀 앞두고 파혼설에 '해킹' 해명",
+    "body": "가수 MC몽이 결혼식을 이틀 앞둔 시점에 갑작스러운 파혼설에 휘말렸습니다. 31일 온라인 커뮤니티와 SNS에는 그의 인스타그램에 올라왔던 게시물 캡처본이 빠르게 퍼졌습니다.\n\n캡처본에는 1월 2일 결혼을 없던 일로 하기로 했다는 내용과 혼란에 대한 사과 문구가 담겨 있었습니다. 이 때문에 파혼설이 불거졌습니다.\n\nMC몽은 같은 계정을 통해 직접 나서 해명했습니다. 본인이 올린 글이 아니라며 외부 침입에 따른 해프닝임을 강조했고, '#해킹' 해시태그를 덧붙였습니다.\n\n앞서 MC몽은 지난 16일 인스타그램으로 결혼 소식을 전하며 예비 신부에 대한 애정을 드러냈습니다. 결혼식은 2027년 1월 2일 서울 시내 한 호텔에서 가족과 가까운 지인들만 초대해 비공개로 열릴 예정입니다.",
+    "hashtags": [
+      "#MC몽",
+      "#MC몽결혼",
+      "#파혼설",
+      "#해킹",
+      "#엔터뉴스",
+      "#연예뉴스",
+      "#인스타그램",
+      "#스포츠조선"
+    ],
+    "photo_queries": [
+      "MC몽",
+      "MC Mong"
+    ],
+    "person": "MC몽",
+    "scene_queries": [
+      "Seoul hotel exterior night",
+      "smartphone social media screen"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/076/0004480077",
+    "source_title": "MC몽, 결혼 이틀 앞두고 \"없던 일로\"…파혼설에 \"해킹\" 긴급 해명",
+    "issue_no": 681
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-132852-m-ch3/_src.jpg",
+    "credit": "스포츠조선. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/076/0004480077",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
