@@ -1,0 +1,68 @@
+{
+  "id": "20270101-190506-m-ch3",
+  "created": "2027-01-01T19:05:06.179925+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-01T11:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5If8dQ4U",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-190506-m-ch3/01.jpg",
+    "docs/posts/20270101-190506-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"샤넬은 나눠야지\"... 박하선, 스태프에 연말 선물\n\n배우 박하선이 연말을 맞아 스태프들에게 샤넬 스카프와 비니를 선물했습니다. 스태프들은 샤넬 로고가 크게 새겨진 제품을 인증샷으로 올리며 박하선의 계정을 태그했습니다.\n\n한 스태프는 연말 선물을 받아 감동했다며 감사 인사를 전했고, 박하선은 옷이 너무 예쁘다며 화답했습니다.\n\n또 다른 스태프도 비니가 마음에 든다고 전했습니다. 이에 박하선은 샤넬은 나눠야지라고 답했습니다.\n\n한편 박하선은 차기작으로 MBC 새 드라마 '궁에는 개꽃이 산다' 출연을 확정하고 촬영을 준비 중입니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#박하선 #ParkHaSun #샤넬 #Chanel #연말선물 #스태프 #궁에는개꽃이산다 #MBC #배우 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박하선, '샤넬' 선물",
+    "headline_bottom": "스태프에게 연말 선물",
+    "subline": "스태프에게 명품 선물, 연말 훈훈함",
+    "card_summary": [
+      "박하선이 연말 선물로 스태프들에게 샤넬 제품을 건넸다.",
+      "스태프들은 인증샷과 감사 글을 올리며 박하선을 태그했다.",
+      "박하선은 차기작으로 MBC 새 드라마 출연을 확정했다."
+    ],
+    "title": "\"샤넬은 나눠야지\"... 박하선, 스태프에 연말 선물",
+    "body": "배우 박하선이 연말을 맞아 스태프들에게 샤넬 스카프와 비니를 선물했습니다. 스태프들은 샤넬 로고가 크게 새겨진 제품을 인증샷으로 올리며 박하선의 계정을 태그했습니다.\n\n한 스태프는 연말 선물을 받아 감동했다며 감사 인사를 전했고, 박하선은 옷이 너무 예쁘다며 화답했습니다.\n\n또 다른 스태프도 비니가 마음에 든다고 전했습니다. 이에 박하선은 샤넬은 나눠야지라고 답했습니다.\n\n한편 박하선은 차기작으로 MBC 새 드라마 '궁에는 개꽃이 산다' 출연을 확정하고 촬영을 준비 중입니다.",
+    "hashtags": [
+      "#박하선",
+      "#ParkHaSun",
+      "#샤넬",
+      "#Chanel",
+      "#연말선물",
+      "#스태프",
+      "#궁에는개꽃이산다",
+      "#MBC",
+      "#배우",
+      "#연예뉴스",
+      "#OSEN"
+    ],
+    "photo_queries": [
+      "박하선",
+      "Park Ha-sun"
+    ],
+    "person": "박하선",
+    "scene_queries": [
+      "Chanel gift box winter",
+      "Seoul winter street night"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005661060",
+    "source_title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
+    "issue_no": 686
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-190506-m-ch3/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005661060",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
