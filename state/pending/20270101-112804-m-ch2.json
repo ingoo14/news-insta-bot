@@ -1,0 +1,69 @@
+{
+  "id": "20270101-112804-m-ch2",
+  "created": "2027-01-01T11:28:04.876502+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-01T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5t7nBzeW",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-112804-m-ch2/01.jpg",
+    "docs/posts/20270101-112804-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"톱 클래스 퍼포머\"… 스트레이 키즈, CNN 새해 특집 장식\n\n스트레이 키즈가 지난 31일(현지시간) 방영된 미국 CNN 새해 전야 특집 'New Year's Eve Live: Around the World'에 출연했습니다. 영화 '데드풀과 울버린' OST 'SLASH'의 스페셜 퍼포먼스를 선보였습니다.\n\n여덟 멤버는 강렬한 비트에 맞춘 절도 있는 군무와 흔들림 없는 라이브를 선보였습니다.\n\n스트레이 키즈는 지난해 미국 '빌보드 200' 9연속 1위, K팝 아티스트 최초 빌보드 연말 '톱 앨범 세일즈 아티스트' 정상, 해외 남성 아티스트 최초 도쿄 국립경기장 단독 입성 등의 성과를 남겼습니다. 새해 첫날 자정에는 'STEP OUT 2027' 영상을 공개했습니다.\n\n데뷔 10년 차를 맞은 멤버들은 리노의 첫 스페셜 솔로 앨범 'KNOW'(19일 발매)를 비롯해 유닛과 완전체까지 총 3장의 음반 계획을 밝혔습니다.\n\n한편 스트레이 키즈는 오늘(1일)부터 이틀간 서울 구로구 고척스카이돔에서 단독 공연을 엽니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#스트레이키즈 #StrayKids #스테이 #STAY #CNN #NewYearsEveLive #SLASH #데드풀과울버린 #리노 #Rino #고척스카이돔",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "스트레이 키즈, 새해 전야",
+    "headline_bottom": "CNN 특집 장식",
+    "subline": "CNN 특집서 'SLASH' 스페셜 무대",
+    "card_summary": [
+      "스트레이 키즈, 지난 31일 CNN 특집 출연",
+      "영화 '데드풀과 울버린' OST 무대를 선보였다.",
+      "새해 첫날 자정 'STEP OUT 2027' 영상을 공개했다.",
+      "리노 솔로 앨범 'KNOW'는 19일 발매 예정이다."
+    ],
+    "title": "\"톱 클래스 퍼포머\"… 스트레이 키즈, CNN 새해 특집 장식",
+    "body": "스트레이 키즈가 지난 31일(현지시간) 방영된 미국 CNN 새해 전야 특집 'New Year's Eve Live: Around the World'에 출연했습니다. 영화 '데드풀과 울버린' OST 'SLASH'의 스페셜 퍼포먼스를 선보였습니다.\n\n여덟 멤버는 강렬한 비트에 맞춘 절도 있는 군무와 흔들림 없는 라이브를 선보였습니다.\n\n스트레이 키즈는 지난해 미국 '빌보드 200' 9연속 1위, K팝 아티스트 최초 빌보드 연말 '톱 앨범 세일즈 아티스트' 정상, 해외 남성 아티스트 최초 도쿄 국립경기장 단독 입성 등의 성과를 남겼습니다. 새해 첫날 자정에는 'STEP OUT 2027' 영상을 공개했습니다.\n\n데뷔 10년 차를 맞은 멤버들은 리노의 첫 스페셜 솔로 앨범 'KNOW'(19일 발매)를 비롯해 유닛과 완전체까지 총 3장의 음반 계획을 밝혔습니다.\n\n한편 스트레이 키즈는 오늘(1일)부터 이틀간 서울 구로구 고척스카이돔에서 단독 공연을 엽니다.",
+    "hashtags": [
+      "#스트레이키즈",
+      "#StrayKids",
+      "#스테이",
+      "#STAY",
+      "#CNN",
+      "#NewYearsEveLive",
+      "#SLASH",
+      "#데드풀과울버린",
+      "#리노",
+      "#Rino",
+      "#고척스카이돔"
+    ],
+    "photo_queries": [
+      "스트레이 키즈",
+      "Stray Kids"
+    ],
+    "person": "스트레이 키즈",
+    "scene_queries": [
+      "Gocheok Sky Dome Seoul concert",
+      "New Year's Eve stage lights performance"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005660882",
+    "source_title": "스트레이 키즈, 美 CNN 새해 전야 특집 장식→오늘(1일) 고척돔 공연 포문",
+    "issue_no": 677
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-112804-m-ch2/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005660882",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
