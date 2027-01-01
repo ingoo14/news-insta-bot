@@ -1,0 +1,70 @@
+{
+  "id": "20270101-133058-m-ch3",
+  "created": "2027-01-01T13:30:58.049330+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-01T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/now/article/422/0000941855",
+  "force": false,
+  "images": [
+    "docs/posts/20270101-133058-m-ch3/01.jpg",
+    "docs/posts/20270101-133058-m-ch3/02.jpg"
+  ],
+  "caption": "📌 남궁민·장혁, KBS 연기대상 공동 대상\n\n배우 남궁민과 장혁이 KBS 연기대상에서 대상을 공동으로 차지했습니다.\n\n남궁민은 드라마 '결혼의 완성'으로 대상을 받았습니다. 남자 배우 최초로 지상파 3사 연기대상을 모두 석권하는 기록을 세웠습니다.\n\n장혁은 대하드라마 '문무'에서 활약했습니다. 2010년 '추노' 이후 16년 만에 다시 KBS 연기대상 트로피를 품에 안았습니다.\n\n사진 출처: 연합뉴스TV. All rights reserved.\n\n#남궁민 #장혁 #KBS연기대상 #연기대상 #결혼의완성 #문무 #추노 #NamgoongMin #JangHyuk #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "남궁민·장혁, '공동 대상'",
+    "headline_bottom": "남궁민 3사 석권",
+    "subline": "KBS 연기대상 대상 공동 수상",
+    "card_summary": [
+      "남궁민과 장혁이 KBS 연기대상에서 대상을 공동 수상했다.",
+      "남궁민은 '결혼의 완성'으로 대상을 받았다.",
+      "남자 배우 최초로 지상파 3사 연기대상을 모두 석권했다.",
+      "장혁은 '추노' 이후 16년 만에 KBS 대상을 받았다."
+    ],
+    "title": "남궁민·장혁, KBS 연기대상 공동 대상",
+    "body": "배우 남궁민과 장혁이 KBS 연기대상에서 대상을 공동으로 차지했습니다.\n\n남궁민은 드라마 '결혼의 완성'으로 대상을 받았습니다. 남자 배우 최초로 지상파 3사 연기대상을 모두 석권하는 기록을 세웠습니다.\n\n장혁은 대하드라마 '문무'에서 활약했습니다. 2010년 '추노' 이후 16년 만에 다시 KBS 연기대상 트로피를 품에 안았습니다.",
+    "hashtags": [
+      "#남궁민",
+      "#장혁",
+      "#KBS연기대상",
+      "#연기대상",
+      "#결혼의완성",
+      "#문무",
+      "#추노",
+      "#NamgoongMin",
+      "#JangHyuk",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "남궁민",
+      "Namgoong Min",
+      "장혁",
+      "Jang Hyuk"
+    ],
+    "person": "남궁민",
+    "scene_queries": [
+      "award ceremony stage lights",
+      "golden trophy spotlight"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/422/0000941855",
+    "source_title": "남궁민·장혁 KBS 연기대상…남궁민 3사 석권",
+    "issue_no": 682
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270101-133058-m-ch3/_src.jpg",
+    "credit": "연합뉴스TV. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/422/0000941855",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
