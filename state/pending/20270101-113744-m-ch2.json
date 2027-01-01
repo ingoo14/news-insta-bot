@@ -1,7 +1,7 @@
 {
   "id": "20270101-113744-m-ch2",
   "created": "2027-01-01T11:37:44.205308+09:00",
-  "status": "pending",
+  "status": "publishing",
   "attempts": 0,
   "manual": true,
   "publish_at": "2027-01-01T08:00:00+00:00",
@@ -66,5 +66,6 @@
     "kind": "직접 전송"
   },
   "channel": "ch2",
-  "channel_handle": "greenlight_music"
+  "channel_handle": "greenlight_music",
+  "claimed": "2027-01-01T08:02:00.194771+00:00"
 }
