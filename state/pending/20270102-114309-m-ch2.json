@@ -1,0 +1,67 @@
+{
+  "id": "20270102-114309-m-ch2",
+  "created": "2027-01-02T11:43:09.092049+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-02T04:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/FmG4NKjH",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-114309-m-ch2/01.jpg",
+    "docs/posts/20270102-114309-m-ch2/02.jpg"
+  ],
+  "caption": "📌 \"후 이즈 익스틴스?\"… 신인 XTNS, 1월 11일 데뷔\n\nSM엔터테인먼트의 신인 보이그룹 익스틴스(XTNS)가 데뷔 카운트다운에 들어갔습니다.\n\n익스틴스는 지난 1일 유튜브 채널을 통해 '후 이즈 익스틴스?'(Who is XTNS?) 영상을 공개했습니다. 영상에서는 멤버 9명이 차례로 등장해 팀이 추구하는 콘셉트와 방향성을 풀어냈습니다.\n\n익스틴스는 오랜 시간 같은 꿈을 향해 달려온 멤버들이 '하나의 정신'으로 뭉쳐 탄생한 하나의 팀이라고 소개됐습니다. 멤버 간 시너지와 다인원 그룹의 강점을 살려 익스트림한 음악과 퍼포먼스로 익스트림 에너지를 선사합니다.\n\n멤버는 총 9명입니다. 이 중 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리는 'SMTR25'으로 얼굴을 알렸습니다. 여운은 연습생팀에 속하지 않고 새롭게 합류한 멤버로, 감미로운 보컬로 팀의 음악적 색깔을 더합니다.\n\n익스틴스는 오는 11일 첫 디지털 싱글 '번지'(Bungee)를 발매합니다.\n\n사진 출처: 디스패치. All rights reserved.\n\n#익스틴스 #XTNS #SM엔터테인먼트 #번지 #Bungee #신인보이그룹 #데뷔 #SMTR25 #K팝 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "익스틴스, 데뷔곡 '번지'",
+    "headline_bottom": "1월 11일 첫발",
+    "subline": "SM 신인 보이그룹 익스틴스, 데뷔 카운트다운",
+    "card_summary": [
+      "신인 보이그룹 익스틴스가 데뷔 카운트다운에 돌입했다.",
+      "지난 1일 유튜브에 '후 이즈 익스틴스?' 영상을 공개했다.",
+      "11일 첫 디지털 싱글 '번지'(Bungee)를 발매한다."
+    ],
+    "title": "\"후 이즈 익스틴스?\"… 신인 XTNS, 1월 11일 데뷔",
+    "body": "SM엔터테인먼트의 신인 보이그룹 익스틴스(XTNS)가 데뷔 카운트다운에 들어갔습니다.\n\n익스틴스는 지난 1일 유튜브 채널을 통해 '후 이즈 익스틴스?'(Who is XTNS?) 영상을 공개했습니다. 영상에서는 멤버 9명이 차례로 등장해 팀이 추구하는 콘셉트와 방향성을 풀어냈습니다.\n\n익스틴스는 오랜 시간 같은 꿈을 향해 달려온 멤버들이 '하나의 정신'으로 뭉쳐 탄생한 하나의 팀이라고 소개됐습니다. 멤버 간 시너지와 다인원 그룹의 강점을 살려 익스트림한 음악과 퍼포먼스로 익스트림 에너지를 선사합니다.\n\n멤버는 총 9명입니다. 이 중 한비, 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리는 'SMTR25'으로 얼굴을 알렸습니다. 여운은 연습생팀에 속하지 않고 새롭게 합류한 멤버로, 감미로운 보컬로 팀의 음악적 색깔을 더합니다.\n\n익스틴스는 오는 11일 첫 디지털 싱글 '번지'(Bungee)를 발매합니다.",
+    "hashtags": [
+      "#익스틴스",
+      "#XTNS",
+      "#SM엔터테인먼트",
+      "#번지",
+      "#Bungee",
+      "#신인보이그룹",
+      "#데뷔",
+      "#SMTR25",
+      "#K팝",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "익스틴스",
+      "XTNS"
+    ],
+    "person": "익스틴스",
+    "scene_queries": [
+      "K-pop boy group stage lights",
+      "Seoul city night street"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/433/0000133618",
+    "source_title": "'익스틴스', 1월 11일 첫발…SM 막내돌, 데뷔곡은 '번지'",
+    "issue_no": 692
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-114309-m-ch2/_src.jpg",
+    "credit": "디스패치. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/433/0000133618",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
