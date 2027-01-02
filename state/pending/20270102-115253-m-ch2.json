@@ -1,0 +1,71 @@
+{
+  "id": "20270102-115253-m-ch2",
+  "created": "2027-01-02T11:52:53.954110+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-02T08:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/5SKtrvtR",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-115253-m-ch2/01.jpg",
+    "docs/posts/20270102-115253-m-ch2/02.jpg"
+  ],
+  "caption": "📌 차승원, 핑계고서 촬영 현장 태도 이야기\n\n배우 차승원이 '뜬뜬' 채널의 '새해 덕담은 핑계고' 영상에 출연해 촬영 현장에서 배우가 가져야 할 태도에 대해 이야기했습니다.\n\n차승원은 현장에 오면 스태프와 동료 배우들과 얘기를 나눠야 온도가 올라간다는 소신을 밝혔습니다. 이날 영상에는 tvN 드라마 '은퇴요원+관리팀'의 주연 차승원과 김도훈이 게스트로 출연했습니다.\n\n김도훈은 오래 앉아 있는 것을 힘들어해 현장에 도착하면 빨리 내리는 스타일이라고 밝혔습니다. 차승원은 공유와 송혜교도 일찍 현장에 온다고 설명했습니다.\n\n유재석은 빨리 내리는 쪽의 의견일 뿐 정답은 아니라고 강조했고, 차승원도 성향에 따라 다르다고 답했습니다. 차승원은 김도훈이 시속 2km에 내린다고 농담했고, 유재석이 타박하자 실언했다며 웃음을 자아냈습니다.\n\n사진 출처: OSEN. All rights reserved.\n\n#차승원 #ChaSeungwon #유재석 #YooJaeSuk #김도훈 #뜬뜬 #핑계고 #은퇴요원관리팀 #공유 #송혜교 #예능",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "차승원, 현장 태도 일침",
+    "headline_bottom": "촬영 현장 태도 강조",
+    "subline": "핑계고에서 현장 태도를 이야기",
+    "card_summary": [
+      "배우 차승원이 '뜬뜬' 새해 영상에 출연했다.",
+      "차승원은 현장에서 동료와 대화해야 분위기가 오른다고 했다.",
+      "공유, 송혜교 등이 일찍 현장에 오는 배우로 언급됐다.",
+      "차승원은 성향에 따라 다를 수 있다고 말했다."
+    ],
+    "title": "차승원, 핑계고서 촬영 현장 태도 이야기",
+    "body": "배우 차승원이 '뜬뜬' 채널의 '새해 덕담은 핑계고' 영상에 출연해 촬영 현장에서 배우가 가져야 할 태도에 대해 이야기했습니다.\n\n차승원은 현장에 오면 스태프와 동료 배우들과 얘기를 나눠야 온도가 올라간다는 소신을 밝혔습니다. 이날 영상에는 tvN 드라마 '은퇴요원+관리팀'의 주연 차승원과 김도훈이 게스트로 출연했습니다.\n\n김도훈은 오래 앉아 있는 것을 힘들어해 현장에 도착하면 빨리 내리는 스타일이라고 밝혔습니다. 차승원은 공유와 송혜교도 일찍 현장에 온다고 설명했습니다.\n\n유재석은 빨리 내리는 쪽의 의견일 뿐 정답은 아니라고 강조했고, 차승원도 성향에 따라 다르다고 답했습니다. 차승원은 김도훈이 시속 2km에 내린다고 농담했고, 유재석이 타박하자 실언했다며 웃음을 자아냈습니다.",
+    "hashtags": [
+      "#차승원",
+      "#ChaSeungwon",
+      "#유재석",
+      "#YooJaeSuk",
+      "#김도훈",
+      "#뜬뜬",
+      "#핑계고",
+      "#은퇴요원관리팀",
+      "#공유",
+      "#송혜교",
+      "#예능"
+    ],
+    "photo_queries": [
+      "차승원",
+      "Cha Seung-won",
+      "유재석",
+      "Yoo Jae-suk"
+    ],
+    "person": "차승원",
+    "scene_queries": [
+      "film set behind the scenes",
+      "variety show studio"
+    ],
+    "fact_checked": true,
+    "press": "OSEN",
+    "url": "https://m.entertain.naver.com/now/article/109/0005661200",
+    "source_title": "\"공유·송혜교도 일찍 나오는데\"..차승원, 벤에서 안내리는 후배들 일침",
+    "issue_no": 695
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-115253-m-ch2/_src.jpg",
+    "credit": "OSEN. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/109/0005661200",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
