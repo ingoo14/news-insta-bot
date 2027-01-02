@@ -1,0 +1,70 @@
+{
+  "id": "20270102-114809-m-ch2",
+  "created": "2027-01-02T11:48:09.972606+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-02T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/F93K6d4T",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-114809-m-ch2/01.jpg",
+    "docs/posts/20270102-114809-m-ch2/02.jpg"
+  ],
+  "caption": "📌 비투비 서은광, 단독 콘서트 'LIGHTS ON' 개최\n\n서은광이 2일 오후 6시와 3일 오후 5시 서울 올림픽공원 올림픽홀에서 단독 콘서트 'LIGHTS ON'을 엽니다.\n\n공연을 앞두고 공식 SNS에 연습 영상 두 편이 공개됐습니다. 춤 연습 영상에서는 트레이닝복 차림으로 브라스 사운드에 맞춰 역동적인 동작을 선보였고, 연습을 마칠 무렵 소파에 앉아 환하게 웃는 모습도 담겼습니다.\n\n밴드 합주 영상에는 베이스, 일렉트릭 기타, 건반, 트럼펫 등 브라스 세션까지 더한 풀 밴드의 연주가 담겼습니다. 서은광은 이들과 120분 동안 라이브를 들려줍니다.\n\n앞서 데뷔 첫 오프라인 단독 콘서트 'My Page'로 서울, 부산, 타이베이, 홍콩, 도쿄를 돌았습니다. 오는 16일에는 타이베이에서 현지 팬들을 다시 만납니다.\n\n사진 출처: 비투비컴퍼니\n\n#서은광 #SeoEunkwang #비투비 #BTOB #LIGHTSON #단독콘서트 #올림픽홀 #타이베이 #서은광콘서트 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "서은광, '단독 콘서트'",
+    "headline_bottom": "2일·3일 올림픽홀",
+    "subline": "풀 밴드 120분 라이브 공연",
+    "card_summary": [
+      "서은광이 단독 콘서트 'LIGHTS ON'을 연다.",
+      "2일 오후 6시와 3일 오후 5시에 열린다.",
+      "풀 밴드와 120분간 라이브를 들려준다.",
+      "16일에는 타이베이에서 팬들을 만난다."
+    ],
+    "title": "비투비 서은광, 단독 콘서트 'LIGHTS ON' 개최",
+    "body": "서은광이 2일 오후 6시와 3일 오후 5시 서울 올림픽공원 올림픽홀에서 단독 콘서트 'LIGHTS ON'을 엽니다.\n\n공연을 앞두고 공식 SNS에 연습 영상 두 편이 공개됐습니다. 춤 연습 영상에서는 트레이닝복 차림으로 브라스 사운드에 맞춰 역동적인 동작을 선보였고, 연습을 마칠 무렵 소파에 앉아 환하게 웃는 모습도 담겼습니다.\n\n밴드 합주 영상에는 베이스, 일렉트릭 기타, 건반, 트럼펫 등 브라스 세션까지 더한 풀 밴드의 연주가 담겼습니다. 서은광은 이들과 120분 동안 라이브를 들려줍니다.\n\n앞서 데뷔 첫 오프라인 단독 콘서트 'My Page'로 서울, 부산, 타이베이, 홍콩, 도쿄를 돌았습니다. 오는 16일에는 타이베이에서 현지 팬들을 다시 만납니다.",
+    "hashtags": [
+      "#서은광",
+      "#SeoEunkwang",
+      "#비투비",
+      "#BTOB",
+      "#LIGHTSON",
+      "#단독콘서트",
+      "#올림픽홀",
+      "#타이베이",
+      "#서은광콘서트",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "서은광",
+      "Seo Eun-kwang",
+      "비투비",
+      "BTOB"
+    ],
+    "person": "서은광",
+    "scene_queries": [
+      "Olympic Park Seoul concert hall",
+      "live band concert stage lights"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/030/0003502944",
+    "source_title": "새해 첫 주말 불 밝힌다…비투비 서은광 단독 콘서트",
+    "issue_no": 694
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-114809-m-ch2/_src.jpg",
+    "credit": "비투비컴퍼니",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/030/0003502944",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
