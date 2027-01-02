@@ -1,0 +1,69 @@
+{
+  "id": "20270102-115137-m-ch2",
+  "created": "2027-01-02T11:51:37.581896+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-02T06:00:00+00:00",
+  "poll": null,
+  "src_url": "https://naver.me/GNJxto5w",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-115137-m-ch2/01.jpg",
+    "docs/posts/20270102-115137-m-ch2/02.jpg"
+  ],
+  "caption": "📌 god, 13일 용산서 완전체 무대인사…다큐 영화 개봉 앞둬\n\n그룹 god(지오디)의 박준형, 윤계상, 데니안, 손호영, 김태우 멤버가 오는 13일 서울 CGV 용산아이파크몰에서 열리는 무대인사에 참석합니다. 제작사 젬스톤이앤엠이 2일 전했습니다.\n\n이번 무대인사는 공연 다큐멘터리 영화 ‘god ICONIC BOX : UNBOXING(지오디 아이코닉 박스 : 언박싱)’의 프리미어 상영에서 열립니다.\n\n영화는 god가 2025년 12월 서울과 부산에서 연 단독 콘서트 ‘ICONIC BOX’의 공연 실황과 무대 뒷이야기를 담았습니다. 20일 CGV에서 단독 개봉하며 SCREENX, 4DX, ULTRA 4DX 등 특별관에서도 볼 수 있습니다.\n\n지난해 12월 31일 메인 예고편과 이달 1일 SCREENX 트레일러가 공개됐습니다. 6만여 명의 관객이 함께한 콘서트 현장과 멤버들의 열정, 오랜 팀워크가 담겼습니다.\n\n사진 출처: 젬스톤이앤엠>\n\n#god #지오디 #박준형 #윤계상 #데니안 #손호영 #김태우 #아이코닉박스 #ICONICBOX #무대인사 #다큐멘터리 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "음악",
+    "headline_top": "god, ‘완전체’ 팬 만남",
+    "headline_bottom": "13일 용산 무대인사",
+    "subline": "공연 다큐 ‘ICONIC BOX’ 프리미어 상영",
+    "card_summary": [
+      "god 멤버 5명이 13일 CGV 용산에서 무대인사에 참석한다.",
+      "공연 다큐 ‘ICONIC BOX : UNBOXING’ 프리미어 상영 무대다.",
+      "영화는 20일 CGV에서 단독 개봉하며 특별관에서도 상영된다."
+    ],
+    "title": "god, 13일 용산서 완전체 무대인사…다큐 영화 개봉 앞둬",
+    "body": "그룹 god(지오디)의 박준형, 윤계상, 데니안, 손호영, 김태우 멤버가 오는 13일 서울 CGV 용산아이파크몰에서 열리는 무대인사에 참석합니다. 제작사 젬스톤이앤엠이 2일 전했습니다.\n\n이번 무대인사는 공연 다큐멘터리 영화 ‘god ICONIC BOX : UNBOXING(지오디 아이코닉 박스 : 언박싱)’의 프리미어 상영에서 열립니다.\n\n영화는 god가 2025년 12월 서울과 부산에서 연 단독 콘서트 ‘ICONIC BOX’의 공연 실황과 무대 뒷이야기를 담았습니다. 20일 CGV에서 단독 개봉하며 SCREENX, 4DX, ULTRA 4DX 등 특별관에서도 볼 수 있습니다.\n\n지난해 12월 31일 메인 예고편과 이달 1일 SCREENX 트레일러가 공개됐습니다. 6만여 명의 관객이 함께한 콘서트 현장과 멤버들의 열정, 오랜 팀워크가 담겼습니다.",
+    "hashtags": [
+      "#god",
+      "#지오디",
+      "#박준형",
+      "#윤계상",
+      "#데니안",
+      "#손호영",
+      "#김태우",
+      "#아이코닉박스",
+      "#ICONICBOX",
+      "#무대인사",
+      "#다큐멘터리",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "지오디",
+      "god"
+    ],
+    "person": "지오디",
+    "scene_queries": [
+      "movie theater premiere stage",
+      "concert stage lights Seoul"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/213/0001413523",
+    "source_title": "god, 완전체로 팬들 만난다…13일 용산서 무대인사",
+    "issue_no": 694
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-115137-m-ch2/_src.jpg",
+    "credit": "젬스톤이앤엠>",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/213/0001413523",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch2",
+  "channel_handle": "greenlight_music"
+}
