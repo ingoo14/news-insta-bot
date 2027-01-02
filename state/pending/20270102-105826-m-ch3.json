@@ -1,0 +1,70 @@
+{
+  "id": "20270102-105826-m-ch3",
+  "created": "2027-01-02T10:58:26.278334+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://naver.me/xIFbYSAN",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-105826-m-ch3/01.jpg",
+    "docs/posts/20270102-105826-m-ch3/02.jpg"
+  ],
+  "caption": "📌 새해 첫 열애설 박보영·공명, ‘4살 연상연하’ 커플\n\n연예 매체 디스패치는 2일 배우 박보영과 공명이 4살 차이 연상연하 사이로 진지한 만남을 이어가고 있다고 보도했습니다. 두 사람은 그간 함께 작품이나 예능에 출연한 적이 없어 이번 소식이 더욱 뜻밖의 화제를 모으고 있습니다.\n\n보도에 따르면 공명이 지난해 10월 박보영의 소속사 BH엔터테인먼트와 전속계약을 맺으면서 두 사람은 한솥밥을 먹는 사이가 됐습니다.\n\n현재 공명은 MBC 금토드라마 ‘너의 그라운드’에 출연하고 있으며, 박보영은 강형철 감독의 신작 ‘너와 함께라면’에서 배우 손석구와 호흡을 맞추고 있습니다.\n\n사진 출처: 스포츠동아. All rights reserved.\n\n#박보영 #공명 #ParkBoyoung #GongMyoung #너의그라운드 #너와함께라면 #손석구 #BH엔터테인먼트 #연예뉴스",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "연예",
+    "headline_top": "박보영·공명 ‘연상연하’",
+    "headline_bottom": "디스패치 열애 보도",
+    "subline": "디스패치 보도…4살 차 연상연하",
+    "card_summary": [
+      "디스패치가 2일 박보영·공명의 열애를 보도했다.",
+      "두 사람은 4살 차이 연상연하 사이로 알려졌다.",
+      "공명은 지난해 10월 BH엔터테인먼트와 전속계약을 맺었다.",
+      "박보영은 강형철 감독 신작 ‘너와 함께라면’ 촬영 중."
+    ],
+    "title": "새해 첫 열애설 박보영·공명, ‘4살 연상연하’ 커플",
+    "body": "연예 매체 디스패치는 2일 배우 박보영과 공명이 4살 차이 연상연하 사이로 진지한 만남을 이어가고 있다고 보도했습니다. 두 사람은 그간 함께 작품이나 예능에 출연한 적이 없어 이번 소식이 더욱 뜻밖의 화제를 모으고 있습니다.\n\n보도에 따르면 공명이 지난해 10월 박보영의 소속사 BH엔터테인먼트와 전속계약을 맺으면서 두 사람은 한솥밥을 먹는 사이가 됐습니다.\n\n현재 공명은 MBC 금토드라마 ‘너의 그라운드’에 출연하고 있으며, 박보영은 강형철 감독의 신작 ‘너와 함께라면’에서 배우 손석구와 호흡을 맞추고 있습니다.",
+    "hashtags": [
+      "#박보영",
+      "#공명",
+      "#ParkBoyoung",
+      "#GongMyoung",
+      "#너의그라운드",
+      "#너와함께라면",
+      "#손석구",
+      "#디스패치",
+      "#BH엔터테인먼트",
+      "#연예뉴스"
+    ],
+    "photo_queries": [
+      "박보영",
+      "Park Bo-young",
+      "공명",
+      "Gong Myung"
+    ],
+    "person": "박보영",
+    "scene_queries": [
+      "Korean actress photoshoot",
+      "Korean drama filming set night"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/382/0001313561",
+    "source_title": "2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생",
+    "issue_no": 689
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-105826-m-ch3/_src.jpg",
+    "credit": "스포츠동아. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/382/0001313561",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
