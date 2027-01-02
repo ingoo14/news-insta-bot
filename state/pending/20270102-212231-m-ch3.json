@@ -1,0 +1,67 @@
+{
+  "id": "20270102-212231-m-ch3",
+  "created": "2027-01-02T21:22:31.035639+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/now/article/440/0000058830",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-212231-m-ch3/01.jpg",
+    "docs/posts/20270102-212231-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"글로벌 인기 실감\"... 리센느 가오슝 일상 공개\n\n그룹 리센느가 글로벌 시상식 참석차 찾은 대만 가오슝의 현지 일상이 2일 방송되는 MBC 예능프로그램 '전지적 참견 시점'에 담깁니다.\n\n리센느는 공항에서부터 현지 팬들의 환대를 받고, 야시장과 초호화 레스토랑을 방문하며 모처럼 여유로운 시간을 보냅니다.\n\n지난 한 해 고생한 멤버들을 위해 '꾸대표'가 개인 카드를 꺼내 110만 원에 달하는 코스 요리를 대접합니다.\n\n미나미는 2026년이 주인공이 되는 해라는 사주 풀이를 들었던 일화를 공개합니다. 그는 실제로 '2026 MBC 방송연예대상'에서 최초의 외국인 MC를 맡았습니다. 성인이 된 막내 제나와 메이도 스무 살이 되면 이루고 싶었던 로망을 공개합니다.\n\n프로그램은 '2026 MBC 방송연예대상'에서 올해의 예능인상, 프로듀서 MC상, 인기상, 여자 신인상, 베스트커플상 등 5관왕을 차지했습니다.\n\n사진 출처: 티브이데일리. All rights reserved.\n\n#리센느 #RESCENE #전지적참견시점 #전참시 #미나미 #제나 #메이 #꾸대표 #MBC방송연예대상 #대만가오슝",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "리센느 대만 가오슝 나들이",
+    "headline_bottom": "전참시 공개",
+    "subline": "리센느의 대만 현지 일상, 2일 방송",
+    "card_summary": [
+      "리센느가 대만 가오슝에서 현지 일상을 공개한다.",
+      "꾸대표가 110만 원 코스 요리를 대접했다.",
+      "2일 밤 11시10분 MBC '전지적 참견 시점' 방송"
+    ],
+    "title": "\"글로벌 인기 실감\"... 리센느 가오슝 일상 공개",
+    "body": "그룹 리센느가 글로벌 시상식 참석차 찾은 대만 가오슝의 현지 일상이 2일 방송되는 MBC 예능프로그램 '전지적 참견 시점'에 담깁니다.\n\n리센느는 공항에서부터 현지 팬들의 환대를 받고, 야시장과 초호화 레스토랑을 방문하며 모처럼 여유로운 시간을 보냅니다.\n\n지난 한 해 고생한 멤버들을 위해 '꾸대표'가 개인 카드를 꺼내 110만 원에 달하는 코스 요리를 대접합니다.\n\n미나미는 2026년이 주인공이 되는 해라는 사주 풀이를 들었던 일화를 공개합니다. 그는 실제로 '2026 MBC 방송연예대상'에서 최초의 외국인 MC를 맡았습니다. 성인이 된 막내 제나와 메이도 스무 살이 되면 이루고 싶었던 로망을 공개합니다.\n\n프로그램은 '2026 MBC 방송연예대상'에서 올해의 예능인상, 프로듀서 MC상, 인기상, 여자 신인상, 베스트커플상 등 5관왕을 차지했습니다.",
+    "hashtags": [
+      "#리센느",
+      "#RESCENE",
+      "#전지적참견시점",
+      "#전참시",
+      "#미나미",
+      "#제나",
+      "#메이",
+      "#꾸대표",
+      "#MBC방송연예대상",
+      "#대만가오슝"
+    ],
+    "photo_queries": [
+      "리센느",
+      "RESCENE"
+    ],
+    "person": "리센느",
+    "scene_queries": [
+      "Kaohsiung night market Taiwan",
+      "Taiwan street food night market"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/now/article/440/0000058830",
+    "source_title": "'전참시' 리센느, 대만 야시장 떴다 [T-데이]",
+    "issue_no": 697
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-212231-m-ch3/_src.jpg",
+    "credit": "티브이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/now/article/440/0000058830",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
