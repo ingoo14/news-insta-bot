@@ -1,0 +1,71 @@
+{
+  "id": "20270102-212446-m-ch3",
+  "created": "2027-01-02T21:24:46.861346+09:00",
+  "status": "pending",
+  "attempts": 0,
+  "manual": true,
+  "publish_at": "2027-01-02T13:00:00+00:00",
+  "poll": null,
+  "src_url": "https://m.entertain.naver.com/home/article/440/0000058832",
+  "force": false,
+  "images": [
+    "docs/posts/20270102-212446-m-ch3/01.jpg",
+    "docs/posts/20270102-212446-m-ch3/02.jpg"
+  ],
+  "caption": "📌 \"편안한 동네 형\"... 임영웅, '고막남친' 시청률 2.6%\n\nKBS2 '더 시즌즈-성시경의 고막남친'이 1일 방송에서 전국 가구 기준 2.6%의 시청률을 기록했습니다. 닐슨코리아 집계로, 직전 방송분보다 1%포인트 오르며 기존 최고 시청률 1.9%도 넘어섰습니다.\n\n이날 임영웅은 데뷔 처음으로 심야 음악 프로그램에 출연했습니다. 대표곡과 성시경과의 듀엣곡 '슬픈 인연' 등 총 11곡을 선보였으며, 미니 콘서트처럼 꾸며진 무대를 선사했습니다.\n\n배우 현봉식과 함께한 '거리에서' 무대에서는 깜짝 립싱크 이벤트도 펼쳐졌습니다.\n\n현봉식과 임영웅은 평소 절친 사이라고 전해졌습니다. 현봉식은 임영웅을 끊임없이 노력하고 발전하는 아티스트라고 칭찬했고, 임영웅은 현봉식을 \"편안한 동네 형\"이라고 말했습니다.\n\n이날 신년 특집에는 데이브레이크 이원석, 페퍼톤스, 스텔라장 등도 함께 출연했습니다.\n\n사진 출처: 티브이데일리. All rights reserved.\n\n#임영웅 #ImYoungWoong #현봉식 #성시경 #SungSiKyung #더시즌즈 #성시경의고막남친 #데이브레이크 #페퍼톤스 #스텔라장 #KBS2 #시청률",
+  "story": {
+    "ok": true,
+    "reason": "",
+    "tag": "예능",
+    "headline_top": "임영웅·현봉식, '케미'",
+    "headline_bottom": "시청률 2.6%로 껑충",
+    "subline": "더 시즌즈 신년 특집, 최고 시청률 경신",
+    "card_summary": [
+      "KBS2 '더 시즌즈' 신년 특집, 시청률 2.6%를 기록했다.",
+      "직전 방송분보다 1%포인트 오르며 기존 최고 기록도 넘었다.",
+      "임영웅은 심야 음악 프로그램에 처음 출연해 11곡을 선보였다."
+    ],
+    "title": "\"편안한 동네 형\"... 임영웅, '고막남친' 시청률 2.6%",
+    "body": "KBS2 '더 시즌즈-성시경의 고막남친'이 1일 방송에서 전국 가구 기준 2.6%의 시청률을 기록했습니다. 닐슨코리아 집계로, 직전 방송분보다 1%포인트 오르며 기존 최고 시청률 1.9%도 넘어섰습니다.\n\n이날 임영웅은 데뷔 처음으로 심야 음악 프로그램에 출연했습니다. 대표곡과 성시경과의 듀엣곡 '슬픈 인연' 등 총 11곡을 선보였으며, 미니 콘서트처럼 꾸며진 무대를 선사했습니다.\n\n배우 현봉식과 함께한 '거리에서' 무대에서는 깜짝 립싱크 이벤트도 펼쳐졌습니다.\n\n현봉식과 임영웅은 평소 절친 사이라고 전해졌습니다. 현봉식은 임영웅을 끊임없이 노력하고 발전하는 아티스트라고 칭찬했고, 임영웅은 현봉식을 \"편안한 동네 형\"이라고 말했습니다.\n\n이날 신년 특집에는 데이브레이크 이원석, 페퍼톤스, 스텔라장 등도 함께 출연했습니다.",
+    "hashtags": [
+      "#임영웅",
+      "#ImYoungWoong",
+      "#현봉식",
+      "#성시경",
+      "#SungSiKyung",
+      "#더시즌즈",
+      "#성시경의고막남친",
+      "#데이브레이크",
+      "#페퍼톤스",
+      "#스텔라장",
+      "#KBS2",
+      "#시청률"
+    ],
+    "photo_queries": [
+      "임영웅",
+      "Im Young-woong",
+      "현봉식",
+      "Hyun Bong-sik"
+    ],
+    "person": "임영웅",
+    "scene_queries": [
+      "concert stage lights",
+      "Seoul night music show studio"
+    ],
+    "fact_checked": true,
+    "press": "entertain.naver.com",
+    "url": "https://m.entertain.naver.com/home/article/440/0000058832",
+    "source_title": "임영웅X현봉식 '케미', '더 시즌즈' 시청률도 '껑충'",
+    "issue_no": 698
+  },
+  "photo": {
+    "path": "/home/runner/work/news-insta-bot/news-insta-bot/docs/posts/20270102-212446-m-ch3/_src.jpg",
+    "credit": "티브이데일리. All rights reserved.",
+    "license": "",
+    "page": "https://m.entertain.naver.com/home/article/440/0000058832",
+    "source": "",
+    "kind": "기사 사진"
+  },
+  "channel": "ch3",
+  "channel_handle": "gaem_seong_1spoon"
+}
